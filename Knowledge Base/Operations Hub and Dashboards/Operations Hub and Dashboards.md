@@ -1,0 +1,140 @@
+---
+title: "Operations Hub and Dashboards"
+type: "project"
+tags: ["knowledge-base", "project"]
+created: "2026-11-18"
+modified: "2026-11-18"
+source_review_date: "2026-11-18"
+research_checkpoint: "KB-2026-11-18-01"
+source_html: "05-operations-dashboard.html"
+---
+
+[[Knowledge Base/Knowledge Base|Knowledge Base index]]
+
+# Operations Hub and dashboards: delivery visibility
+
+> [!info] Source coverage
+> Working knowledge base | Source review: November 18, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+
+## Project overview
+
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 18, 2026. Feature descriptions do not imply Production readiness.
+
+### Purpose and boundaries
+
+The Operations Hub and dashboards provide delivery visibility, repair/health views, and navigation to operator tools. They are consumers of delivery data and service integrations. They should not be treated as proof that underlying ingestion or repair operations succeeded.
+
+### Features and scope
+
+- Delivery progress, repair/health views and operator navigation.
+- GDY hall/platform exports with Vera / E6 selection; current E6 scope includes both compute and gateway racks.
+- Reported 15-minute exports to Object Storage, backend validation and separate Redis caches.
+- UI selection by hall/platform with isolated metrics; a local Object Storage test reports two E6 compute and one gateway rack, with full Production validation still unverified.
+
+### People and responsibilities
+
+These are people identified in the reviewed sources. Contributor or contact status does not establish formal ownership. Unconfirmed owners remain marked.
+
+| Person or team | Role supported by the evidence |
+| --- | --- |
+| Darsh Parikh | GDY export, storage and IAM work, AI2CO-1620. |
+| Sreeram Kollu | GDY backend ingestion and dashboard/UI integration, AI2CO-1621. |
+| MuthuKutti Raja Selvakumar; Himanshu Anil Joshi | Dashboard architecture and integration contacts. |
+| Pratima Yadav | Bounce-report analysis and timeout/cron remediation follow-up in the November 16–17 AI summaries. |
+
+### ROMA and GoBig delivery
+
+ROMA delivery, post-handover, and network queues were present in dashboard comparisons. GoBig adds site/hall visibility and repair health to support capacity delivery. The November 6 thread challenged a readiness statement because GDY was absent from the ingestion dashboard. The November 12 work split documents planned integration, not completed onboarding.
+
+[[#Changes, newest first|See dated changes and their source links below.]]
+
+### Current project context
+
+**Reviewed November 18, 2026:** Current E6 scope includes compute and gateways. A manual export/local test reports two compute and one gateway rack. Backend package failure is reported recovered; bounce reporting is published but data correctness remains open. [November 17: E6 compute/gateway validation](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794958424757819>); [November 17–18: backend startup failure and reported recovery](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794965703672909>); [November 17 bounce-report/SOP discussion: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpTAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+## Changes, newest first
+
+Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 18, 2026: incremental update
+
+New source evidence from November 17–18. Reported tests and recovery are attributed to source authors; no project-system actions were performed in this review.
+
+**E6 scope changed:** Burninator confirms compute and gateway racks both go through Bootstrap and burn-in. Backend PR #49 and UI PR #45 implement Vera/E6 selection with E6 covering both rack types. Darsh reports a successful manual export, all six datasets validated, and local end-to-end testing against real Object Storage showing two compute and one gateway rack. This supersedes the earlier gateway exclusion; complete Production validation is not established.
+
+**Shared backend failure:** image 1.0.449 crashed on startup because the GPU collector imported app.ots_data_collector while the deployed API starts under backend.app. Himanshu identified the package mismatch; Darsh later reported all environments healthy after the fix. Database-migration completeness was separately queried and not confirmed by the retrieved thread.
+
+**Bounce report:** the November 17 AI summary reports Production publication but severely incomplete counts due to database timeouts/cron failure. This supersedes the earlier not-yet-published status, not the accuracy gap. The summary’s normalization counts are internally inconsistent and are not adopted.
+
+New API-first executive reporting work is documented in [[Knowledge Base/Executive Reporting and GoBig Metrics/Executive Reporting and GoBig Metrics|Executive Reporting and GoBig Metrics]].
+
+**Sources:** [November 17: Burninator gateway-scope confirmation](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794949323529189>); [November 17: E6 compute/gateway validation](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794958424757819>); [November 17–18: backend startup failure and reported recovery](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794965703672909>); [November 17 bounce-report/SOP discussion: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpTAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 17 executive-metrics meeting: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpUAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+### November 17, 2026: incremental update
+
+New evidence from November 14–17. Slack statements and emailed portfolio content are distinguished from Zoom AI meeting summaries. Source-reported tests were not independently rerun.
+
+**GDY progress, with limited verification:** the November 16 Zoom AI summary reports the cron work displaying E6/device data and the three export feeds connected. This is newer reported progress than the earlier missing-data finding, but the dedicated Inventory thread contains no closure, record-level reconciliation or end-to-end Production evidence. Keep the three-source architecture; validate live data before closing the Inventory gap.
+
+**Bounce reporting:** Pratima described a report of CPVTier1-to-Tango/AI handoffs returned without useful automated action, grouped by error signature to find runbook gaps. Its demo failed and Production deployment remained an action item in the summary. It references November 2–8 and November 9–15 data. Prioritization needs more than bounce rate alone. No unverified coverage-gain percentage is adopted.
+
+**Reporting work:** CP reporting structure, coverage metrics, T2 and Grafana were discussed. The AI summary assigns T2/Grafana work to Iris and reporting work to a person transcribed as Ilias; confirm that identity before formal ownership assignment. The exact metric definitions remain open.
+
+**Sources:** [November 16 Asgard standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpLAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 16 bounce-report discussion: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpMAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 16 leadership discussion: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpNAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+#### Overview context retained from the prior review
+
+**Current reporting scope, reviewed November 17:** includes GDY hall/platform views, bounce-report analysis by error signature, and proposed CP/coverage metrics. E6 display progress is reported through an AI meeting summary; Production reconciliation and bounce-report deployment remain unverified. Pratima is the source-identified bounce-report contributor; Ritesh requested backlog prioritization. [November 16 Asgard standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpLAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 16 bounce-report discussion: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpMAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+### November 14, 2026: incremental update
+
+**Reported implementation:** three independent database export jobs → separate Object Storage prefixes → backend ingestion/validation → independent Redis caches → UI source selection. Sources are DH1 Vera, DH1 E6 compute, and DH2 Vera. E6 gateways are explicitly excluded. This replaces the earlier two-hall-only architecture inference.
+
+Darsh reports all three manual exports validated and jobs enabled every 15 minutes. Backend PR #3 covers export generators, SQL and source contracts; Backend PR #5 covers ingestion, validation and caches; UI PR #3 isolates metrics to the selected hall/platform. A November 13 deployment notice describes deploying the merged changes, but does not prove completed Production validation.
+
+**Infrastructure:** bucket and scoped database-write/Hub-read IAM were reportedly created manually. Shepherd PR #2945 needs state adoption before future deployment. A later warning says Production flock compiles must include Shepherd PR #2956/latest commit to avoid reverting required Data Layer app state. Do not treat these as interchangeable changes.
+
+**E6 data blocker:** reported Inventory query results show E6 compute model/position records without linked rack-instance/asset serial records. Fourteen Vera racks exported; E6 compute did not. Darsh is coordinating with Inventory. Export validation does not close missing inventory data.
+
+**Open metrics question:** a November 13 review questions whether the dashboard’s Blocked classification threshold matches actual progression gates. This is not an approved rule change.
+
+**Sources:** [November 13: three export jobs and infrastructure](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794599776533829>); [November 13: GDY application deployment notice](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794604296907969>); [November 12–13: missing E6 Inventory links](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794543738343739>); [November 13: Data Layer deployment dependency](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794623511578329>); [Zoom AI summary received November 13: Asgard standup](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAK6VuQAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+Authoritative design pointer, not retrieved: [GDY architecture and rollout](<https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22623950273>).
+
+### November 12, 2026: initial research snapshot
+
+Initial findings, risks, open questions and source links. Newer entries supersede older status where they differ; stable project explanations have moved to the overview above.
+
+#### GoBig data integration
+
+A November 12 ownership split identifies the GDY onboarding work:
+
+- AI2CO-1620, Darsh Parikh: Object Storage, IAM/connectivity, and per-hall database exports for `gdy1.dh1` and `gdy1.dh2`, with validation and monitoring.
+- AI2CO-1621, Sreeram Kollu: configure GDY sources, make required poller changes, integrate repairs/health, and display one selected data hall at a time.
+
+**Architecture inference:** these tasks imply a pipeline from per-hall database exports through Object Storage and backend polling to UI views. Exact formats, schemas, schedules, and failure behavior require code or design review.
+
+Valid empty exports were explicitly acceptable for implementation, so lack of rack data was not considered a blocker for setup. Empty data does not prove that live data ingestion works.
+
+#### Known limitations and risks
+
+- November 5: ROMA-related queues showed six-day-old data in both old and new dashboards. Staleness was observed; a failed cron job was not established.
+- November 10: GoBig UI migration was available for review, but Ticket Wizard testing lacked coverage.
+- A November 11 PR proposed pausing Tango from the Ops Hub. A review request is not evidence that this control is deployed.
+
+#### Contacts and recommended specification
+
+Contacts include MuthuKutti Raja Selvakumar, Himanshu Anil Joshi, Darsh Parikh, and Sreeram Kollu. Confirm source ownership separately from UI/backend ownership.
+
+**Recommendation:** document a data contract with source timestamp, last successful export/import, freshness threshold, empty versus failed state, hall selection, reconciliation totals, and alert ownership. Require a live GDY export-to-UI trace before closing readiness.
+
+#### Evidence
+
+- [November 12: GDY dashboard work and ownership](<https://oracle.enterprise.slack.com/archives/C0C2LFM81RQ/p1794473033469599>)
+- [November 5: portal parity review](<https://oracle.enterprise.slack.com/archives/C0CE5HRKCMD/p1793889296609279>)
+- [November 10: GoBig UI migration and missing test coverage](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794332105514739>)
+
+---
+
+Facts are attributed to source discussions and labeled meeting-summary evidence. Inferences and recommendations are labeled. Reported tests are tests described by source authors; no project systems or deployments were tested in this review. Follow the checkpoint in the index for updates.

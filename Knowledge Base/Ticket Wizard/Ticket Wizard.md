@@ -1,0 +1,131 @@
+---
+title: "Ticket Wizard"
+type: "project"
+tags: ["knowledge-base", "project"]
+created: "2026-11-18"
+modified: "2026-11-18"
+source_review_date: "2026-11-18"
+research_checkpoint: "KB-2026-11-18-01"
+source_html: "02-ticket-wizard.html"
+---
+
+[[Knowledge Base/Knowledge Base|Knowledge Base index]]
+
+# Ticket Wizard: operator workflow and cloud integration
+
+> [!info] Source coverage
+> Working knowledge base | Source review: November 18, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+
+## Project overview
+
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 18, 2026. Feature descriptions do not imply Production readiness.
+
+### Purpose and scope
+
+Ticket Wizard is an operator-facing application used to inspect repairs, comments, and investigations. The sources identify Commercial HPC, BMP, RPR, manufacturing, and GoBig experiences. Their deployment and validation status must be tracked separately.
+
+### Features and scope
+
+- Operator investigations, repair comments and history.
+- Commercial HPC, BMP, RPR, manufacturing and GoBig experiences.
+- Cloud UI/backend with a local agent for applicable workflows.
+- Tango model integration and model switching are proposed work, not confirmed deployed features.
+
+### People and responsibilities
+
+These are people identified in the reviewed sources. Contributor or contact status does not establish formal ownership. Unconfirmed owners remain marked.
+
+| Person or team | Role supported by the evidence |
+| --- | --- |
+| Himanshu Anil Joshi; MuthuKutti Raja Selvakumar | Source-identified Ticket Wizard contacts. |
+| Nikhil Mollay; Yasser Lahrach | UI/backend integration and migration discussions. |
+| Roman Goncharuk | Rollout and validation coordination in the cited discussions. |
+
+### Architecture and integration
+
+The evidenced architecture has a cloud UI, backend/Operations Hub integration, and a local operator agent for applicable workflows. Agent output references workspace setup, HoPS CLI, allproxy, cloud connectivity, and reconnect behavior. This establishes a hybrid cloud/local boundary, but does not establish the full network protocol or security model.
+
+Repair comments and event history are downstream dependencies. Tango operations that are not persisted by FRMS cannot reliably appear in Ticket Wizard. GoBig portal access also required UI/backend signing changes according to a November 6 review request. The source does not establish that those changes were deployed in every environment.
+
+### ROMA and GoBig delivery
+
+For ROMA, Ticket Wizard supports operator investigations and repair visibility. For GoBig, it provides the operator interface and operational calendar as the team delivers capacity and stabilizes automation. Its value depends on correct repair history, current data, working local agents, and usable authentication.
+
+[[#Changes, newest first|See dated changes and their source links below.]]
+
+### Current project context
+
+**Reviewed November 18, 2026:** Local-agent keepalive disconnects are reported under HUB-10208. Tango pairing requires a design/UX review before Production delivery, according to an AI summary. [November 17: Ticket Wizard keepalive disconnect / HUB-10208](<https://oracle.enterprise.slack.com/archives/C0C309HSL2W/p1794948580737929>); [November 17 Asgard standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpPAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+## Changes, newest first
+
+Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 18, 2026: incremental update
+
+New source evidence from November 17–18. Reported tests and recovery are attributed to source authors; no project-system actions were performed in this review.
+
+**Agent reliability:** HUB-10208 reports local-agent ConnectionClosedError/1011 keepalive ping timeouts on November 17. No fix or successful retest is present in the retrieved thread.
+
+**Pairing release held:** the November 17 AI standup summary says the current Tango pairing UI/UX does not match the agreed design and should not be delivered to Production before review with Himanshu and Oleksii. A setup session and download readiness were discussed as next steps, not completed acceptance. Iris is assigned T2 metric emission for GoBig Ticket Wizard.
+
+Deployment resources for Ticket Wizard and GoBig Ticket Wizard completed in the cited Sydney release while the shared dashboard backend was still failing. Resource completion alone is not user-workflow validation.
+
+**Sources:** [November 17: Ticket Wizard keepalive disconnect / HUB-10208](<https://oracle.enterprise.slack.com/archives/C0C309HSL2W/p1794948580737929>); [November 17 Asgard standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpPAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 17–18: backend startup failure and reported recovery](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794965703672909>).
+
+### November 17, 2026: incremental update
+
+New evidence from November 14–17. Slack statements and emailed portfolio content are distinguished from Zoom AI meeting summaries. Source-reported tests were not independently rerun.
+
+**Integration progress, not Production acceptance:** the November 16 AI summary reports local validation and preproduction deployment for Tango agent pairing, with service-to-service/session issues unresolved. Gustavo and Mohamed are to work through the integration; the summary describes a frontend-to-Tango-backend approach, which still needs an authoritative contract and security review before being treated as final architecture.
+
+Hajar was asked to arrange installation/overview training for US engineers. The operations calendar has a November 16 roll-forward notice for an Add Coverage submission fix; no completed validation appears in that notice.
+
+A UI PR proposes repair-order state in the active-repair table and keeping feedback accessible while a drawer is open. This is a review request, not proof of availability.
+
+**Sources:** [November 16 Asgard standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpLAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 16: Add Coverage release notice](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794882907149149>); [November 16: active-repair-state UI review](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794826194997469>).
+
+#### Overview context retained from the prior review
+
+**Integration status, reviewed November 17:** Tango pairing is reported in preproduction, with service-to-service/session issues unresolved. Calendar and repair-table UI changes have rollout/review evidence but not completed acceptance. [November 16 Asgard standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpLAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 16: active-repair-state UI review](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794826194997469>); [November 16: Add Coverage release notice](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794882907149149>).
+
+### November 14, 2026: incremental update
+
+A November 13 announcement shares a GoBig application demo covering Ticket Wizard. The recording itself was not reviewed. The recovered November 12 Zoom AI summary describes Gustavo’s POC for using Tango models in GoBig Ticket Wizard, with Mohamed asked to integrate it and support model switching. This is requested integration work, not a deployed feature.
+
+The November 13 summary distinguishes working local agent pairing from unresolved cloud access to the Tango API. Do not equate portal migration with agent connectivity readiness. No new source closes all earlier test/history parity gaps.
+
+The November 10 onboarding summary describes Ticket Wizard as L3, the operator-assisted fallback after L1 rules and L2 Tango. This is an operational tier model; it is distinct from manufacturing L10/L11 test levels.
+
+**Sources:** [November 13: GoBig/Ticket Wizard demo announcement](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1794597963076329>); [Zoom AI summary received November 12: Asgard standup](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAK6VuOAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [Zoom AI summary received November 13: Asgard standup](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAK6VuQAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [Forwarded Zoom AI summary: GoBig readiness discussion, November 10](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAK6VuMAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+### November 12, 2026: initial research snapshot
+
+Initial findings, risks, open questions and source links. Newer entries supersede older status where they differ; stable project explanations have moved to the overview above.
+
+#### Current deployment evidence
+
+The November 11 announcement first described Commercial HPC on Gamma and a November 12 cutover for the remaining wizards. A later reply reports that migration succeeded directly to DevOps Production and supplies [the Production operations calendar](<https://devops.oci.oraclecorp.com/ai2-operation/ticket-wizard/operation-calendar>). Treat this as a reported migration outcome. It is not proof that all variants and agent operations passed validation.
+
+#### Risks and open specification details
+
+- On November 10, the migration discussion explicitly said Ticket Wizard had not been tested because capacity was unavailable. Later evidence is needed to close that coverage gap.
+- The November 5 parity review observed 90 saved Commercial investigations in the old portal and zero in the new portal. Cause and expected migration behavior were unconfirmed.
+- Local agent health returned login HTML instead of JSON during that review; pairing was untested. Separate later reports showed agent keepalive timeouts. These are observed symptoms, not a proven common root cause.
+- Exact backend APIs, persistence schema, authorization model, data retention, and rollback strategy were not available in the reviewed sources.
+
+#### Contacts and acceptance criteria
+
+Source-identified contacts include Himanshu Anil Joshi, MuthuKutti Raja Selvakumar, Nikhil Mollay, Yasser Lahrach, and Roman Goncharuk. Confirm one accountable owner per wizard and environment.
+
+**Recommendation:** validate sign-in, old-link redirects, agent pairing, repair/history parity, GoBig-specific actions, and operator access before treating migration as operational readiness.
+
+#### Evidence
+
+- [November 11–12: Ticket Wizard migration, including Production correction](<https://oracle.enterprise.slack.com/archives/C0C309HSL2W/p1794424904239169>)
+- [November 10: GoBig UI migration and missing test coverage](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794332105514739>)
+- [November 5: portal parity review](<https://oracle.enterprise.slack.com/archives/C0CE5HRKCMD/p1793889296609279>)
+
+---
+
+Facts are attributed to source discussions and labeled meeting-summary evidence. Inferences and recommendations are labeled. Reported tests are tests described by source authors; no project systems or deployments were tested in this review. Follow the checkpoint in the index for updates.

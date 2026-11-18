@@ -1,0 +1,134 @@
+---
+title: "Otter"
+type: "project"
+tags: ["knowledge-base", "project"]
+created: "2026-11-18"
+modified: "2026-11-18"
+source_review_date: "2026-11-18"
+research_checkpoint: "KB-2026-11-18-01"
+source_html: "04-otter.html"
+---
+
+[[Knowledge Base/Knowledge Base|Knowledge Base index]]
+
+# Otter: procedures, work orders, and human repair
+
+> [!info] Source coverage
+> Working knowledge base | Source review: November 18, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+
+## Project overview
+
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 18, 2026. Feature descriptions do not imply Production readiness.
+
+### Purpose
+
+Otter manages repair procedures and work orders for human execution. The integration discussions cover CHS, GPU repair, network repair, team routing, compatible replacement parts, and coordination with C&C. This is Oracle’s repair project, not the unrelated Otter.ai transcription product.
+
+### Features and scope
+
+- Human repair procedures and work orders.
+- Procedure IDs/versions, team routing and eligibility requirements.
+- Inventory lookup for compatible replacement parts.
+- Follow-up procedures and C&C-controlled blocked state.
+- Next Action cannot engage NMC in the reviewed routing model.
+
+### People and responsibilities
+
+These are people identified in the reviewed sources. Contributor or contact status does not establish formal ownership. Unconfirmed owners remain marked.
+
+| Person or team | Role supported by the evidence |
+| --- | --- |
+| Nikunj Desai | Otter integration, procedure guidance and fix updates. |
+| Brian Shook | Training and repair-process clarification. |
+| Javier de Paula; William Yoon | Otter integration contacts in the cited threads. |
+| NRE/NHI runbook owner | Owner and procedure-registration responsibility still need confirmation. |
+| Taranjeet Singh | Authored the missing-BMC-IP procedure draft; review remains open. |
+
+### Architecture and contracts
+
+Tango recommends a procedure and associated eligibility requirements. C&C evaluates the recommendation and creates Otter work through Kafka. Otter returns work-order results. Procedure IDs and versions must be coordinated among runbook owners, Tango, and Otter registration.
+
+Otter calls an Inventory API using the serial number of the failed part; Inventory returns compatible spare inventory. The exact endpoint and compatibility algorithm were not reviewed. C&C blocked state overrides the operator’s Otter state, and C&C notifies Otter when the block is released.
+
+### Continuation behavior
+
+A procedure can specify a next-action follow-up procedure. C&C then creates another Otter work order under the same repair order. If none is supplied, C&C advances to validation. As of the November 10 clarification, the contract’s “Engage Tango” option was not implemented in Otter or C&C. Do not design a successful-procedure loop that assumes automatic Tango reassessment.
+
+### ROMA and GoBig delivery
+
+Existing ROMA GPU/switch repair teams asked how to migrate SOPs and OTS-linked automation to Otter for V2. GoBig relies on those registered procedures for repair actions that automation cannot complete. Relevant acceptance cases include optic cleaning/replacement, CT replacement, and network-device workflows, but the reviewed sources do not prove that all are production-ready.
+
+[[#Changes, newest first|See dated changes and their source links below.]]
+
+### Current project context
+
+**Reviewed November 18, 2026:** Creation-acknowledgement failures and the blocked post-repair test remain open; prior isolated success does not establish stability. [November 17: missing Otter creation acknowledgement recurs](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1794941133923959>); [November 17: blocked validation-test follow-up](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1794948882976499>).
+
+## Changes, newest first
+
+Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 18, 2026: incremental update
+
+New source evidence from November 17–18. Reported tests and recovery are attributed to source authors; no project-system actions were performed in this review.
+
+Creation-acknowledgement failures recurred in November 17 testing. Do not treat the earlier one-repair success as general recovery. C&C cancellation changes are being rolled out/reviewed, while older affected work needs manual reconciliation and a successful downstream terminal transition must still be verified.
+
+The November 17 follow-up still asks for the C&C-blocked work order to be completed so the validation phase can run. The November 18 continuation discussion still asks how to operate without Engage Tango. These are open workflow gaps, not new implemented features.
+
+**Sources:** [November 17: missing Otter creation acknowledgement recurs](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1794941133923959>); [November 17–18: cancellation workaround release and manual reconciliation](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1793654706479429>); [November 17: blocked validation-test follow-up](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1794948882976499>); [November 18: Engage Tango workaround still requested](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1794998073928899>).
+
+### November 17, 2026: incremental update
+
+New evidence from November 14–17. Slack statements and emailed portfolio content are distinguished from Zoom AI meeting summaries. Source-reported tests were not independently rerun.
+
+- **Procedure owner and execution team differ:** Nikunj’s review says the authoring team should own the missing-BMC-IP procedure while CHS executes it. Authors should specify applicable custody, physical-access and sanitization eligibility, and name an actionable escalation team. Taranjeet submitted a draft; approval is not established.
+- **Demo procedure is not a Production procedure:** Nikunj identifies the CPVTier1 NextStep demo procedure as unmaintained and recommends Generic Manual Triage instead. Generic Manual Triage can be assigned to a selected team; the AI2CO NVSwitch fallback instruction is a particular workflow choice.
+- **C&C block behavior:** blocked work orders cannot start a guided procedure. CHSSW-861 tracks a clearer message, not evidence that the underlying block should be bypassed.
+- **Cancellation caveat:** new creation acknowledgement is confirmed, but an old work order marked Finished may still lack its terminal event. Dev was reported stable for testing on November 15; that statement is not a Production readiness claim.
+
+**Sources:** [November 16: procedure ownership and eligibility review](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1794893577313949>); [November 16: replace obsolete demo procedure](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1794873946901379>); [November 16: NVSwitch routing instructions](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1794887182772839>); [November 16: C&C-blocked work order and CHSSW-861](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1794855559251559>); [November 14–15: created event recorded; old terminal-event caveat](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1794673915989589>).
+
+#### Overview context retained from the prior review
+
+**Procedure model, reviewed November 17:** procedure ownership and execution team are distinct. The authoring team owns the cited draft; CHS executes it. Name eligibility requirements and escalation teams explicitly. Use maintained Generic Manual Triage rather than the obsolete CPVTier1 demo procedure. [November 16: procedure ownership and eligibility review](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1794893577313949>); [November 16: replace obsolete demo procedure](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1794873946901379>).
+
+### November 14, 2026: incremental update
+
+- CHSSW-165 addresses missing position_id in work-order created/terminal responses. A fix is reported in predev, with one subsequent successful cancellation. Older repairs remain unresolved.
+- Nikunj clarifies that directly changing procedure assignment does not immediately notify C&C; terminal and timeline messages carry details. The thread raises, but does not resolve, whether eligibility is rechecked before that change. Treat this as an open control question.
+- Next Action cannot engage NMC. Nikunj identifies NMC as a service team rather than an operations team in this routing model. The proposed CHS-to-NMC missing-BMC-IP workflow needs an explicit supported integration path.
+- Otter for RMC training is now available through Oracle Learning, with an overview guide and training recording shared for GoBig operators. Resources are linked below; the recording was not reviewed.
+
+**Training:** [Otter training recording](<https://otube.oracle.com/media/Otter+Training+Overview+for+V2+Go+Big/1_tw94wu2v/422967572>); [Repair V2 and Otter Overview Guide](<https://confluence.oraclecorp.com/confluence/display/CHS/Repair+V2+and+Otter+Overview+Guide>).
+
+**Sources:** [November 13–14: CHSSW-165 cancellation thread](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1794559020295089>); [November 13: changing a procedure does not immediately notify C&C](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1794598760979839>); [November 13: Next Action cannot engage NMC](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1794633155357959>); [November 13: Otter training and overview guide](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1794597524626569>).
+
+### November 12, 2026: initial research snapshot
+
+Initial findings, risks, open questions and source links. Newer entries supersede older status where they differ; stable project explanations have moved to the overview above.
+
+#### Environment and operational risks
+
+- November 10: Otter advised Gamma for preproduction testing because Beta pointed to a development instance. Verify environment mapping again before testing.
+- November 12: a conditional work-order assignment with a fresh ETag returned HTTP 400 and left the work order unassigned. The rejected field was still under investigation.
+- The Tango-to-C&C eligibility contract failed in a November 12 HOST_LINK_REPAIR test. This prevented Otter work-order creation despite successful assessment.
+- New routing-team enums require contract updates and matching client versions; one team’s update alone is insufficient.
+
+#### Ownership and open questions
+
+Source contacts: Nikunj Desai, Brian Shook, Javier de Paula, and William Yoon. NRE/NHI must identify the network runbook owner and registration responsibility. Confirm procedure version lifecycle, validation rules, assignment eligibility, cancellation behavior, and supported follow-up actions.
+
+#### Evidence
+
+- [November 10: inventory compatibility and C&C blocked state](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1794332266974239>)
+- [November 6–10: procedure continuation and Tango reassessment](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1793988204034739>)
+- [November 10: Otter preproduction environment clarification](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1794339808625269>)
+- [November 12: Otter assignment API rejection](<https://oracle.enterprise.slack.com/archives/C0BK67TT202/p1794504803068249>)
+- [November 12: failed Tango → C&C → Otter handoff](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1794509255789039>)
+- [September 28: proposed network-device repair integration](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1790639226941289>)
+- [October 22: protobuf and CloudEvents contract references](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1792703216979039>)
+
+---
+
+Facts are attributed to source discussions and labeled meeting-summary evidence. Inferences and recommendations are labeled. Reported tests are tests described by source authors; no project systems or deployments were tested in this review. Follow the checkpoint in the index for updates.

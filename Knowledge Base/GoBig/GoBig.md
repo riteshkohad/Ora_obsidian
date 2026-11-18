@@ -1,0 +1,156 @@
+---
+title: "GoBig"
+type: "project"
+tags: ["knowledge-base", "project"]
+created: "2026-11-18"
+modified: "2026-11-18"
+source_review_date: "2026-11-18"
+research_checkpoint: "KB-2026-11-18-01"
+source_html: "10-gobig.html"
+---
+
+[[Knowledge Base/Knowledge Base|Knowledge Base index]]
+
+# GoBig: delivery architecture and readiness dependencies
+
+> [!info] Source coverage
+> Working knowledge base | Source review: November 18, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+
+## Project overview
+
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 18, 2026. Feature descriptions do not imply Production readiness.
+
+### Delivery objective
+
+The November 9 launch announcement sets two objectives: deliver GPU capacity to customers, and stabilize tools/processes while exercising automation, dashboards, and pipelines. The operating approach begins with a war room and transitions to standard delivery as the system stabilizes.
+
+### Features and scope
+
+- GPU capacity delivery and stabilization of delivery tools/processes.
+- Vera Rubin/E6 runbooks, repair orchestration, human procedures and validation.
+- Ticket Wizard, operational dashboards and GDY data onboarding.
+- Operational readiness, training, access and global shift coordination; actual ingestion status and end-to-end readiness remain unverified.
+
+### People and responsibilities
+
+These are people identified in the reviewed sources. Contributor or contact status does not establish formal ownership. Unconfirmed owners remain marked.
+
+| Person or team | Role supported by the evidence |
+| --- | --- |
+| Oleksii Korshenko | Delivery-team launch plan and operating direction. |
+| Hajar Belmehdi | Operational readiness tracker, runbook coordination and operator preparation. |
+| Darsh Parikh | Runbooks, E6 dependencies and GDY exports. |
+| Himanshu Anil Joshi; MuthuKutti Raja Selvakumar; Sreeram Kollu | Application/dashboard integration contacts; consult the individual project pages for scope. |
+| Tango, FRMS/C&C, Otter, Inventory and Burninator teams | Cross-team integration dependencies; a complete program RACI is not established. |
+| Ritesh Kohad | Named with Oleksii in the November 16 portfolio project row; standup and CP-status coordination described in the leadership AI summary. |
+
+### Architecture map
+
+**Working integration model:** delivery/testing services generate results and repair needs; Repair V2/C&C orchestrates repair state and prerequisites; Tango performs assessment/automation; Otter handles human procedures; validation confirms repair outcome; Ticket Wizard and dashboards expose work and progress. This synthesis combines several source scenarios. A single authoritative end-to-end GoBig design was not available.
+
+### Project contributions
+
+- Tango: adapt and test runbooks for Vera Rubin and E6, including host/ILOM connectivity and appropriate failure context.
+- Repair V2/C&C: coordinate Inventory, diagnostics, assessment, procedures, state, and event history.
+- Otter: register and execute procedures, route teams, and identify compatible spares.
+- Ticket Wizard: provide operator access, repair visibility, and the operations calendar.
+- Dashboard/GDY pipeline: ingest per-hall data and combine repair/health information.
+- DevOps migration: preserve usable operator access and functional parity during cutover.
+- Burninator/Warminator: testing, validation, and the cited post-handover diagnostic integration.
+
+[[#Changes, newest first|See dated changes and their source links below.]]
+
+### Current project context
+
+**Reviewed November 18, 2026:** AGA4 GPU ingestion now targets November 20; E6/Ring-1 has no confirmed start date. NVSwitch live testing remains blocked by credential configuration. Executive reporting has a new API-first integration plan. [November 18: AGA4 ingestion update](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1794996327604319>); [November 18: NVOS credential-loading block / TANGO-963](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1794988061436129>); [November 17 executive-metrics meeting: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpUAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+## Changes, newest first
+
+Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 18, 2026: incremental update
+
+New source evidence from November 17–18. Reported tests and recovery are attributed to source authors; no project-system actions were performed in this review.
+
+**Latest ingestion plan:** Hajar’s November 18 update moves AGA4 GPU ingestion two days to a November 20 target. E6/Ring-1 is not ready because of outstanding dependencies and has no confirmed date. This supersedes November 18 ingestion expectations. It is not an actual-start report or a revision of every site’s energization plan.
+
+**NVSwitch readiness:** authoring refresh recovered after a service restart, but a missing NVOS configuration section still blocks live testing under TANGO-963; TANGO-962 tracks resilience. The NVSwitch AI summary identifies Pratikshya’s team as leading the work, with Darsh having transferred stories; it is not a complete RACI or acceptance definition.
+
+**Data and operations:** E6 dashboard scope now includes compute and gateways, with a reported successful local test. Interim service investigation routes to AI2CO/Jira SD; automatic Jira monitoring and successful-Otter-to-Tango continuation remain gaps. Executive metrics are being designed API-first, with event streaming a later phase.
+
+**Sources:** [November 18: AGA4 ingestion update](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1794996327604319>); [November 18: release-refresh recovery and TANGO-962](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1794982702001639>); [November 18: NVOS credential-loading block / TANGO-963](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1794988061436129>); [November 17 NVSwitch ownership discussion: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpSAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 17: E6 compute/gateway validation](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794958424757819>); [November 18: interim service-team routing instruction](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1794996719190229>); [November 17 executive-metrics meeting: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpUAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+### November 17, 2026: incremental update
+
+New evidence from November 14–17. Slack statements and emailed portfolio content are distinguished from Zoom AI meeting summaries. Source-reported tests were not independently rerun.
+
+**Latest reported portfolio plan:** a Confluence notification received November 16 defines GoBig readiness as Tango L2 automation, NVSwitch operations, Repair V2 integration and operator tooling for detection, diagnostics, recovery and escalation. It names Ritesh Kohad and Oleksii Korshenko in the project row.
+
+| Site | Racks | Planned energization |
+| --- | --- | --- |
+| AGA4 | 28 | November 18, 2026 |
+| Shackleford | 56 | November 20, 2026 |
+| Fargo | 56 | November 23, 2026 |
+
+This is a dated plan, not an actual-start report. It is the latest retrieved schedule and supersedes earlier plans for planning purposes. The November 16 AI standup summary also mentions November 18 ingestion/Ring 1, but energization, ingestion and release are distinct milestones.
+
+**Coverage:** portfolio reports 15/20 bootstrap runbooks successfully tested (75%); NVSwitch testing remains ongoing and its readiness milestone is In Progress with a November 17 due date. Other milestones are labeled Done. Those labels are source-reported program status, not closure of every open integration defect.
+
+**Remaining risks:** kill switch needs releases/testing; E6 tools and credential-loader separation remain open; service-team escalation lacks a confirmed GoBig continuation path; routing updates require appropriate procedures and team metadata. GDY data display is reported improved, while complete Production acceptance is not verified.
+
+The leadership AI summary assigns Ritesh project/standup and CP-status coordination with Hajar’s support. This is meeting-summary evidence, not a complete approved RACI.
+
+**Sources:** [November 16 portfolio update received through Confluence email](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQRxXIAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 16 Asgard standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpLAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 16 leadership discussion: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpNAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 16: kill switch not ready](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1794866290641709>); [November 16: NVSwitch credential-loader dependency](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1794848020227349>); [November 16: service-team escalation gap](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1794864232398759>); [November 16: NVSwitch routing instructions](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1794887182772839>).
+
+#### Overview context retained from the prior review
+
+**Current plan, reviewed November 17:** the November 16 portfolio update lists Ritesh Kohad / Oleksii Korshenko and planned energization of AGA4 November 18, Shackleford November 20, and Fargo November 23. It reports 15/20 bootstrap runbooks tested and NVSwitch readiness In Progress. Hajar supports operational tracking; formal full-program RACI remains unverified. [November 16 portfolio update received through Confluence email](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQRxXIAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+### November 14, 2026: incremental update
+
+Hajar published a [Go Big Operational Readiness tracker](<https://confluence.oraclecorp.com/confluence/display/AI2/Go+Big+Operational+Readiness>) on November 13 covering runbooks, channels/escalation, staffing, roles, access, and training. The November 13 summary discusses readiness for the following Monday/Tuesday, consistent with a November 16-era target, but actual ingestion start and completion remain unverified. Preserve the earlier November 11/16 schedule discrepancy until an accountable owner closes it.
+
+**Architecture progress:** GDY now uses three hall/platform export sources and isolated backend caches/UI metrics. Missing E6 compute Inventory links remain a data dependency. A deployment notice is not completed end-to-end acceptance.
+
+**Repair dependencies:** TANGO-921 remains a schema/client alignment gap. CHSSW-165 has a reported predev fix and one successful new cancellation; older repairs still need reconciliation. Next Action cannot engage NMC, and automatic post-success Tango engagement remains unimplemented in the reviewed thread.
+
+**Operator readiness:** the ingestion team is described as operating 24 hours across India, Morocco, USA and Mexico. Otter training and a GoBig/Ticket Wizard demo were shared. Training availability does not establish completed training or access.
+
+**Operational model from a Zoom AI summary:** L1 rules attempt bounded remediation; L2 Tango assesses cases requiring runbooks; L3 Ticket Wizard supports manual investigation. Keep this model distinct from manufacturing L10/L11 test levels.
+
+**Sources:** [November 13: operational readiness tracker](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1794581546682409>); [November 13: three export jobs and infrastructure](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794599776533829>); [November 12–13: missing E6 Inventory links](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794543738343739>); [November 13: FRMS reproduction and contract diagnosis](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1794599676735399>); [November 13–14: CHSSW-165 cancellation thread](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1794559020295089>); [November 13: Next Action cannot engage NMC](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1794633155357959>); [November 13: Otter training and overview guide](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1794597524626569>); [Forwarded Zoom AI summary: GoBig readiness discussion, November 10](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAK6VuMAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+### November 12, 2026: initial research snapshot
+
+Initial findings, risks, open questions and source links. Newer entries supersede older status where they differ; stable project explanations have moved to the overview above.
+
+#### Schedule evidence and discrepancy
+
+The November 9 announcement planned AGA4 ingestion on November 11 with 28 Vera Rubin racks, Shackleford energization November 12 with 56 racks, and Fargo November 23 with 56 racks. A November 12 Tango thread instead states ingestion starts November 16. These may describe different scopes or a revised schedule, but neither explanation is verified. Record the discrepancy and obtain one owner-confirmed schedule before using a single date in leadership reporting.
+
+#### Readiness risks
+
+- E6 connectivity and environment prerequisites remained unresolved in the reviewed November 12 discussion.
+- A November 12 preproduction Tango/C&C/Otter handoff failed after successful Tango execution.
+- Successful Otter completion cannot automatically return to Tango using the unimplemented Engage Tango option.
+- GDY export and dashboard integration had newly assigned work on November 12; completion was not verified.
+- Ticket Wizard migration progressed, but earlier missing test coverage requires explicit closure.
+- Timeline publication and API readback can diverge due to consumer failures.
+
+#### Recommended delivery control
+
+Use a readiness matrix per site, hardware type, environment, and delivery phase. Require links to actual end-to-end evidence and an accountable owner for each open dependency. Track deployment, test completion, and production validation separately. Oleksii Korshenko authored the delivery-team launch plan; technical contacts are listed in the individual project articles.
+
+#### Evidence
+
+- [November 9: GoBig delivery launch plan](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1794257299729909>)
+- [November 12: E6 connectivity and delivery dependencies](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1794477679930229>)
+- [November 12: failed Tango → C&C → Otter handoff](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1794509255789039>)
+- [November 6–10: procedure continuation and Tango reassessment](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1793988204034739>)
+- [November 12: GDY dashboard work and ownership](<https://oracle.enterprise.slack.com/archives/C0C2LFM81RQ/p1794473033469599>)
+- [November 10: GoBig UI migration and missing test coverage](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794332105514739>)
+- [October 23: timeline consumer incident and partial recovery](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1792741459367289>)
+
+---
+
+Facts are attributed to source discussions and labeled meeting-summary evidence. Inferences and recommendations are labeled. Reported tests are tests described by source authors; no project systems or deployments were tested in this review. Follow the checkpoint in the index for updates.

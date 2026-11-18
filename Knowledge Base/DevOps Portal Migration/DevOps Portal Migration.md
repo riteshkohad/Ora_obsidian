@@ -1,0 +1,127 @@
+---
+title: "DevOps Portal Migration"
+type: "project"
+tags: ["knowledge-base", "project"]
+created: "2026-11-18"
+modified: "2026-11-18"
+source_review_date: "2026-11-18"
+research_checkpoint: "KB-2026-11-18-01"
+source_html: "06-devops-portal-migration.html"
+---
+
+[[Knowledge Base/Knowledge Base|Knowledge Base index]]
+
+# DevOps Portal migration: access, parity, and cutover
+
+> [!info] Source coverage
+> Working knowledge base | Source review: November 18, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+
+## Project overview
+
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 18, 2026. Feature descriptions do not imply Production readiness.
+
+### Project specification
+
+This project moves Operations Hub applications and Ticket Wizard experiences from the Abilene entry points into the DevOps Portal. The reviewed evidence covers navigation, redirects, authentication/signing integration, UI/backend changes, and operational parity.
+
+### Features and scope
+
+- Move Operations Hub and Ticket Wizard access into the DevOps Portal.
+- Preserve redirects, authentication, operator agents and workflow parity.
+- Coordinate application, backend and infrastructure cutover.
+- Related repository migration moves future changes to AI2-Compute-Ops on GitHub; it is separate from the portal UI cutover.
+
+### People and responsibilities
+
+These are people identified in the reviewed sources. Contributor or contact status does not establish formal ownership. Unconfirmed owners remain marked.
+
+| Person or team | Role supported by the evidence |
+| --- | --- |
+| Nikhil Mollay; Yasser Lahrach | Portal integration and migration work. |
+| Roman Goncharuk | Rollout and test-coverage coordination. |
+| Roopa Sri Singam | Portal parity review. |
+| Himanshu Anil Joshi | GoBig application and agent integration discussions. |
+
+### Architecture and integrations
+
+The cutover spans the old application entry point, new portal UI, backend/Hub, and operator agent workflows. The Commercial HPC redirect covers the default landing page and links containing `?team=hpc`. A later migration reply supplies the Production operations calendar and says the team moved directly to Production.
+
+Signing changes and UI/backend pull requests were discussed for GoBig access. The exact auth protocol and backend trust model were not reviewed. Do not infer them from the existence of a signing change.
+
+### ROMA and GoBig role
+
+The portal is the common operator entry point for delivery and repair tools. ROMA depends on continuity of queue/history access. GoBig depends on tested dashboard, Ticket Wizard, and agent workflows during an active ingestion ramp.
+
+[[#Changes, newest first|See dated changes and their source links below.]]
+
+### Current project context
+
+**Reviewed November 18, 2026:** The shared backend import mismatch is reported fixed. Independent functional validation and database-migration completeness remain unverified; pairing and agent reliability are separate gaps. [November 17–18: backend startup failure and reported recovery](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794965703672909>); [November 17: Ticket Wizard keepalive disconnect / HUB-10208](<https://oracle.enterprise.slack.com/archives/C0C309HSL2W/p1794948580737929>).
+
+## Changes, newest first
+
+Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 18, 2026: incremental update
+
+New source evidence from November 17–18. Reported tests and recovery are attributed to source authors; no project-system actions were performed in this review.
+
+The Sydney preproduction rollout exposed a package-import mismatch in the Commercial GPU collector integration, causing repeated backend startup failures and holding the dashboard Helm deployment. The source discussion asks for Dev, then PreProduction, then Production validation. This is a team instruction in that thread, not a claim about formal Oracle policy.
+
+Darsh reports recovery after a fix, and Himanshu explains the app.ots_data_collector versus backend.app mismatch. Changes were said to be in master. This establishes reported recovery, not independent functional testing of every portal feature. Database migration application remains unconfirmed.
+
+Separate Ticket Wizard agent disconnects and pairing UX review remain open despite infrastructure rollout progress.
+
+**Sources:** [November 17–18: backend startup failure and reported recovery](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794965703672909>); [November 17: Ticket Wizard keepalive disconnect / HUB-10208](<https://oracle.enterprise.slack.com/archives/C0C309HSL2W/p1794948580737929>); [November 17 Asgard standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpPAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+### November 17, 2026: incremental update
+
+New evidence from November 14–17. Slack statements and emailed portfolio content are distinguished from Zoom AI meeting summaries. Source-reported tests were not independently rerun.
+
+Nikhil reports his GitHub authentication issue resolved on November 16. Separate same-day reports from Kiran and Roopa show their repository access still needed attention. These are individual outcomes, not evidence of uniform access or a platform outage.
+
+Recent release notices reference backend main-branch deployment, new Shepherd configuration and the calendar submission fix. Notices document rollout activity, not completed validation or the contents of every release.
+
+The November 16 AI summary reports OpsHub-side integration deployed while Tango infrastructure remains outstanding. The separate kill-switch thread explicitly says the end-to-end control still needs infrastructure, Production release and testing. Preserve that cross-team boundary when reporting readiness.
+
+**Sources:** [November 16: Nikhil reports his authentication issue resolved](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794844276297649>); [November 16: Kiran and Roopa GitHub access reports](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794851359142809>); [November 16: backend main-branch release notice](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794850966131189>); [November 16: Add Coverage release notice](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794882907149149>); [November 16 Asgard standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpLAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 16: kill switch not ready](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1794866290641709>).
+
+#### Overview context retained from the prior review
+
+**Access and integration status, reviewed November 17:** Nikhil reports his authentication issue solved; Kiran and Roopa have separate access reports. Hub-side deployment does not establish Tango-side infrastructure or kill-switch readiness. [November 16: Nikhil reports his authentication issue resolved](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794844276297649>); [November 16: Kiran and Roopa GitHub access reports](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794851359142809>); [November 16: kill switch not ready](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1794866290641709>).
+
+### November 14, 2026: incremental update
+
+Oleksii’s November 13 notice deprecates SCM Git repositories for future changes and directs the team to [AI2-Compute-Ops on GitHub](<https://github.oci.oraclecorp.com/AI2-Compute-Ops>). This is source-repository migration, separate from the DevOps Portal UI cutover.
+
+Recent GDY work references ai2-ops-hub-backend and ai2-ops-hub-ui GitHub PRs. The November 13 standup summary says approval lists and artifacts were prepared, while deployment verification was pending. Later Slack reports an unresolved developer GitHub HTTPS authentication problem. Do not infer organization-wide access failure from that individual report.
+
+Data Layer Production releases also have a Shepherd state dependency, and LSEC-to-Hub calls need Tango allowlisting as well as application deployment. Portal availability alone does not establish those integrations.
+
+**Sources:** [November 13: GitHub migration notice](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1794593873693269>); [November 13: three export jobs and infrastructure](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794599776533829>); [November 13: Data Layer deployment dependency](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794623511578329>); [Zoom AI summary received November 13: Asgard standup](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAK6VuQAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+### November 12, 2026: initial research snapshot
+
+Initial findings, risks, open questions and source links. Newer entries supersede older status where they differ; stable project explanations have moved to the overview above.
+
+#### Migration evidence and unresolved parity
+
+The November 5 review observed service portfolio loading errors, different investigation history, local agent health returning login HTML, absent manufacturing navigation, and stale queue data in both portals. These are separate observations; the source did not establish one shared root cause. A changed 360 Observability launch mode opened a separate tab successfully.
+
+The November 10 GoBig discussion confirmed missing Ticket Wizard test coverage. The November 11–12 migration thread later reported Production progress, superseding its initial Gamma wording. This closes neither every parity observation nor every functional test.
+
+#### Owners and acceptance criteria
+
+Source contacts include Nikhil Mollay, Yasser Lahrach, Roman Goncharuk, Roopa Sri Singam, and Himanshu Anil Joshi. Confirm cutover ownership and separate it from service-specific feature ownership.
+
+**Recommended closure:** record per-application Production URL, redirect tests, permission tests, saved-history reconciliation, agent connection results, unresolved defects, and a supported rollback decision. Report deployment and validation as separate statuses.
+
+#### Evidence
+
+- [November 11–12: Ticket Wizard migration, including Production correction](<https://oracle.enterprise.slack.com/archives/C0C309HSL2W/p1794424904239169>)
+- [November 5: portal parity review](<https://oracle.enterprise.slack.com/archives/C0CE5HRKCMD/p1793889296609279>)
+- [November 10: GoBig UI migration and missing test coverage](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794332105514739>)
+
+---
+
+Facts are attributed to source discussions and labeled meeting-summary evidence. Inferences and recommendations are labeled. Reported tests are tests described by source authors; no project systems or deployments were tested in this review. Follow the checkpoint in the index for updates.

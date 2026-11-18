@@ -1,0 +1,120 @@
+---
+title: "Burninator"
+type: "project"
+tags: ["knowledge-base", "project"]
+created: "2026-11-18"
+modified: "2026-11-18"
+source_review_date: "2026-11-18"
+research_checkpoint: "KB-2026-11-18-01"
+source_html: "07-burninator.html"
+---
+
+[[Knowledge Base/Knowledge Base|Knowledge Base index]]
+
+# Burninator: delivery testing and validation integration
+
+> [!info] Source coverage
+> Working knowledge base | Source review: November 18, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+
+## Project overview
+
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 18, 2026. Feature descriptions do not imply Production readiness.
+
+### Evidence-limited integration overview
+
+Burninator appears in GoBig testing and validation discussions. The reviewed sources identify a test-bundle repository and orchestration-service repository. They also identify a Burninator post-validation request in FRMS event history. Full specifications, internal architecture, and ownership were not accessible.
+
+### Features and scope
+
+- Delivery test and post-repair validation integration identified in operational discussions.
+- Separate test-bundle and orchestration-service repository references.
+- E6 device/connectivity coordination with Tango and infrastructure teams.
+- Complete service architecture and supported phase coverage remain unverified.
+
+### People and responsibilities
+
+These are people identified in the reviewed sources. Contributor or contact status does not establish formal ownership. Unconfirmed owners remain marked.
+
+| Person or team | Role supported by the evidence |
+| --- | --- |
+| Burninator service team | Referenced for E6 device details and complex test issues; accountable service owner is not established. |
+| Darsh Parikh; Hajar Belmehdi; Mohamed El Fadili | AI2CO runbook coordination, tracking and testing contacts in the source discussions; not established as Burninator service owners. |
+
+### Known interfaces
+
+Onboarding references identify [burninator-test-bundle](<https://bitbucket.oci.oraclecorp.com/projects/RMC/repos/burninator-test-bundle/browse>) and [burninator-orchestration-svc](<https://bitbucket.oci.oraclecorp.com/projects/RMC/repos/burninator-orchestration-svc/browse>). These links were discovered through Slack; repository contents were not reviewed.
+
+The E6 connectivity discussion identifies the Burninator team as working with E6 devices and able to provide integration information for Tango connectivity. This establishes a coordination dependency, not a confirmed connectivity implementation.
+
+### ROMA and GoBig role
+
+**Inference:** the split between a test bundle and orchestration service suggests tests executed under an orchestrated delivery workflow. For GoBig, end-to-end readiness depends on connectivity, test results, repair automation, and post-validation. The sources do not establish which ROMA flows use the same implementation.
+
+[[#Changes, newest first|See dated changes and their source links below.]]
+
+### Current project context
+
+**Reviewed November 18, 2026:** Both E6 compute and gateway racks participate in Bootstrap and burn-in. Service-team investigations currently route through AI2CO/Jira SD while monitoring integration is requested. [November 17: Burninator gateway-scope confirmation](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794949323529189>); [November 18: interim service-team routing instruction](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1794996719190229>).
+
+## Changes, newest first
+
+Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 18, 2026: incremental update
+
+New source evidence from November 17–18. Reported tests and recovery are attributed to source authors; no project-system actions were performed in this review.
+
+**Confirmed scope from the source discussion:** Darsh reports Burninator confirmed both E6 compute and gateway racks participate in Bootstrap and burn-in. Dashboard/export work now includes both under E6, replacing the earlier gateway exclusion.
+
+**Interim support path:** for service-team investigations, Darsh now directs AI2CO routing with a timeline instruction to create a Jira SD ticket for the relevant service team. Automated Jira monitoring and return-to-Tango are still requested integration work.
+
+**Sources:** [November 17: Burninator gateway-scope confirmation](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794949323529189>); [November 17: E6 compute/gateway validation](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794958424757819>); [November 18: interim service-team routing instruction](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1794996719190229>).
+
+### November 17, 2026: incremental update
+
+New evidence from November 14–17. Slack statements and emailed portfolio content are distinguished from Zoom AI meeting summaries. Source-reported tests were not independently rerun.
+
+**New escalation gap:** Taranjeet asks how GoBig should engage service teams such as Burninator or NMC and then resume assessment. The question contrasts ROMA’s Jira-monitoring path with the missing GoBig equivalent. Routing through AI2CO to manually track a Jira and request reassessment is a proposal, not an agreed final design.
+
+Darsh still requests an ETA for E6 connectivity/ILOM tooling under TANGO-527 and points Tango to device-detail contacts. No reviewed source establishes completed connectivity or a new Burninator service owner.
+
+**Sources:** [November 16: service-team escalation gap](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1794864232398759>); [November 16: E6 connectivity follow-up](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1794865585822479>).
+
+#### Overview context retained from the prior review
+
+**Integration question, reviewed November 17:** GoBig’s service-team investigation and return-to-Tango path remains unconfirmed. A manual AI2CO/Jira path was proposed, not approved as the final workflow. [November 16: service-team escalation gap](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1794864232398759>).
+
+### November 14, 2026: incremental update
+
+Recovered meeting summaries add context, but no complete Burninator service specification. The November 10 onboarding summary places test failure handling in a three-tier model: L1 rules, L2 Tango, L3 Ticket Wizard. Complex unresolved cases may involve the Burninator team. Do not assume every old OTS-based flow describes GoBig Repair V2.
+
+The November 11 summary reports ambiguity over completion/validation status of burn-in and pre-handover revalidation runbooks. The November 13 summary says runbook coverage remains the priority, with broader escalation improvements deferred. These statements do not prove all tests or integrations are ready.
+
+E6 connectivity still requires coordination with the Burninator and infrastructure teams. No reviewed update establishes TANGO-527 completion. Request phase-specific test evidence and exact request/result contracts.
+
+**Sources:** [Forwarded Zoom AI summary: GoBig readiness discussion, November 10](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAK6VuMAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [Zoom AI summary received November 13: Asgard standup](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAK6VuQAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+### November 12, 2026: initial research snapshot
+
+Initial findings, risks, open questions and source links. Newer entries supersede older status where they differ; stable project explanations have moved to the overview above.
+
+#### Open specification and management questions
+
+- Which service owns phase progression and consumes test results?
+- What test and failure schemas does Tango receive, and where are complete logs retained?
+- What are the contracts for repair intake and post-repair validation?
+- Who owns E6 access prerequisites and the lab environment?
+- Which test cases are implemented, exercised in preproduction, and validated in production?
+
+**Recommendation:** obtain the orchestration design and one trace from failed test through repair creation, Tango/Otter handling, and successful post-validation. Do not use this overview as an implementation specification.
+
+#### Evidence
+
+- [November 9: Burninator repositories shared for onboarding](<https://oracle.enterprise.slack.com/archives/C0CG4MD7Z7G/p1794255097794099>)
+- [November 12: E6 connectivity and delivery dependencies](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1794477679930229>)
+- [October 23: timeline consumer incident and partial recovery](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1792741459367289>)
+- [October 12: GoBig tool and runbook tracking](<https://oracle.enterprise.slack.com/archives/C0C2LFM81RQ/p1791795769558239>)
+
+---
+
+Facts are attributed to source discussions and labeled meeting-summary evidence. Inferences and recommendations are labeled. Reported tests are tests described by source authors; no project systems or deployments were tested in this review. Follow the checkpoint in the index for updates.

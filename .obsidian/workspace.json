@@ -1,0 +1,278 @@
+{
+  "main": {
+    "id": "1e68bccbec5e31d5",
+    "type": "split",
+    "children": [
+      {
+        "id": "86feb48b52261572",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c3706374432a3e56",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "TaskNotes/Views/calendar-default.base",
+                "viewName": "Calendar"
+              },
+              "icon": "tasknotes-simple",
+              "title": "calendar-default"
+            }
+          },
+          {
+            "id": "b334e2d4c28abb4f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Daily Notes/2026-11-17.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-11-17"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "cc24f78927d43f4b",
+    "type": "split",
+    "children": [
+      {
+        "id": "8856a8f501046ba3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4383f7de30633ddd",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "ba4ecc96aa06f93a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "807963111d6e042d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      },
+      {
+        "id": "a0f54ae826c61816",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8dcc952fe1bd75e5",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "707a7a9e22a5c75d",
+    "type": "split",
+    "children": [
+      {
+        "id": "4001401fe2ca0f97",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f32f5b284a7dec4a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Daily Notes/2026-11-17.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "49fef34f75fc4c15",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Daily Notes/2026-11-17.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "d8cc72ebd148946b",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "ea50d22de35120e2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Daily Notes/2026-11-17.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "38106e8fdb03952a",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 269.97265625,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-git:Open Git source control": false,
+      "tasknotes:Open mini calendar view": false,
+      "tasknotes:Open calendar view": false,
+      "tasknotes:Open tasks view": false,
+      "tasknotes:Open agenda view": false,
+      "tasknotes:Open Kanban board": false,
+      "tasknotes:Open Pomodoro timer": false,
+      "tasknotes:Open Pomodoro statistics": false,
+      "tasknotes:Create new task": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "b334e2d4c28abb4f",
+  "lastOpenFiles": [
+    "TaskNotes/Views/calendar-default.base",
+    "Daily Notes/2026-11-17.md",
+    "TaskNotes/Tasks/2026/11/Verify production automation trends after report data correction.md",
+    "TaskNotes/Tasks/2026/11/Resolve DevOps and trend portal access with IT support.md",
+    "TaskNotes/Tasks/2026/11/Review Repair V2 and Tango flow with Darsh and Hajar.md",
+    "TaskNotes/Tasks/2026/11/Confirm NVSwitch readiness criteria and remaining blockers with Darsh.md",
+    "Pasted image 20261118135044.png",
+    "Pasted image 20261118134354.png",
+    "Daily Notes/2026-11-18.md",
+    "TaskNotes/Tasks/2026/11/Vera-Robin injection will start on Friday.md",
+    "Knowledge Base/Tango/Tango.md",
+    "Knowledge Base/ROMA/ROMA.md",
+    "Knowledge Base/GoBig/GoBig.md",
+    "Knowledge Base/Burninator/Burninator.md",
+    "Attachments/file-95e8f81a9fc3675d9c4b10c650125781.png",
+    "Daily Notes/Attachments/file-137d3b0a9359c6f60be8c3678a795fe7.png",
+    "Daily Notes/Attachments/file-95e8f81a9fc3675d9c4b10c650125781.png",
+    "Daily Notes/Attachments",
+    "Daily Notes/2026-11-16.md",
+    "Daily Notes/2026-11-19.md",
+    "Daily Notes",
+    "Attachments/file-137d3b0a9359c6f60be8c3678a795fe7.png",
+    "Attachments",
+    "Knowledge Base/Warminator/Warminator.md",
+    "Knowledge Base/Ticket Wizard/Ticket Wizard.md",
+    "Knowledge Base/Repair V2 C&C - FRMS/Repair V2 C&C - FRMS.md",
+    "Knowledge Base/Otter/Otter.md",
+    "Knowledge Base/Operations Hub and Dashboards/Operations Hub and Dashboards.md",
+    "Knowledge Base/Manufacturing Automation and Reporting/Manufacturing Automation and Reporting.md",
+    "Knowledge Base/Executive Reporting and GoBig Metrics/Executive Reporting and GoBig Metrics.md",
+    "Knowledge Base/DevOps Portal Migration/DevOps Portal Migration.md",
+    "Knowledge Base/Bootstrap Manager and L1 Rule Engine/Bootstrap Manager and L1 Rule Engine.md",
+    "Knowledge Base/knowledge-base-checkpoint.json",
+    "Knowledge Base/Warminator",
+    "Knowledge Base/Update Guide.md",
+    "Knowledge Base/Ticket Wizard",
+    "Knowledge Base/Tango",
+    "Knowledge Base/Repair V2 C&C - FRMS",
+    "Knowledge Base/ROMA",
+    "Knowledge Base/Knowledge Base.md",
+    "TaskNotes/Tasks/2026/11/My TDOD from ChatGPT.md"
+  ]
+}
