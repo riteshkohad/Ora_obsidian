@@ -205,8 +205,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 269.97265625,
-    "collapsed": true
+    "width": 269.97265625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -231,7 +230,7 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "b334e2d4c28abb4f",
+  "active": "38106e8fdb03952a",
   "lastOpenFiles": [
     "TaskNotes/Views/calendar-default.base",
     "Daily Notes/2026-11-17.md",
