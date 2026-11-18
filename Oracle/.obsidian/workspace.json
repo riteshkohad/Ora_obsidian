@@ -34,8 +34,7 @@
               "title": "2026-11-17"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -112,6 +111,16 @@
               },
               "icon": "lucide-tags",
               "title": "Tags"
+            }
+          },
+          {
+            "id": "59e0e053ffbc64e7",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
             }
           }
         ]
@@ -205,7 +214,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 269.97265625
+    "width": 269.97265625,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -225,15 +235,14 @@
       "tasknotes:Open agenda view": false,
       "tasknotes:Open Kanban board": false,
       "tasknotes:Open Pomodoro timer": false,
-      "tasknotes:Open Pomodoro statistics": false,
       "tasknotes:Create new task": false,
       "templater-obsidian:Templater": false
     }
   },
-  "active": "38106e8fdb03952a",
+  "active": "c3706374432a3e56",
   "lastOpenFiles": [
-    "TaskNotes/Views/calendar-default.base",
     "Daily Notes/2026-11-17.md",
+    "TaskNotes/Views/calendar-default.base",
     "TaskNotes/Tasks/2026/11/Verify production automation trends after report data correction.md",
     "TaskNotes/Tasks/2026/11/Resolve DevOps and trend portal access with IT support.md",
     "TaskNotes/Tasks/2026/11/Review Repair V2 and Tango flow with Darsh and Hajar.md",
