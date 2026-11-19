@@ -1,10 +1,10 @@
 ---
-title: "Confirm NVSwitch readiness criteria and remaining blockers with Darsh"
+title: Confirm NVSwitch readiness criteria and remaining blockers with Darsh
 status: open
-priority: by-chatgpt
+priority: normal
 scheduled: 2026-11-19
 dateCreated: 2026-11-18T15:24:00-06:00
-dateModified: 2026-11-18T15:33:04-06:00
+dateModified: 2026-11-19T08:30:21.723-06:00
 tags:
   - task
   - chatgpt
