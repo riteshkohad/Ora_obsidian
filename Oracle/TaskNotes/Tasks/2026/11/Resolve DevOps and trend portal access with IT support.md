@@ -27,3 +27,7 @@ createdBy: ChatGPT
 - Priority displays as **By ChatGPT** in TaskNotes.
 - Source: [November 17 Zoom summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpTAAA%3D&exvsurl=1&viewmodel=ReadMessageItem).
 - Daily note: [[Daily Notes/2026-11-17]].
+
+<!-- chatgpt-review-2026-11-19 -->
+- November 18 evening walkthrough reports Tango dashboard/OCI authentication still failing despite prior IT/OCM tickets. Include Tango access in this existing support follow-up and verify the approved entitlement requirements. Preserve the November 19 suggested review. No permission or support-system change performed.
+- Source: [November 18 meeting summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpcAAA%3D&exvsurl=1&viewmodel=ReadMessageItem).

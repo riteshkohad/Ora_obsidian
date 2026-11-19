@@ -15,3 +15,7 @@ id: 5201f2f8-34e5-4616-ab7b-d31e14179e89
 - What each metric mean
 - Sheikh may ask question on each number
 - Keep in loop with Hajar and Pratima
+
+<!-- chatgpt-review-2026-11-19 -->
+- November 18 stand-up assigns Ritesh and Pratima metric accuracy/report automation, targeting Friday November 20 with manual fallback by Monday November 23 if necessary. Separate pre/post-handover data and verify each metric against the agreed definitions. Historical-data normalization may take days and has failures; do not equate report publication with data correctness. Existing November 20 due date and manual priority retained.
+- Source: [November 18 meeting summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpWAAA%3D&exvsurl=1&viewmodel=ReadMessageItem).

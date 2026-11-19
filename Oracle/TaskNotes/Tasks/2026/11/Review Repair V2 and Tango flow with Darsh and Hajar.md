@@ -27,3 +27,7 @@ createdBy: ChatGPT
 - Priority displays as **By ChatGPT** in TaskNotes.
 - Source: [November 17 Zoom summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpRAAA%3D&exvsurl=1&viewmodel=ReadMessageItem).
 - Daily note: [[Daily Notes/2026-11-17]].
+
+<!-- chatgpt-review-2026-11-19 -->
+- November 18 Darsh walkthrough covered repair orders, work orders, Kafka and Tango/Otter escalation. Record that progress rather than arranging a duplicate introductory meeting. The new AI2CO escalation design and timeline still need stakeholder agreement; use Friday review outcomes to close remaining questions. Status remains user-controlled.
+- Source: [November 18 meeting summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpZAAA%3D&exvsurl=1&viewmodel=ReadMessageItem).
