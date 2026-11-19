@@ -3,15 +3,15 @@ title: "Knowledge Base"
 type: "index"
 tags: ["knowledge-base"]
 created: "2026-11-18"
-modified: "2026-11-18"
-source_review_date: "2026-11-18"
-research_checkpoint: "KB-2026-11-18-01"
+modified: "2026-11-19"
+source_review_date: "2026-11-19"
+research_checkpoint: "KB-2026-11-19-01"
 ---
 
 # Project Knowledge Base
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 18, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 19, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## How the articles are organized
 
@@ -35,25 +35,28 @@ People are labeled as contributors, contacts or confirmed task owners. Formal se
 12. [[Knowledge Base/Bootstrap Manager and L1 Rule Engine/Bootstrap Manager and L1 Rule Engine|Bootstrap Manager and L1 rule engine]]
 13. [[Knowledge Base/Executive Reporting and GoBig Metrics/Executive Reporting and GoBig Metrics|Executive Reporting and GoBig Metrics]]
 
-## Latest research: November 18, 2026
+## Latest research: November 19, 2026
 
-Updated all 12 existing articles and added [[Knowledge Base/Executive Reporting and GoBig Metrics/Executive Reporting and GoBig Metrics|Executive Reporting and GoBig Metrics]]. Overviews reflect current evidence; history remains newest first.
+Updated 11 project articles using Zoom AI summary emails, Slack discussions and project correspondence. Burninator and Warminator remain unchanged because this review did not establish new service-specific facts. Each updated overview reflects current evidence; dated history remains newest first.
 
-- AGA4 GPU ingestion now targets November 20; E6/Ring-1 remains unready with no confirmed date. Earlier energization plans are separate milestones.
-- E6 dashboard scope now includes compute and gateway racks. A manual export/local test succeeded in source-reported evidence; full Production acceptance remains unverified.
-- Tango release refresh recovered after a restart; TANGO-962 resilience and TANGO-963 credential configuration remain open follow-ups.
-- AI2CO/Jira SD is now the directed interim service-escalation path; automatic continuation remains incomplete.
-- Executive reporting is planned API-first, with repair.events streaming later. Metric definitions and interface contracts remain dependencies.
+- AI2CO-targeted escalations through Tango now have C&C BESA-31329, Tango TANGO-981 and Otter CHSSW-884. Implementation and the second-assessment contract remain open.
+- NVSwitch tool/runbook retests are reported successful after configuration updates. Full coverage and TANGO-963 closure are unverified.
+- TANGO-779 preproduction fallback incident is reported resolved. TANGO-978 one-minute default is merged, with deployment unconfirmed and broader timeout behavior disputed.
+- The GoBig reporting design is under review after Ritesh canceled the Repair-data meeting. The prior API-first plan is historical context. Distinct repairs and AI-assisted population are clarified; cycle/reopen definitions remain open.
+- Current ROMA migration direction covers post-handover only. CP normalization, metric correctness, tool/fallback validation and Tango-side kill-switch testing remain dependencies.
+- Backend tenancy separation is proposed. Production ConfigMap capacity and mounted configuration blocked deployment. AGA4 still targets November 20 in the latest reviewed readiness message; E6/Ring-1 remains undated.
 
 ## Coverage and update checkpoint
 
-**Checkpoint KB-2026-11-18-01.** Research marker: November 18, 2026, 13:13:44 UTC / 7:13:44 a.m. CST. Reviewed six targeted Slack channel searches, targeted full threads and seven new Zoom AI summary emails. No direct recording/transcript or live project-system validation was performed. Source-reported recoveries are not independent test results.
+**Checkpoint KB-2026-11-19-01.** Research marker: November 19, 2026, 14:14:14 UTC / 8:14:14 a.m. CST. Reviewed six targeted Slack channels with November 18–19 overlap, reached the end of each search, and reread fallback, cancellation, kill-switch and Ticket Wizard migration threads. Reviewed eight new Zoom email notices: seven substantive AI summaries and one insufficient-transcript notice. Also reviewed project correspondence and relevant FRMS approval-request emails. The checkpoint records exact queries and message IDs.
 
-Use [[Knowledge Base/knowledge-base-checkpoint.json|the checkpoint]] for reviewed messages, tracked issues and missing history. Older source coverage remains incomplete; complete watermarks stay unset. This Obsidian vault is the primary knowledge-base destination. HTML originals are retained as migration backups. OneNote updates remain disabled.
+Direct Zoom Search/Ask tools were unavailable; summaries were read through email. No direct recording/transcript or live deployment validation was performed. Broader historical/workspace coverage remains incomplete, and complete watermarks stay unset. Source-reported tests and release notices are not independent validation.
+
+Use [[Knowledge Base/knowledge-base-checkpoint.json|the checkpoint]] for reviewed messages, tracked issues and missing history. Obsidian is the primary knowledge-management destination. HTML originals remain migration backups and OneNote updates remain disabled.
 
 ## Rules for future updates
 
-1. Review new Slack and email with at least a one-day overlap. Reread tracked older threads for new replies and backfill missing history.
+1. Always review Zoom summaries, Slack messages and project emails together, with at least a one-day overlap. Reread tracked older threads for new replies and backfill missing history.
 2. Refresh the project overview when supported facts, features or responsibilities change. Keep uncertain ownership and implementation status visible.
 3. Insert each new dated change entry above previous entries. Preserve older findings and source links, and clearly identify superseded status.
 4. Distinguish review dates from event dates and deployment from validation. Advance source watermarks only when coverage supports it.
@@ -61,7 +64,7 @@ Use [[Knowledge Base/knowledge-base-checkpoint.json|the checkpoint]] for reviewe
 
 ---
 
-Working reference based on cited operational evidence and labeled meeting summaries. No new project or deployment checks were run for this layout update.
+Working reference based on cited operational evidence and labeled meeting summaries. No project-system changes or independent deployment checks were performed during this research update.
 
 ## Maintaining this vault
 

@@ -1,11 +1,11 @@
 ---
-title: "Support Darsh at Friday Tango commitments review"
+title: Support Darsh at Friday Tango commitments review
 status: open
-priority: by-chatgpt
+priority: normal
 scheduled: 2026-11-19
 due: 2026-11-20
 dateCreated: 2026-11-19T07:04:12-06:00
-dateModified: 2026-11-19T07:04:12-06:00
+dateModified: 2026-11-19T08:21:04.270-06:00
 tags:
   - task
   - chatgpt

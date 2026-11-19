@@ -3,9 +3,9 @@ title: "Manufacturing Automation and Reporting"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-18"
-source_review_date: "2026-11-18"
-research_checkpoint: "KB-2026-11-18-01"
+modified: "2026-11-19"
+source_review_date: "2026-11-19"
+research_checkpoint: "KB-2026-11-19-01"
 source_html: "11-manufacturing.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "11-manufacturing.html"
 # Manufacturing automation and reporting
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 18, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 19, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 18, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 19, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and scope
 
@@ -38,8 +38,12 @@ These are people identified in the reviewed sources. Contributor or contact stat
 | Person or team | Role supported by the evidence |
 | --- | --- |
 | Himanshu Anil Joshi | Coordinates manufacturing automation/reporting in the meeting summaries. |
-| Yamini; Sai | Runbook/reporting contributors; surnames and exact division of work are not confirmed in this article’s evidence. |
+| Yamini Bommineni; Sai | Yamini is named for QUANTA/Daily Pareto and CDU reporting in the November 18 summary. Sai contributes runbook/reporting work; full identity and exact division remain unconfirmed. |
 | Pawan | Infrastructure contact named in a meeting summary; full name and formal ownership are unconfirmed. |
+
+### Current reporting contribution
+
+Yamini Bommineni is the named QUANTA/Daily Pareto and CDU reporting contributor in the November 18 summary. Missing input is reported received; CDU implementation and report correctness remain unverified. Tango older-OTS-ticket backfill is still a tracked dependency. The upstream factory-to-ROMA/GoBig handoff contract remains unknown.
 
 ### Process and architecture
 
@@ -55,11 +59,25 @@ Nine Touchstone runbooks reportedly received Jira-creation changes. Oracle Corp 
 
 ### Current project context
 
-**Reviewed November 18, 2026:** Older-ticket backfill and new shop-floor/reporting API integration are open work. Yamini coordinates API follow-up; Sai’s OSD dependency remains on hold in the AI summary. [November 17 Asgard standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpPAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+**Reviewed November 19, 2026:** Yamini is working on QUANTA Daily Pareto data and moving to CDU reporting after missing input was received. Tango OTS-ticket backfill still needs Jira follow-up. Manufacturing Tango requirements belong in the consolidated Tango tracker; API contracts and reporting accuracy remain unverified.
+
+[[#November 19, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 19, 2026: incremental update
+
+Events below are from November 18–19. Meeting summaries are AI-generated and source-reported tests were not independently repeated.
+
+**Reporting input progressed.** The November 18 Asgard summary identifies Yamini Bommineni working on QUANTA data for Daily Pareto pages and transitioning to CDU reporting after receiving missing input from Pavan. It does not establish completed CDU implementation or validated metric output.
+
+**Backfill is still open.** Yamini is asked to follow up the Jira story for a Tango OTS-ticket backfill option. This does not establish that older tickets have been ingested or normalized. Prior vendor-API and yield-definition gaps remain unclosed.
+
+**Requirements tracking.** The project-tracker discussion calls for Manufacturing Tango requirements to join ROMA and GoBig in one Tango tracker, with Darsh coordinating status and owner updates. This organizes dependency follow-up; it does not establish a factory-to-delivery integration contract.
+
+**Sources:** [November 18 Asgard/GoBig standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpXAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 18 project-tracker discussion: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpbAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 18, 2026: incremental update
 

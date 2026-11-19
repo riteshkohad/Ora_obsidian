@@ -3,9 +3,9 @@ title: "Tango"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-18"
-source_review_date: "2026-11-18"
-research_checkpoint: "KB-2026-11-18-01"
+modified: "2026-11-19"
+source_review_date: "2026-11-19"
+research_checkpoint: "KB-2026-11-19-01"
 source_html: "01-tango.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "01-tango.html"
 # Tango: automated assessment and runbooks
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 18, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 19, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 18, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 19, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and scope
 
@@ -43,6 +43,10 @@ These are people identified in the reviewed sources. Contributor or contact stat
 | Hesam Fathi Moghadam | Tango readiness and kill-switch release clarification. |
 | Taranjeet Singh; Arush Jaiswal | NVSwitch runbook and procedure integration contributors in November 16 discussions. |
 
+### Platform and escalation boundaries
+
+AI2CO develops runbooks and tools; the Tango team supplies the platform and releases, according to the November 18 walkthrough. It describes YAML runbooks with state-machine-like paths and fallback states. Runtime details remain unverified. The current ROMA migration direction applies to post-handover workflows only. A proposed second assessment routes AI2CO-targeted escalations from any team through Tango before Otter creates the AI2CO work order. This is separate from initial assessment and is tracked in TANGO-981, BESA-31329 and CHSSW-884. The deployed contract and loop controls are not yet established.
+
 ### Architecture and integration
 
 1. FRMS requests a Tango assessment over `repair.job.to.tango`. A November 3 example used `ExecuteRequested` with job type `REPAIR_ASSESSMENT`.
@@ -60,11 +64,31 @@ ROMA runbooks provide an existing automation base. Porting to GoBig requires new
 
 ### Current project context
 
-**Reviewed November 18, 2026:** Authoring refresh is reported recovered; TANGO-962 tracks resilience. TANGO-963 credential configuration still blocks NVSwitch testing. AI2CO/Jira SD is the directed interim service-escalation path. Kill-switch and TANGO-921 closure remain unverified. [November 18: release-refresh recovery and TANGO-962](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1794982702001639>); [November 18: NVOS credential-loading block / TANGO-963](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1794988061436129>); [November 18: interim service-team routing instruction](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1794996719190229>).
+**Reviewed November 19, 2026:** NVSwitch tool and runbook retests are reported successful after configuration updates. TANGO-978 fallback timeout changes are merged but deployment remains unconfirmed. AI2CO escalation through Tango is now tracked across three teams. Kill-switch readiness and the post-handover migration still require validation.
+
+[[#November 19, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 19, 2026: incremental update
+
+Events below are from November 18–19. Meeting summaries are AI-generated and source-reported tests were not independently repeated.
+
+**NVSwitch testing progressed.** On November 18, Mayank reported adding GoBig BMC/NVOS configuration and verifying `nvswitch_inspect`. Arush then reported verifying his runbook. This supersedes the earlier configuration-blocked status for those checks. It does not prove complete Vera Rubin runbook coverage or formal closure of TANGO-963. A separate authentication failure and access question remained in the discussion. Credential values and locations are omitted.
+
+**Fallback delay: incident mitigated, release pending.** Three SJC preproduction assessments created Tango jobs promptly but waited about 34 minutes for results because no matching runbook led to a 30-minute human-help window. The source reports all three received results and Otter work orders and TANGO-779 was resolved. A test-lab override mitigated the delay. TANGO-978 has a merged PR to set the default fallback wait to 60 seconds, including new integration revisions. Mayank said the next deployment would contain it; deployment success is not confirmed. This differs from the earlier AQ intake-lock incident, where jobs were not created.
+
+**Scope conflict remains visible.** Jingxiao requested immediate no-match fallback, a stalled-assessment watchdog of about five minutes, and immediate non-retryable failure reporting. Mayank later said the agreed scope with Himanish was only the one-minute fallback and that deployment was the sole remaining Tango action. The broader behavior is not treated as implemented or agreed.
+
+**Second assessment before AI2CO work.** Darsh created TANGO-981, BESA-31329 and CHSSW-884 for escalation from any team through Tango before creating an AI2CO work order in Otter. Build Engage Tango next-action handling, then coordinate the Otter mapping and the C&C-to-Tango second-engagement contract. Structured work context, loop prevention, pass-through behavior and latency remain design questions. Story creation is not delivery.
+
+**ROMA platform and controls.** The walkthrough describes AI2CO-owned runbooks/tools on a Tango-managed platform, moving from the earlier RMC deployment to Kubernetes. The directed migration/testing scope is post-handover only, coordinated by Ritesh and Pratima with Thomas. Tool compatibility, access and fallback need validation. Reported percentages in the AI summary are ambiguous and are not adopted. The summary reports `aitriage_pending_human_action` tickets excluded from automation and hold/release still needing follow-up. OpsHub-side LSE-stop integration is reported complete; Tango MCP server Production deployment and testing remain dependencies, so the kill switch is not marked ready.
+
+**Routing and tracking.** TANGO-985 now tracks GoBig service-team Jira handoff/follow-up. It does not replace the interim AI2CO/Jira SD route with proven automation. A separate pre-handover `nvswitch_repair` queue error sent valid tickets to CPVTier1 instead of AI2CO; investigation was promised, with no fix confirmed. The tracker discussion calls for one Tango requirements tracker plus a separate GoBig tracker for non-Tango dependencies, with Darsh coordinating ticket/status/owner updates and ETA review.
+
+**Sources:** [November 18 Slack: GoBig credential configuration updated](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795026925959879>); [November 18 Slack: NVSwitch runbook retest verified](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795028899721639>); [November 18 Slack: FRMS fallback delay and mitigation](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795036499517759>); [November 18 Slack: fallback PR scope and additional requests](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795040182129219>); [November 18 Slack: deployment pending and scope clarification](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795041254734169>); [November 18 Slack: three escalation stories created](<https://oracle.enterprise.slack.com/archives/C0C2LFM81RQ/p1795053522101979>); [November 18 escalation-flow review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpaAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 18 Tango platform walkthrough: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpcAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 18 ROMA post-handover standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpWAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 18 Asgard/GoBig standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpXAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 18 project-tracker discussion: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpbAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 19 Slack: service-team Jira follow-up tracked](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795084627238199>); [November 18 Slack: pre-handover NVSwitch tickets in wrong queue](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795051802583029>).
 
 ### November 18, 2026: incremental update
 

@@ -3,9 +3,9 @@ title: "GoBig"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-18"
-source_review_date: "2026-11-18"
-research_checkpoint: "KB-2026-11-18-01"
+modified: "2026-11-19"
+source_review_date: "2026-11-19"
+research_checkpoint: "KB-2026-11-19-01"
 source_html: "10-gobig.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "10-gobig.html"
 # GoBig: delivery architecture and readiness dependencies
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 18, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 19, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 18, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 19, 2026. Feature descriptions do not imply Production readiness.
 
 ### Delivery objective
 
@@ -62,11 +62,29 @@ These are people identified in the reviewed sources. Contributor or contact stat
 
 ### Current project context
 
-**Reviewed November 18, 2026:** AGA4 GPU ingestion now targets November 20; E6/Ring-1 has no confirmed start date. NVSwitch live testing remains blocked by credential configuration. Executive reporting has a new API-first integration plan. [November 18: AGA4 ingestion update](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1794996327604319>); [November 18: NVOS credential-loading block / TANGO-963](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1794988061436129>); [November 17 executive-metrics meeting: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpUAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+**Reviewed November 19, 2026:** AGA4 GPU ingestion still targets November 20 in the latest reviewed readiness message; E6/Ring-1 remains undated. NVSwitch checks progressed after configuration updates. AI2CO escalation through Tango has cross-team stories, while reporting design, backend migration and end-to-end controls remain open.
+
+[[#November 19, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 19, 2026: incremental update
+
+Events below are from November 18–19. Meeting summaries are AI-generated and source-reported tests were not independently repeated.
+
+**Readiness remains milestone-specific.** The latest reviewed ingestion update still targets November 20 for AGA4 GPUs and gives no E6/Ring-1 start date. Subsequent Slack reports successful NVSwitch tool/runbook retests after GoBig configuration changes. This supersedes the earlier configuration blockage for those checks without proving full hardware/runbook readiness or ingestion completion.
+
+**Escalation gap is now tracked.** Darsh created BESA-31329, TANGO-981 and CHSSW-884 for AI2CO-targeted escalations from any team to pass through Tango first. The planned path needs Engage Tango next-action support, Otter mapping and a second-assessment contract. It is not an implemented universal work-order rule. C&C/Otter tests also expose physical-access, status-detail and Close Run issues; Predev deliberately bypasses blocked-state checks and cannot prove Production enforcement.
+
+**Reporting is being redesigned.** Ritesh's earlier Repair-data request set a November 20 report goal and longer-term events. His later cancellation says the design changed and will return to the whiteboard. The prior API-first plan therefore requires reconfirmation. The standup clarifies distinct repairs for created counts and AI-assisted population separately from AI-resolved outcomes. Work-order/cycle mapping and metric denominators remain unresolved. Hajar still reports manual weekly collection and discrepancies needing reconciliation.
+
+**Shared platform dependencies.** GDY E6 gateway integration is reported complete in the standup, not independently validated. A backend split into Commercial/HPC and GoBig tenancies is planned. OpsHub-side LSE stop is reported complete, but Tango Production MCP deployment/testing remains a dependency. TANGO-978 fallback changes are merged, with deployment unconfirmed; TANGO-985 tracks service-team Jira handoff/follow-up while interim AI2CO routing remains in use.
+
+**Tracking and handover.** Darsh is to keep a Tango requirements tracker and a separate GoBig tracker for non-Tango work, with statuses, owners and ETA review. Hajar is following up the manifest-generation process with Banu. Neither a final manifest contract nor the readiness of every dependency is established.
+
+**Sources:** [November 18 Slack: AGA4 ingestion targets](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1794996327604319>); [November 18 Slack: GoBig credential configuration updated](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795026925959879>); [November 18 Slack: NVSwitch runbook retest verified](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795028899721639>); [November 18 Slack: three escalation stories created](<https://oracle.enterprise.slack.com/archives/C0C2LFM81RQ/p1795053522101979>); [November 18 escalation-flow review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpaAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 18 Slack: Predev blocked-state bypass differs from Production](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795051480522039>); [November 18 Slack: physical access, status detail and close-run defects](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795049770752389>); [November 18 earlier Repair reporting meeting request](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEJAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQR0y0AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 18 email: reporting design changed and meeting canceled](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEJAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQR0y7AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 18 Asgard/GoBig standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpXAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 18 project-tracker discussion: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpbAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 18 Slack: deployment pending and scope clarification](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795041254734169>); [November 19 Slack: service-team Jira follow-up tracked](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795084627238199>).
 
 ### November 18, 2026: incremental update
 

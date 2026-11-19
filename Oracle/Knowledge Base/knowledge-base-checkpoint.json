@@ -1,7 +1,7 @@
 {
-  "version": 6,
+  "version": 7,
   "baseline_id": "KB-2026-11-12-01",
-  "research_marker_utc": "2026-11-18T13:13:44Z",
+  "research_marker_utc": "2026-11-19T14:14:14Z",
   "timezone": "America/Chicago",
   "baseline_complete": false,
   "complete_watermarks": {
@@ -13,13 +13,13 @@
     "RepeaterV2 C&C": "Repair V2 C&C / FRMS"
   },
   "coverage": {
-    "slack": "November 18: six targeted channels queried after November 16 and before November 19; reached end (two pages for tango-roma-ingestion-collab). Eight targeted threads reread for incident/configuration, cancellation, startup recovery, service routing, release inclusion, kill switch and eligibility. Historical/all-workspace coverage remains incomplete.",
-    "email": "November 18: meeting-summary search since November 16 returned 11 items, reached end; seven new full summary emails reviewed, four previously reviewed. No broader-correspondence completeness claimed.",
-    "zoom": "Seventeen Zoom AI summary emails reviewed cumulatively; seven added November 18. Direct recordings/transcripts remain unreviewed; modern Search/Ask tools not exposed.",
+    "slack": "November 19: six targeted channels searched after November 17 and before November 20, all reached end. Tango channel required three pages (54 messages); Repair V2 10, dashboard 11, ingestion 1, Asgard 3, Ticket Wizard 0. Ticket Wizard also checked by channel ID. Four full threads reread: fallback, cancellation, kill switch and Ticket Wizard migration. Historical/all-workspace coverage incomplete.",
+    "email": "November 19: meeting-summary search since November 17 returned 16 items, reached end; eight new full notices reviewed (seven substantive, one insufficient transcript). Targeted GoBig, Tango, Repair, Otter and Ticket Wizard correspondence searches since November 18 reached end. Four project request/cancellation emails and seven approval-request notifications read in full; one unrelated BMCP notification excluded from KB claims. Broader correspondence remains incomplete.",
+    "zoom": "November 19: seven new substantive Zoom AI summaries and one insufficient-transcript notice reviewed through full email bodies. Earlier reviewed email records are retained. Direct recordings/transcripts remain unreviewed; modern Search/Ask tools not exposed.",
     "confluence": "November 16 portfolio excerpt read through a Confluence notification email; live page was not retrieved. Earlier direct connector failures remain unresolved.",
     "repository": "Links discovered, content not reviewed"
   },
-  "incremental_slack_start_date": "2026-11-17",
+  "incremental_slack_start_date": "2026-11-18",
   "must_backfill": [
     "Relevant Slack history and unvisited result pages",
     "All relevant Zoom recordings/transcripts",
@@ -106,6 +106,36 @@
       "channel_id": "C0C309HSL2W",
       "message_ts": "1794948580.737929",
       "purpose": "HUB-10208 local-agent keepalive"
+    },
+    {
+      "channel_id": "C0B0GAXHHC4",
+      "message_ts": "1795036499.517759",
+      "purpose": "TANGO-978 fallback mitigation, deployment and scope dispute"
+    },
+    {
+      "channel_id": "C0B0GAXHHC4",
+      "message_ts": "1795051802.583029",
+      "purpose": "Pre-handover NVSwitch queue misrouting"
+    },
+    {
+      "channel_id": "C0BUQLCB724",
+      "message_ts": "1795049770.752389",
+      "purpose": "Physical access, status details and Close Run defects"
+    },
+    {
+      "channel_id": "C0BUQLCB724",
+      "message_ts": "1795050696.990129",
+      "purpose": "Predev blocked-state testing bypass"
+    },
+    {
+      "channel_id": "C0C2LFM81RQ",
+      "message_ts": "1795053522.101979",
+      "purpose": "BESA-31329 / TANGO-981 / CHSSW-884 escalation stories"
+    },
+    {
+      "channel_id": "C0BED5H6WL8",
+      "message_ts": "1795028245.278019",
+      "purpose": "ConfigMap capacity and manually mounted backend config"
     }
   ],
   "articles": [
@@ -187,9 +217,9 @@
       "obsidian_note": "Knowledge Base/Executive Reporting and GoBig Metrics/Executive Reporting and GoBig Metrics.md"
     }
   ],
-  "next_update": "Resume with at least one-day overlap; reread tracked old threads; backfill historical meetings, emails, Slack and design docs. Keep complete watermarks null until coverage is established.",
+  "next_update": "Resume from KB-2026-11-19-01 with at least one-day overlap across Zoom summaries, Slack and project emails. Reread tracked older threads, especially second assessment, TANGO-978 scope/deployment, TANGO-963 retesting, kill switch, reporting redesign and cancellation. Backfill historical gaps. Keep complete watermarks null until coverage is established.",
   "automation_created": false,
-  "last_update_id": "KB-2026-11-18-01",
+  "last_update_id": "KB-2026-11-19-01",
   "reviewed_email_messages": [
     {
       "id": "AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp_-6PoRSrFAokgvnKi1AAAIyVupAACZCp_-6PoRSrFAokgvnKi1AAAK6VuRAAA=",
@@ -298,6 +328,132 @@
       "subject": "[External] : Meeting assets for Standup - Roma: Post-Handover (Tango) are ready!",
       "received_utc": "2026-11-17T16:07:52Z",
       "link": "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpOAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+      "id": "AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp_-6PoRSrFAokgvnKi1AAAIyVupAACZCp_-6PoRSrFAokgvnKi1AAAQSDpbAAA=",
+      "subject": "[External] : Meeting assets for Zoom Meeting are ready!",
+      "received_utc": "2026-11-19T03:15:58Z",
+      "link": "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpbAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "review_note": "Read in full; source-reported evidence only."
+    },
+    {
+      "id": "AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp_-6PoRSrFAokgvnKi1AAAIyVupAACZCp_-6PoRSrFAokgvnKi1AAAQSDpcAAA=",
+      "subject": "[External] : Meeting assets for Ritesh Kohad's Personal Meeting Room are ready!",
+      "received_utc": "2026-11-19T02:55:01Z",
+      "link": "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpcAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "review_note": "Read in full; source-reported evidence only."
+    },
+    {
+      "id": "AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp_-6PoRSrFAokgvnKi1AAAIyVupAACZCp_-6PoRSrFAokgvnKi1AAAQSDpaAAA=",
+      "subject": "[External] : Meeting assets for AI2CO Escalation via Tango \u2014 Flow and Integration Review are ready!",
+      "received_utc": "2026-11-19T00:01:15Z",
+      "link": "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpaAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "review_note": "Read in full; source-reported evidence only."
+    },
+    {
+      "id": "AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp_-6PoRSrFAokgvnKi1AAAIyVupAACZCp_-6PoRSrFAokgvnKi1AAAQSDpZAAA=",
+      "subject": "[External] : Meeting assets for Zoom Meeting are ready!",
+      "received_utc": "2026-11-18T22:58:28Z",
+      "link": "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpZAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "review_note": "Read in full; source-reported evidence only."
+    },
+    {
+      "id": "AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp_-6PoRSrFAokgvnKi1AAAIyVupAACZCp_-6PoRSrFAokgvnKi1AAAQSDpYAAA=",
+      "subject": "[External] : Meeting assets for Zoom Meeting are ready!",
+      "received_utc": "2026-11-18T20:24:14Z",
+      "link": "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpYAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "review_note": "Read in full; source-reported evidence only."
+    },
+    {
+      "id": "AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp_-6PoRSrFAokgvnKi1AAAIyVupAACZCp_-6PoRSrFAokgvnKi1AAAQSDpXAAA=",
+      "subject": "[External] : Meeting assets for Standup: Asgard Team - GoBig are ready!",
+      "received_utc": "2026-11-18T18:34:04Z",
+      "link": "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpXAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "review_note": "Read in full; source-reported evidence only."
+    },
+    {
+      "id": "AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp_-6PoRSrFAokgvnKi1AAAIyVupAACZCp_-6PoRSrFAokgvnKi1AAAQSDpWAAA=",
+      "subject": "[External] : Meeting assets for Standup - Roma: Post-Handover (Tango) are ready!",
+      "received_utc": "2026-11-18T16:04:09Z",
+      "link": "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpWAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "review_note": "Read in full; source-reported evidence only."
+    },
+    {
+      "id": "AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp_-6PoRSrFAokgvnKi1AAAIyVupAACZCp_-6PoRSrFAokgvnKi1AAAQSDpVAAA=",
+      "subject": "[External] : Meeting assets for Standup - Roma: Post-Handover (Tango) are ready!",
+      "received_utc": "2026-11-18T16:00:50Z",
+      "link": "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpVAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "review_note": "Insufficient transcript; no project claims."
+    },
+    {
+      "id": "AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp_-6PoRSrFAokgvnKi1AAAAAAEJAACZCp_-6PoRSrFAokgvnKi1AAAQR0y7AAA=",
+      "subject": "Canceled: Repair data for GoBig Reporting",
+      "received_utc": "2026-11-18T18:28:44Z",
+      "link": "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEJAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQR0y7AAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "review_note": "Read in full; source-reported evidence only."
+    },
+    {
+      "id": "AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp_-6PoRSrFAokgvnKi1AAAAAAEJAACZCp_-6PoRSrFAokgvnKi1AAAQR0y3AAA=",
+      "subject": "GoBig & Roma CP Sync",
+      "received_utc": "2026-11-18T16:32:09Z",
+      "link": "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEJAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQR0y3AAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "review_note": "Read in full; source-reported evidence only."
+    },
+    {
+      "id": "AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp_-6PoRSrFAokgvnKi1AAAAAAEJAACZCp_-6PoRSrFAokgvnKi1AAAQR0y0AAA=",
+      "subject": "Repair data for GoBig Reporting",
+      "received_utc": "2026-11-18T15:27:58Z",
+      "link": "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEJAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQR0y0AAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "review_note": "Read in full; source-reported evidence only."
+    },
+    {
+      "id": "AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp_-6PoRSrFAokgvnKi1AAAQRv5SAACZCp_-6PoRSrFAokgvnKi1AAAQSRTmAAA=",
+      "subject": "ACTION REQUIRED - Peer approval needed for Change Request CHANGE-5274353",
+      "received_utc": "2026-11-19T13:01:56Z",
+      "link": "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAQRv5SAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSRTmAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "review_note": "Unrelated BMCP approval request; excluded from KB claims."
+    },
+    {
+      "id": "AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp_-6PoRSrFAokgvnKi1AAAQRv5SAACZCp_-6PoRSrFAokgvnKi1AAAQSRTfAAA=",
+      "subject": "ACTION REQUIRED - Peer approval needed for Change Request CHANGE-5266065",
+      "received_utc": "2026-11-18T19:57:25Z",
+      "link": "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAQRv5SAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSRTfAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "review_note": "Read in full; source-reported evidence only."
+    },
+    {
+      "id": "AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp_-6PoRSrFAokgvnKi1AAAQRv5SAACZCp_-6PoRSrFAokgvnKi1AAAQSRS1AAA=",
+      "subject": "ACTION REQUIRED - Peer approval needed for Change Request CHANGE-5266445",
+      "received_utc": "2026-11-18T16:15:14Z",
+      "link": "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAQRv5SAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSRS1AAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "review_note": "Read in full; source-reported evidence only."
+    },
+    {
+      "id": "AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp_-6PoRSrFAokgvnKi1AAAQRv5SAACZCp_-6PoRSrFAokgvnKi1AAAQSRS6AAA=",
+      "subject": "ACTION REQUIRED - Peer approval needed for Change Request CHANGE-5266065",
+      "received_utc": "2026-11-18T14:22:12Z",
+      "link": "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAQRv5SAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSRS6AAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "review_note": "Read in full; source-reported evidence only."
+    },
+    {
+      "id": "AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp_-6PoRSrFAokgvnKi1AAAQRv5SAACZCp_-6PoRSrFAokgvnKi1AAAQSRS9AAA=",
+      "subject": "ACTION REQUIRED - Peer approval needed for Change Request CHANGE-5266065",
+      "received_utc": "2026-11-18T13:13:50Z",
+      "link": "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAQRv5SAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSRS9AAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "review_note": "Read in full; source-reported evidence only."
+    },
+    {
+      "id": "AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp_-6PoRSrFAokgvnKi1AAAQRv5SAACZCp_-6PoRSrFAokgvnKi1AAAQSRTFAAA=",
+      "subject": "ACTION REQUIRED - Peer approval needed for Change Request CHANGE-5266445",
+      "received_utc": "2026-11-18T03:28:15Z",
+      "link": "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAQRv5SAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSRTFAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "review_note": "Read in full; source-reported evidence only."
+    },
+    {
+      "id": "AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp_-6PoRSrFAokgvnKi1AAAAAAEMAACZCp_-6PoRSrFAokgvnKi1AAAQRxYsAAA=",
+      "subject": "AI2CO Escalation via Tango \u2014 Flow and Integration Review",
+      "received_utc": "2026-11-18T22:54:58Z",
+      "link": "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQRxYsAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "review_note": "Read in full; source-reported evidence only."
     }
   ],
   "pending_search_cursors": [
@@ -315,22 +471,26 @@
     }
   ],
   "reviewed_email_query": {
-    "query": "\"Meeting summary\" received>=2026-11-16",
-    "results": 11,
-    "new_full_bodies": 7,
+    "query": "\"Meeting summary\" received>=2026-11-17",
+    "results": 16,
+    "new_full_bodies": 8,
+    "substantive_new_summaries": 7,
+    "insufficient_transcript_notices": 1,
     "has_more": false,
     "body_fetch_failures": 0,
-    "note": "Exact query only; direct recordings and broader correspondence remain incomplete."
+    "note": "Full bodies retrieved through email; direct recording coverage not advanced."
   },
   "validation": {
     "article_files": 13,
-    "changed_article_files": 12,
-    "new_article_files": 1,
+    "changed_article_files": 11,
+    "new_article_files": 0,
     "project_system_tests_run": false,
     "all_local_links_resolve": true,
     "descending_change_dates_verified": true,
     "historical_source_links_preserved": true,
-    "overview_first_verified": true
+    "overview_first_verified": true,
+    "note": "Staged Markdown and checkpoint validated before applying; no independent project-system tests run.",
+    "yaml_properties_verified": true
   },
   "update_history": [
     {
@@ -356,6 +516,11 @@
     {
       "id": "KB-2026-11-18-01",
       "kind": "Updated 12 articles; added Executive Reporting/GoBig Metrics. Latest AGA4 target November 20, E6/Ring-1 undated; E6 dashboard now includes gateways; incident recovery, cancellation limits and API-first reporting documented.",
+      "complete": false
+    },
+    {
+      "id": "KB-2026-11-19-01",
+      "kind": "Updated 11 Obsidian project articles from seven substantive Zoom summaries, Slack and project emails. Documented escalation stories, NVSwitch retests, fallback mitigation/scope dispute, post-handover migration limit, reporting redesign and deployment gaps.",
       "complete": false
     }
   ],
@@ -395,21 +560,24 @@
   },
   "layout_updated_date": "2026-11-15",
   "last_reviewed_articles": [
-    "01-tango.html",
-    "02-ticket-wizard.html",
-    "03-repair-v2-cnc.html",
-    "04-otter.html",
-    "05-operations-dashboard.html",
-    "06-devops-portal-migration.html",
-    "07-burninator.html",
-    "08-warminator.html",
-    "09-roma.html",
-    "10-gobig.html",
-    "11-manufacturing.html",
-    "12-bootstrap-l1.html",
-    "13-executive-reporting.html"
+    "Knowledge Base/Tango/Tango.md",
+    "Knowledge Base/Ticket Wizard/Ticket Wizard.md",
+    "Knowledge Base/Repair V2 C&C - FRMS/Repair V2 C&C - FRMS.md",
+    "Knowledge Base/Otter/Otter.md",
+    "Knowledge Base/Operations Hub and Dashboards/Operations Hub and Dashboards.md",
+    "Knowledge Base/DevOps Portal Migration/DevOps Portal Migration.md",
+    "Knowledge Base/Burninator/Burninator.md",
+    "Knowledge Base/Warminator/Warminator.md",
+    "Knowledge Base/ROMA/ROMA.md",
+    "Knowledge Base/GoBig/GoBig.md",
+    "Knowledge Base/Manufacturing Automation and Reporting/Manufacturing Automation and Reporting.md",
+    "Knowledge Base/Bootstrap Manager and L1 Rule Engine/Bootstrap Manager and L1 Rule Engine.md",
+    "Knowledge Base/Executive Reporting and GoBig Metrics/Executive Reporting and GoBig Metrics.md"
   ],
-  "articles_without_new_evidence": [],
+  "articles_without_new_evidence": [
+    "Knowledge Base/Burninator/Burninator.md",
+    "Knowledge Base/Warminator/Warminator.md"
+  ],
   "previous_destination": {
     "application": "Local HTML",
     "directory": "/Users/rkohad/Documents/ChatGPT/Zoom Summary/Knowledge Base",
@@ -516,5 +684,45 @@
         "sha256": "9b486b32f2a8a61d538272509bd2afb4f9cbb1d5342250f18a36276b23bb239d"
       }
     ]
-  }
+  },
+  "required_sources_for_future_updates": [
+    "Zoom summaries",
+    "Slack messages",
+    "Project emails"
+  ],
+  "reviewed_project_email_queries": [
+    {
+      "query": "GoBig received>=2026-11-18",
+      "has_more": false
+    },
+    {
+      "query": "Tango received>=2026-11-18",
+      "has_more": false
+    },
+    {
+      "query": "Repair received>=2026-11-18",
+      "has_more": false
+    },
+    {
+      "query": "Otter received>=2026-11-18",
+      "has_more": false
+    },
+    {
+      "query": "\"Ticket Wizard\" received>=2026-11-18",
+      "has_more": false
+    }
+  ],
+  "last_changed_articles": [
+    "Knowledge Base/Tango/Tango.md",
+    "Knowledge Base/Repair V2 C&C - FRMS/Repair V2 C&C - FRMS.md",
+    "Knowledge Base/Otter/Otter.md",
+    "Knowledge Base/Operations Hub and Dashboards/Operations Hub and Dashboards.md",
+    "Knowledge Base/DevOps Portal Migration/DevOps Portal Migration.md",
+    "Knowledge Base/Ticket Wizard/Ticket Wizard.md",
+    "Knowledge Base/ROMA/ROMA.md",
+    "Knowledge Base/GoBig/GoBig.md",
+    "Knowledge Base/Manufacturing Automation and Reporting/Manufacturing Automation and Reporting.md",
+    "Knowledge Base/Bootstrap Manager and L1 Rule Engine/Bootstrap Manager and L1 Rule Engine.md",
+    "Knowledge Base/Executive Reporting and GoBig Metrics/Executive Reporting and GoBig Metrics.md"
+  ]
 }

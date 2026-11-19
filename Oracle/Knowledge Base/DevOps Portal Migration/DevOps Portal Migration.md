@@ -3,9 +3,9 @@ title: "DevOps Portal Migration"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-18"
-source_review_date: "2026-11-18"
-research_checkpoint: "KB-2026-11-18-01"
+modified: "2026-11-19"
+source_review_date: "2026-11-19"
+research_checkpoint: "KB-2026-11-19-01"
 source_html: "06-devops-portal-migration.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "06-devops-portal-migration.html"
 # DevOps Portal migration: access, parity, and cutover
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 18, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 19, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 18, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 19, 2026. Feature descriptions do not imply Production readiness.
 
 ### Project specification
 
@@ -56,11 +56,25 @@ The portal is the common operator entry point for delivery and repair tools. ROM
 
 ### Current project context
 
-**Reviewed November 18, 2026:** The shared backend import mismatch is reported fixed. Independent functional validation and database-migration completeness remain unverified; pairing and agent reliability are separate gaps. [November 17–18: backend startup failure and reported recovery](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794965703672909>); [November 17: Ticket Wizard keepalive disconnect / HUB-10208](<https://oracle.enterprise.slack.com/archives/C0C309HSL2W/p1794948580737929>).
+**Reviewed November 19, 2026:** Portal deployment still has backend reliability dependencies: Production ConfigMap exhaustion and manually mounted configuration were reported. A tenancy split is proposed. The operations-calendar time-off fix has a roll-forward notice, with completion unconfirmed.
+
+[[#November 19, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 19, 2026: incremental update
+
+Events below are from November 18–19. Meeting summaries are AI-generated and source-reported tests were not independently repeated.
+
+**Portal rollout and backend migration are separate.** The November 18 standup proposes moving Commercial backend workloads into an HPC tenancy and GoBig workloads into a GoBig tenancy. Himanshu is coordinating prioritization with Muthu and Oleksii. This is a plan, not proof that portal or backend migration is complete.
+
+**Production deployment blocked.** The dashboard channel reported ConfigMaps at capacity and a manually mounted configuration preventing new backend deployment. Cleanup and cluster-management ideas were discussed without a verified outcome. Roman was added as a default master-branch Shepherd reviewer, with approval capability still to be checked.
+
+**Calendar release notice.** A November 19 roll-forward bot notice names a fix for time-off creation and editing in the operations calendar. The notice asks the releaser to mark completion. It is not proof the release finished or that the feature passed validation. The reread Ticket Wizard migration thread adds no new completion evidence for the previously open agent or pairing issues.
+
+**Sources:** [November 18 Asgard/GoBig standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpXAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 18 Slack: Production ConfigMap capacity and deployment blockage](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795028245278019>); [November 18 Slack: Roman added as default Shepherd reviewer](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795043975576709>); [November 19 Slack: operations-calendar time-off release notice](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795077950402149>).
 
 ### November 18, 2026: incremental update
 

@@ -3,9 +3,9 @@ title: "Bootstrap Manager and L1 Rule Engine"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-18"
-source_review_date: "2026-11-18"
-research_checkpoint: "KB-2026-11-18-01"
+modified: "2026-11-19"
+source_review_date: "2026-11-19"
+research_checkpoint: "KB-2026-11-19-01"
 source_html: "12-bootstrap-l1.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "12-bootstrap-l1.html"
 # Bootstrap Manager and L1 rule engine
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 18, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 19, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 18, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 19, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose
 
@@ -44,6 +44,10 @@ These are people identified in the reviewed sources. Contributor or contact stat
 
 The summary describes per-test enabled actions: reboot, power cycle, repair script, and test rerun. When L1 resolves an issue, a ticket may be avoided. Unresolved cases progress to L2 Tango runbooks, then L3 Ticket Wizard for operator investigation. Historical manual handling created repair orders and OTS tickets. Do not assume the historical OTS sequence is the exact GoBig V2 implementation.
 
+### Test evidence and action selection
+
+The November 18 walkthrough places rules and log bundles at test level, before OTS ticket creation. Configuration and eligibility/time checks select whether to rerun, reboot, deep power cycle or create a ticket. Example thresholds are not verified global limits. Evidence passed to the next stage should retain the failed test, diagnostics and attempted actions; the exact transport contract is not available.
+
 ### Architecture and boundaries
 
 Test identity and failure context select configured rules/actions. Automation outcomes determine whether additional repair handling is needed. Exact trigger formats, retry budgets, idempotency, authorization, and ownership were not available. The meeting summary mentions graph-based models/LangChain in the Tango discussion; this does not verify the current framework or runtime version.
@@ -56,11 +60,25 @@ L1 handles bounded recurring failures before more costly triage. Tango adds runb
 
 ### Current project context
 
-**Reviewed November 18, 2026:** The reported operating model includes monitoring deployed automation and feeding operator knowledge into runbook improvement. This does not prove automatic approval/publication. E6 scope covers both rack types. [November 17 ROMA post-handover standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpOAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 17: Burninator gateway-scope confirmation](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794949323529189>).
+**Reviewed November 19, 2026:** The November 18 walkthrough places L1 rules at the test level before OTS ticket creation, with configurable actions and eligibility checks. Test evidence must follow escalation into Tango and assisted operator work. Exact limits, contracts and the active V2 implementation remain unverified.
+
+[[#November 19, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 19, 2026: incremental update
+
+Events below are from November 18–19. Meeting summaries are AI-generated and source-reported tests were not independently repeated.
+
+**Test-level remediation clarified.** Pratima's November 18 walkthrough describes per-test configuration choosing rerun, reboot, deep power cycle or ticket creation. Eligibility and timing checks can skip an action. A 24-hour example is not adopted as a universal retry or safety limit. The summary places logs and diagnostic bundles at the test level, so downstream repair assessment needs more than a test name.
+
+**Escalation boundaries.** L1 occurs before OTS creation in this described flow. L2 Tango handles runbooks and L3 Ticket Wizard supports operator investigation in the established model. The AI summary sometimes groups L2/L3 under Tango; it is not sufficient evidence of a changed architecture. Exact V2 trigger payloads, attempt limits, idempotency, supported hardware and service ownership remain unverified.
+
+**Handover context.** The walkthrough describes a manifest/transfer artifact marking the move to customer use. The promised example is not present in the reviewed evidence. Do not infer a final manifest schema or map inconsistently transcribed service names to a specific deployed service.
+
+**Sources:** [November 18 delivery and L1 walkthrough: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpYAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 18, 2026: incremental update
 

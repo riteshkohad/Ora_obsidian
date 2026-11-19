@@ -1,10 +1,10 @@
 ---
-title: "Review Repair V2 and Tango flow with Darsh and Hajar"
-status: open
-priority: by-chatgpt
+title: Review Repair V2 and Tango flow with Darsh and Hajar
+status: done
+priority: normal
 scheduled: 2026-11-19
 dateCreated: 2026-11-18T15:24:00-06:00
-dateModified: 2026-11-18T15:33:04-06:00
+dateModified: 2026-11-19T08:18:20.523-06:00
 tags:
   - task
   - chatgpt
@@ -16,6 +16,7 @@ id: 6983d624-a46b-4367-ac62-3f1453a0ad79
 sourceDailyNote: "[[Daily Notes/2026-11-17]]"
 sourceMeetingDate: 2026-11-17
 createdBy: ChatGPT
+completedDate: 2026-11-19
 ---
 
 - Task checkbox: [[Daily Notes/2026-11-17#^chatgpt-repair|Review Repair V2 and Tango flow with Darsh and Hajar]].

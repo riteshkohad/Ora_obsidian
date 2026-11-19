@@ -3,9 +3,9 @@ title: "Otter"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-18"
-source_review_date: "2026-11-18"
-research_checkpoint: "KB-2026-11-18-01"
+modified: "2026-11-19"
+source_review_date: "2026-11-19"
+research_checkpoint: "KB-2026-11-19-01"
 source_html: "04-otter.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "04-otter.html"
 # Otter: procedures, work orders, and human repair
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 18, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 19, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 18, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 19, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose
 
@@ -54,6 +54,10 @@ Otter calls an Inventory API using the serial number of the failed part; Invento
 
 A procedure can specify a next-action follow-up procedure. C&C then creates another Otter work order under the same repair order. If none is supplied, C&C advances to validation. As of the November 10 clarification, the contract’s “Engage Tango” option was not implemented in Otter or C&C. Do not design a successful-procedure loop that assumes automatic Tango reassessment.
 
+### Planned escalation behavior
+
+CHSSW-884, BESA-31329 and TANGO-981 track a proposed second Tango assessment before an AI2CO-targeted work order is created, regardless of the originating team. Engage Tango next-action handling and its data contract remain delivery dependencies. No final active-work-order concurrency rule was established by the reviewed summaries. Production blocked-state enforcement must be evaluated separately from the Predev testing bypass.
+
 ### ROMA and GoBig delivery
 
 Existing ROMA GPU/switch repair teams asked how to migrate SOPs and OTS-linked automation to Otter for V2. GoBig relies on those registered procedures for repair actions that automation cannot complete. Relevant acceptance cases include optic cleaning/replacement, CT replacement, and network-device workflows, but the reviewed sources do not prove that all are production-ready.
@@ -62,11 +66,25 @@ Existing ROMA GPU/switch repair teams asked how to migrate SOPs and OTS-linked a
 
 ### Current project context
 
-**Reviewed November 18, 2026:** Creation-acknowledgement failures and the blocked post-repair test remain open; prior isolated success does not establish stability. [November 17: missing Otter creation acknowledgement recurs](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1794941133923959>); [November 17: blocked validation-test follow-up](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1794948882976499>).
+**Reviewed November 19, 2026:** CHSSW-884 tracks routing AI2CO-targeted escalations through Tango. Engage Tango remains planned. CHSSW-860 and CHSSW-891 track status-detail and Close Run completion gaps. Predev blocked-state bypass is a testing exception and does not describe Production behavior.
+
+[[#November 19, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 19, 2026: incremental update
+
+Events below are from November 18–19. Meeting summaries are AI-generated and source-reported tests were not independently repeated.
+
+**Engage Tango requirement has an Otter story.** Darsh created CHSSW-884 alongside C&C BESA-31329 and Tango TANGO-981. The requested mapping sends escalations from any team through Tango before creating an AI2CO work order. The review calls for Engage Tango next-action support first and a second-engagement C&C/Tango contract. This does not prove automatic reassessment is available.
+
+**Contract questions remain.** The review identifies structured work-order context versus free-text comments, repeated escalation loops, latency, pass-through and incomplete CHS evidence as design concerns. A repair can contain several work orders over its lifecycle. The walkthrough is inconsistent about one active work order per repair versus per team, so no concurrency rule is adopted.
+
+**State and completion defects.** CHSSW-860 tracks status details not consumed in status history. CHSSW-891 tracks Next Action with Close Run failing to finalize the work order. BESA-31321 is the related physical-access issue. Nikunj clarified that blocked-state enforcement was disabled in Predev to allow procedure testing; Production will not permit the same execution. These reports do not close the prior creation-acknowledgement or post-repair validation gaps.
+
+**Sources:** [November 18 Slack: three escalation stories created](<https://oracle.enterprise.slack.com/archives/C0C2LFM81RQ/p1795053522101979>); [November 18 email: proposed AI2CO escalation scope](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQRxYsAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 18 escalation-flow review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpaAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 18 repair-flow walkthrough: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpZAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 18 Slack: physical access, status detail and close-run defects](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795049770752389>); [November 18 Slack: Predev blocked-state bypass differs from Production](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795051480522039>).
 
 ### November 18, 2026: incremental update
 

@@ -3,9 +3,9 @@ title: "ROMA"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-18"
-source_review_date: "2026-11-18"
-research_checkpoint: "KB-2026-11-18-01"
+modified: "2026-11-19"
+source_review_date: "2026-11-19"
+research_checkpoint: "KB-2026-11-19-01"
 source_html: "09-roma.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "09-roma.html"
 # ROMA: delivery and post-handover project map
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 18, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 19, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 18, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 19, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and scope
 
@@ -40,7 +40,12 @@ These are people identified in the reviewed sources. Contributor or contact stat
 | Pratima Yadav | ROMA post-handover tracking and blocker discussions. |
 | Darsh Parikh | Runbook, OTS-evidence and migration discussions. |
 | Ritesh Kohad | Leadership follow-up on Tango blockers in the reviewed meeting summary. |
+| Nikhil Mollay | Ramping with Pratima on Tango repair automation; no final ownership handoff established. |
 | Program/service owners | Full accountable ownership across delivery and post-handover remains to be confirmed. |
+
+### Current delivery responsibilities
+
+The November 18 standup assigns Ritesh and Pratima to drive the post-handover Tango migration with Thomas. Nikhil is ramping alongside Pratima on repair automation; a final handoff is not established. Pratima also has normalization and CP metric-calculation follow-up. Migration scope excludes pre-handover under this direction, and completion depends on compatible tools, access and fallback validation.
 
 ### Existing workflow and migration
 
@@ -62,11 +67,27 @@ This is an integration map assembled from operational discussions, not a stateme
 
 ### Current project context
 
-**Reviewed November 18, 2026:** SOP availability and reliable automation-trend reporting are current blockers. Meryem and Hossam contribute runbook/backend work; Pratima owns the reported bounce-report follow-up. Exact duty separation remains unverified. [November 17 ROMA post-handover standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpOAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 17 bounce-report/SOP discussion: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpTAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+**Reviewed November 19, 2026:** Ritesh and Pratima are assigned to drive the post-handover Tango migration and reporting follow-up with Thomas. Pre-handover migration is outside that direction. CP normalization, metric validation, tool access and fallback checks remain delivery dependencies; Nikhil is ramping with Pratima.
+
+[[#November 19, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 19, 2026: incremental update
+
+Events below are from November 18–19. Meeting summaries are AI-generated and source-reported tests were not independently repeated.
+
+**Migration scope clarified.** Oleksii directed that the current Tango migration and tool testing cover post-handover devices only. Ritesh and Pratima are to drive it with Thomas. Do not expand this direction to pre-handover. The separate walkthrough describes an earlier RMC deployment and a Tango Kubernetes platform, but its completion percentages are ambiguous. Tool compatibility, access, Thomas's review and fallback behavior still need validation.
+
+**People and reporting.** Nikhil is assigned to ramp with Pratima on repair automation. The summary is inconsistent about the later Commercial transition, so no final ownership handoff is recorded. Pratima is assigned normalization/cron remediation and exact CP metric logic, separating pre- and post-handover populations. Ritesh coordinates reporting and interface dependencies. Friday implementation and Monday readiness/manual fallback are meeting targets, not verified delivery.
+
+**Data quality remains open.** The summary mixes fetched, normalized and visible counts and gives no reliable historical-completion forecast. The demonstrated `100 - bounce rate` coverage calculation is not adopted as a general formula without a denominator and reporting cohort. Ritesh's CP-sync email asks for ROMA and GoBig data correctness checks. Pending-human-action labels and automated hold/release remain Tango follow-ups. The LSE-stop Hub integration is reported complete, but Tango Production deployment/testing remains outstanding.
+
+**Dependency tracking.** The tracker discussion calls for Tango requirements across ROMA, GoBig and Manufacturing in one tracker, with non-Tango GoBig dependencies tracked separately. Darsh coordinates ticket/status/owner updates and cross-team ETA review; Ritesh supports escalation of missing commitments.
+
+**Sources:** [November 18 ROMA post-handover standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpWAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 18 Tango platform walkthrough: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpcAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 18 email: ROMA and GoBig CP data validation](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEJAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQR0y3AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 18 Asgard/GoBig standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpXAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 18 project-tracker discussion: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpbAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 18, 2026: incremental update
 

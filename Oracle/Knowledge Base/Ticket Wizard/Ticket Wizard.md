@@ -3,9 +3,9 @@ title: "Ticket Wizard"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-18"
-source_review_date: "2026-11-18"
-research_checkpoint: "KB-2026-11-18-01"
+modified: "2026-11-19"
+source_review_date: "2026-11-19"
+research_checkpoint: "KB-2026-11-19-01"
 source_html: "02-ticket-wizard.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "02-ticket-wizard.html"
 # Ticket Wizard: operator workflow and cloud integration
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 18, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 19, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 18, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 19, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and scope
 
@@ -55,11 +55,23 @@ For ROMA, Ticket Wizard supports operator investigations and repair visibility. 
 
 ### Current project context
 
-**Reviewed November 18, 2026:** Local-agent keepalive disconnects are reported under HUB-10208. Tango pairing requires a design/UX review before Production delivery, according to an AI summary. [November 17: Ticket Wizard keepalive disconnect / HUB-10208](<https://oracle.enterprise.slack.com/archives/C0C309HSL2W/p1794948580737929>); [November 17 Asgard standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpPAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+**Reviewed November 19, 2026:** Ticket Wizard remains the assisted operator layer after L1 rules and Tango automation. The proposed backend tenancy split affects its shared Hub integration. A calendar time-off fix has a release-start notice; local-agent and Tango-pairing closure remain unverified.
+
+[[#November 19, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 19, 2026: incremental update
+
+Events below are from November 18–19. Meeting summaries are AI-generated and source-reported tests were not independently repeated.
+
+**Operator role remains distinct.** The November 18 walkthrough discusses pre-ticket L1 remediation and Tango runbooks. This knowledge base retains Ticket Wizard as the L3 assisted operator layer from the established evidence. The new summary sometimes groups L2/L3 under Tango and does not establish a replacement architecture.
+
+**Backend and calendar follow-up.** The Asgard summary proposes separate Commercial/HPC and GoBig backend tenancies, with Himanshu coordinating prioritization. This is not a confirmed migration. A November 19 operations-calendar release notice names a time-off creation/editing fix but supplies no completion or validation result. The latest targeted Ticket Wizard channel search returned no new messages; HUB-10208 keepalive reliability and the Tango pairing review remain unverified rather than closed.
+
+**Sources:** [November 18 delivery and L1 walkthrough: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpYAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 18 Asgard/GoBig standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpXAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 19 Slack: operations-calendar time-off release notice](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795077950402149>).
 
 ### November 18, 2026: incremental update
 

@@ -1,10 +1,10 @@
 ---
-title: "Confirm Tango post-handover migration plan with Thomas"
+title: Confirm Tango post-handover migration plan with Thomas
 status: open
-priority: by-chatgpt
+priority: normal
 scheduled: 2026-11-19
 dateCreated: 2026-11-19T07:04:12-06:00
-dateModified: 2026-11-19T07:04:12-06:00
+dateModified: 2026-11-19T08:25:02.301-06:00
 tags:
   - task
   - chatgpt

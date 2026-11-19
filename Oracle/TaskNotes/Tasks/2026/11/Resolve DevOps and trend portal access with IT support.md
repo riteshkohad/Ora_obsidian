@@ -1,10 +1,10 @@
 ---
-title: "Resolve DevOps and trend portal access with IT support"
+title: Resolve DevOps and trend portal access with IT support
 status: open
-priority: by-chatgpt
+priority: normal
 scheduled: 2026-11-19
 dateCreated: 2026-11-18T15:24:00-06:00
-dateModified: 2026-11-18T15:33:04-06:00
+dateModified: 2026-11-19T08:24:48.359-06:00
 tags:
   - task
   - chatgpt

@@ -3,9 +3,9 @@ title: "Operations Hub and Dashboards"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-18"
-source_review_date: "2026-11-18"
-research_checkpoint: "KB-2026-11-18-01"
+modified: "2026-11-19"
+source_review_date: "2026-11-19"
+research_checkpoint: "KB-2026-11-19-01"
 source_html: "05-operations-dashboard.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "05-operations-dashboard.html"
 # Operations Hub and dashboards: delivery visibility
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 18, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 19, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 18, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 19, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and boundaries
 
@@ -42,6 +42,10 @@ These are people identified in the reviewed sources. Contributor or contact stat
 | MuthuKutti Raja Selvakumar; Himanshu Anil Joshi | Dashboard architecture and integration contacts. |
 | Pratima Yadav | Bounce-report analysis and timeout/cron remediation follow-up in the November 16–17 AI summaries. |
 
+### Backend and reporting dependencies
+
+The proposed tenancy split places Commercial workloads in HPC and GoBig workloads in a GoBig tenancy. Himanshu is coordinating the story and prioritization with Muthu and Oleksii. Deployment is not established. CP reporting also depends on reliable extraction and normalization before metric calculation; raw fetched-record counts do not establish usable report coverage. Pratima and Ritesh are assigned the ROMA calculation follow-up, while Hajar is reconciling GoBig weekly reporting with Roman's team.
+
 ### ROMA and GoBig delivery
 
 ROMA delivery, post-handover, and network queues were present in dashboard comparisons. GoBig adds site/hall visibility and repair health to support capacity delivery. The November 6 thread challenged a readiness statement because GDY was absent from the ingestion dashboard. The November 12 work split documents planned integration, not completed onboarding.
@@ -50,11 +54,27 @@ ROMA delivery, post-handover, and network queues were present in dashboard compa
 
 ### Current project context
 
-**Reviewed November 18, 2026:** Current E6 scope includes compute and gateways. A manual export/local test reports two compute and one gateway rack. Backend package failure is reported recovered; bounce reporting is published but data correctness remains open. [November 17: E6 compute/gateway validation](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794958424757819>); [November 17–18: backend startup failure and reported recovery](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794965703672909>); [November 17 bounce-report/SOP discussion: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpTAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+**Reviewed November 19, 2026:** GDY E6 gateway integration is reported in the standup, with full Production acceptance still unverified. Production ConfigMap capacity and manually mounted configuration blocked backend deployment. CP normalization and metric correctness remain open, and workload tenancy separation is proposed.
+
+[[#November 19, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 19, 2026: incremental update
+
+Events below are from November 18–19. Meeting summaries are AI-generated and source-reported tests were not independently repeated.
+
+**Dashboard progress and backend plan.** Darsh reported GDY/E6 gateway integration work completed in the November 18 standup. This strengthens the integration report but does not establish independent Production acceptance. Himanshu described a backend migration plan separating Commercial workloads into an HPC tenancy and GoBig workloads into a GoBig tenancy, with prioritization involving Muthu and Oleksii. The move is not reported complete.
+
+**Deployment reliability.** Gowtham reported Production ConfigMaps at 49/49 capacity and directed the team to avoid testing/validation resources in Production. Pavan reported a manually mounted configuration prevented the backend pods from taking a new deployment. The discussion proposed cleanup and cluster management, but no verified cleanup outcome is shown. Roman was added to the default reviewers for the rmc-shepherd master branch; review/approval ability was still being checked.
+
+**CP reporting is a data-quality dependency.** Pratima is assigned cron-failure repair, normalization optimization, pre/post-handover separation and exact metric calculations, with Ritesh coordinating. The AI summary mixes fetched, normalized and visible record counts. It supplies no validated completion forecast or throughput. Friday implementation and a Monday manual fallback are targets, not completed delivery. Hajar still described manual weekly GoBig CP reporting and reconciliation with Roman's team. Ritesh's CP-sync email separately calls for validating ROMA and GoBig data.
+
+**LSE stop remains partial.** Iliass reported OpsHub integration complete, while the Tango MCP server still needs Production deployment and testing. A completed Hub component does not make the end-to-end kill switch ready. Reporting-source design is also being reconsidered after the canceled Repair-data meeting; see [[Knowledge Base/Executive Reporting and GoBig Metrics/Executive Reporting and GoBig Metrics|Executive Reporting and GoBig Metrics]].
+
+**Sources:** [November 18 Asgard/GoBig standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpXAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 18 Slack: Production ConfigMap capacity and deployment blockage](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795028245278019>); [November 18 Slack: Roman added as default Shepherd reviewer](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795043975576709>); [November 18 ROMA post-handover standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpWAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 18 email: ROMA and GoBig CP data validation](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEJAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQR0y3AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 16 kill-switch thread, reread November 19](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1794866290641709>); [November 18 email: reporting design changed and meeting canceled](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEJAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQR0y7AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 18, 2026: incremental update
 

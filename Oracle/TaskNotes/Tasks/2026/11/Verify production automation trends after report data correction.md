@@ -1,10 +1,10 @@
 ---
-title: "Verify production automation trends after report data correction"
+title: Verify production automation trends after report data correction
 status: open
-priority: by-chatgpt
+priority: due-tomorrow
 scheduled: 2026-11-19
 dateCreated: 2026-11-18T15:24:00-06:00
-dateModified: 2026-11-18T15:33:04-06:00
+dateModified: 2026-11-19T08:14:25.996-06:00
 tags:
   - task
   - chatgpt

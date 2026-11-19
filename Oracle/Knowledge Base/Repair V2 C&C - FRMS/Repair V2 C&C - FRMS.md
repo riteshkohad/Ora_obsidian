@@ -3,9 +3,9 @@ title: "Repair V2 C&C - FRMS"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-18"
-source_review_date: "2026-11-18"
-research_checkpoint: "KB-2026-11-18-01"
+modified: "2026-11-19"
+source_review_date: "2026-11-19"
+research_checkpoint: "KB-2026-11-19-01"
 source_html: "03-repair-v2-cnc.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "03-repair-v2-cnc.html"
 # Repair V2 C&C / FRMS: repair lifecycle orchestration
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 18, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 19, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 18, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 19, 2026. Feature descriptions do not imply Production readiness.
 
 ### Identity and responsibility
 
@@ -54,6 +54,10 @@ These are people identified in the reviewed sources. Contributor or contact stat
 
 This is a flow assembled from specific source scenarios. It is not a complete state machine for all repair types.
 
+### Planned second-assessment integration
+
+The November 18 requirement covers escalations from any team that would create an AI2CO work order. C&C must coordinate Engage Tango next actions and a second-engagement contract with Tango, then Otter maps the escalation accordingly. BESA-31329, TANGO-981 and CHSSW-884 track the work. Initial assessment, human procedure completion and second assessment are distinct transitions. Payload fields, idempotency, loop limits and failure handling are not yet verified.
+
 ### Contracts and observability
 
 Integration references identify protobuf schemas, CloudEvents `Any proto_data`, and correlation guidance using `inreplyto`. A source example queries `/20261012/internal/events`. Repair intake examples use `/20261012/internal/repairs`. These are dated internal examples, not a verified current API contract.
@@ -68,11 +72,29 @@ ROMA migration requires preserving diagnostic evidence and operational history f
 
 ### Current project context
 
-**Reviewed November 18, 2026:** Cancellation rollout is reported, with old repairs still requiring manual reconciliation; new acknowledgement failures recur. Reporting integration is proposed API-first, and Engage Tango remains open. [November 17–18: cancellation workaround release and manual reconciliation](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1793654706479429>); [November 17: missing Otter creation acknowledgement recurs](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1794941133923959>); [November 17 executive-metrics meeting: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpUAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+**Reviewed November 19, 2026:** Engage Tango second-assessment work now has cross-team stories. FRMS fallback mitigation is reported in SJC preproduction, with a merged Tango default-timeout change still awaiting confirmed deployment. New status-history and work-order completion defects are tracked. GoBig reporting design is under review.
+
+[[#November 19, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 19, 2026: incremental update
+
+Events below are from November 18–19. Meeting summaries are AI-generated and source-reported tests were not independently repeated.
+
+**Escalation integration now tracked.** Darsh created BESA-31329 for C&C, TANGO-981 for Tango, and CHSSW-884 for Otter. The requested behavior is escalation from any team through Tango before creating an AI2CO work order. The review sequences Engage Tango next-action support before the Otter mapping and requires a second-engagement C&C/Tango contract. Mayank is a contract-coordination contact in the summary. No implementation or final schema is established.
+
+**Fallback latency matters to repair progress.** The SJC preproduction incident created Tango jobs promptly, but no-match routing waited for a 30-minute fallback window. All three affected repairs reportedly received results and Otter work orders; TANGO-779 is reported resolved. TANGO-978 reduces the default wait to one minute in a merged PR, with deployment still unconfirmed. Watchdog/immediate-failure expectations remain disputed in the thread, rather than accepted guarantees.
+
+**Work-order correctness defects.** Brian requested tracked work for physical access, status details missing from status history, and Close Run not finalizing a work order. The thread supplies BESA-31321, CHSSW-860 and CHSSW-891 respectively. No closure is shown. Nikunj also clarified that Predev permits procedure execution despite blocked state for testing; Production should reject it. Predev success therefore does not validate Production eligibility behavior.
+
+**Release evidence has limits.** Peer-review request emails name application change CHANGE-5266065 for FRMS 0.0.215 and nine V1 compatibility APIs, and infrastructure change CHANGE-5266445. These are approval requests, not proof of approval, rollout completion or end-to-end validation. The separately reviewed cancellation thread still supplies a release link without confirming successful completion; older affected repairs still need manual reconciliation.
+
+**Reporting plan needs reconfirmation.** A November 18 Repair-to-GoBig request proposed a November 20 report target and longer-term events. Ritesh later canceled that meeting because the design changed and would return for redesign. Treat the earlier API-first architecture as a prior proposal, not a settled current contract. See [[Knowledge Base/Executive Reporting and GoBig Metrics/Executive Reporting and GoBig Metrics|Executive Reporting and GoBig Metrics]].
+
+**Sources:** [November 18 Slack: three escalation stories created](<https://oracle.enterprise.slack.com/archives/C0C2LFM81RQ/p1795053522101979>); [November 18 escalation-flow review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpaAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 18 Slack: FRMS fallback delay and mitigation](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795036499517759>); [November 18 Slack: fallback PR scope and additional requests](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795040182129219>); [November 18 Slack: deployment pending and scope clarification](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795041254734169>); [November 18 Slack: physical access, status detail and close-run defects](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795049770752389>); [November 18 Slack: Predev blocked-state bypass differs from Production](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795051480522039>); [November 18 earlier Repair reporting meeting request](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEJAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQR0y0AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 18 email: reporting design changed and meeting canceled](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEJAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQR0y7AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>). [November 18 application peer-approval request: FRMS 0.0.215](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAQRv5SAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSRTfAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>). [November 18 infrastructure peer-approval request](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAQRv5SAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSRS1AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 18, 2026: incremental update
 
