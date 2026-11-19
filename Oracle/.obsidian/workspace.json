@@ -123,7 +123,8 @@
               "title": "Source Control"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -239,7 +240,7 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "36fc4bb07d990a68",
+  "active": "59e0e053ffbc64e7",
   "lastOpenFiles": [
     "Daily Notes/2026-11-19.md",
     "TaskNotes/Views/calendar-default.base",

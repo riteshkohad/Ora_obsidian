@@ -2,9 +2,9 @@
 status: open
 priority: normal
 due: 2026-11-19
-scheduled: 2026-11-18
+scheduled: 2026-11-20
 dateCreated: 2026-11-18T08:39:55.220-06:00
-dateModified: 2026-11-19T08:19:17.901-06:00
+dateModified: 2026-11-19T12:02:02.913-06:00
 tags:
   - task
 id: ffa8ff85-d257-44fb-8c92-c8dbbbd408db

@@ -10,5 +10,7 @@
   "tasknotes",
   "templater-obsidian",
   "obsidian-tasks-plugin",
-  "consistent-attachments-and-links"
+  "consistent-attachments-and-links",
+  "advanced-rename-and-delete-handler",
+  "obsidian-custom-attachment-location"
 ]

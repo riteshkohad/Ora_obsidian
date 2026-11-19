@@ -1,10 +1,10 @@
 ---
 title: Confirm NVSwitch readiness criteria and remaining blockers with Darsh
-status: open
+status: done
 priority: normal
 scheduled: 2026-11-19
 dateCreated: 2026-11-18T15:24:00-06:00
-dateModified: 2026-11-19T08:30:21.723-06:00
+dateModified: 2026-11-19T12:01:35.311-06:00
 tags:
   - task
   - chatgpt
@@ -16,6 +16,7 @@ id: 865bf840-5099-42b1-99b0-55133e91748e
 sourceDailyNote: "[[Daily Notes/2026-11-17]]"
 sourceMeetingDate: 2026-11-17
 createdBy: ChatGPT
+completedDate: 2026-11-19
 ---
 
 - Task checkbox: [[Daily Notes/2026-11-17#^chatgpt-nv|Confirm NVSwitch readiness criteria and remaining blockers with Darsh]].
