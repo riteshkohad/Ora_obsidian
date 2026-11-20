@@ -3,9 +3,9 @@ title: "Knowledge Base Update Guide"
 type: "guide"
 tags: ["knowledge-base"]
 created: "2026-11-18"
-modified: "2026-11-19"
-source_review_date: "2026-11-19"
-research_checkpoint: "KB-2026-11-19-01"
+modified: "2026-11-20"
+source_review_date: "2026-11-20"
+research_checkpoint: "KB-2026-11-20-01"
 ---
 
 # Knowledge Base Update Guide
@@ -28,7 +28,7 @@ Refresh the overview when supported facts change. Insert new updates above previ
 
 ## Research checkpoint
 
-The latest research checkpoint is **KB-2026-11-19-01**, at **2026-11-19 14:14:14 UTC**. This marks reviewed evidence, not exhaustive source coverage. See [[Knowledge Base/knowledge-base-checkpoint.json|the machine-readable checkpoint]] for reviewed messages, tracked threads, missing history, and article paths.
+The latest research checkpoint is **KB-2026-11-20-01**, at **2026-11-20 15:17:05 UTC**. This marks reviewed evidence, not exhaustive source coverage. Current client timezone: America/Los_Angeles. Preserve original source timestamps and offsets when they affect interpretation. See [[Knowledge Base/knowledge-base-checkpoint.json|the machine-readable checkpoint]] for reviewed messages, tracked threads, missing history, and article paths.
 
 Always use Zoom summaries, Slack messages and project emails together for knowledge-base updates. If a source is unavailable, record the gap rather than silently narrowing the scope. Search incremental evidence with at least a one-day overlap and reread tracked older threads. Backfill unreviewed history. Direct recordings/transcripts and complete historical coverage remain incomplete. Do not claim an exhaustive watermark until the evidence supports it.
 

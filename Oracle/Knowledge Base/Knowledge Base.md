@@ -3,15 +3,15 @@ title: "Knowledge Base"
 type: "index"
 tags: ["knowledge-base"]
 created: "2026-11-18"
-modified: "2026-11-19"
-source_review_date: "2026-11-19"
-research_checkpoint: "KB-2026-11-19-01"
+modified: "2026-11-20"
+source_review_date: "2026-11-20"
+research_checkpoint: "KB-2026-11-20-01"
 ---
 
 # Project Knowledge Base
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 19, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 20, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## How the articles are organized
 
@@ -35,22 +35,25 @@ People are labeled as contributors, contacts or confirmed task owners. Formal se
 12. [[Knowledge Base/Bootstrap Manager and L1 Rule Engine/Bootstrap Manager and L1 Rule Engine|Bootstrap Manager and L1 rule engine]]
 13. [[Knowledge Base/Executive Reporting and GoBig Metrics/Executive Reporting and GoBig Metrics|Executive Reporting and GoBig Metrics]]
 
-## Latest research: November 19, 2026
+14. [[Knowledge Base/Multi-node Repair Automation/Multi-node Repair Automation|Multi-node Repair Automation: evidence-limited workstream]]
 
-Updated 11 project articles using Zoom AI summary emails, Slack discussions and project correspondence. Burninator and Warminator remain unchanged because this review did not establish new service-specific facts. Each updated overview reflects current evidence; dated history remains newest first.
+## Latest research: November 20, 2026
 
-- AI2CO-targeted escalations through Tango now have C&C BESA-31329, Tango TANGO-981 and Otter CHSSW-884. Implementation and the second-assessment contract remain open.
-- NVSwitch tool/runbook retests are reported successful after configuration updates. Full coverage and TANGO-963 closure are unverified.
-- TANGO-779 preproduction fallback incident is reported resolved. TANGO-978 one-minute default is merged, with deployment unconfirmed and broader timeout behavior disputed.
-- The GoBig reporting design is under review after Ritesh canceled the Repair-data meeting. The prior API-first plan is historical context. Distinct repairs and AI-assisted population are clarified; cycle/reopen definitions remain open.
-- Current ROMA migration direction covers post-handover only. CP normalization, metric correctness, tool/fallback validation and Tango-side kill-switch testing remain dependencies.
-- Backend tenancy separation is proposed. Production ConfigMap capacity and mounted configuration blocked deployment. AGA4 still targets November 20 in the latest reviewed readiness message; E6/Ring-1 remains undated.
+Updated 12 existing project articles and added [[Knowledge Base/Multi-node Repair Automation/Multi-node Repair Automation|Multi-node Repair Automation]] as an evidence-limited workstream. Manufacturing remains unchanged because no new service-specific facts were established. Project overviews come first; dated changes remain newest first.
+
+- GoBig Production ingestion had not started as of November 20, 5:59 a.m. PST. An empty Production view is not a zero-repair metric or evidence of eventual start time.
+- TANGO-813 blocks PS-rack switch-IP resolution through Montreal NMC. Production and SJC preproduction deployment/retest remain unconfirmed.
+- TANGO-688 hold/release is reported released to Prod Tango ABL; operator experimentation is pending. Kill-switch readiness remains separate and unconfirmed.
+- C&C clarified PRE_REPAIR_DIAGNOSTICS naming. Otter procedure mapping, part availability and work-order completion still affect validation. A recovered old cancellation is confirmed for one repair only.
+- Mayank proposes Otter work orders/C&C next actions instead of Jira as the final service-team escalation route. The cross-team outcome and second-engagement contract remain open.
+- ROMA 22.3 dashboard data is reported stale. Normalizer optimization, backend separation and platform cutover remain unverified.
+- Ticket Wizard's walkthrough adds grouping, bulk actions and administrator-reviewed runbook creation. Multi-node automation still needs a proper SOP and input contract.
 
 ## Coverage and update checkpoint
 
-**Checkpoint KB-2026-11-19-01.** Research marker: November 19, 2026, 14:14:14 UTC / 8:14:14 a.m. CST. Reviewed six targeted Slack channels with November 18–19 overlap, reached the end of each search, and reread fallback, cancellation, kill-switch and Ticket Wizard migration threads. Reviewed eight new Zoom email notices: seven substantive AI summaries and one insufficient-transcript notice. Also reviewed project correspondence and relevant FRMS approval-request emails. The checkpoint records exact queries and message IDs.
+**Checkpoint KB-2026-11-20-01.** Research marker: November 20, 2026, 15:17:05 UTC / 7:17:05 a.m. PST. Reviewed six targeted Slack channels after November 18 and before November 21, reaching the end of all searches, plus six tracked full threads. Reviewed five new Zoom summary notices through email: four substantive summaries and one insufficient-transcript notice. Also reviewed project-email searches, a forwarded stakeholder invitation and a FRMS infrastructure approval request.
 
-Direct Zoom Search/Ask tools were unavailable; summaries were read through email. No direct recording/transcript or live deployment validation was performed. Broader historical/workspace coverage remains incomplete, and complete watermarks stay unset. Source-reported tests and release notices are not independent validation.
+Modern Zoom Search/Ask tools were unavailable, so summaries were read through email. Direct recordings, the newly linked architecture documents and independent deployment validation remain unreviewed. Historical and all-workspace coverage remain incomplete; complete watermarks stay unset. Release notices, estimates and mocked test inputs are not end-to-end acceptance.
 
 Use [[Knowledge Base/knowledge-base-checkpoint.json|the checkpoint]] for reviewed messages, tracked issues and missing history. Obsidian is the primary knowledge-management destination. HTML originals remain migration backups and OneNote updates remain disabled.
 

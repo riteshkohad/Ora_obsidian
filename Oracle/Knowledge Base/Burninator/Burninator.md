@@ -3,9 +3,9 @@ title: "Burninator"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-18"
-source_review_date: "2026-11-18"
-research_checkpoint: "KB-2026-11-18-01"
+modified: "2026-11-20"
+source_review_date: "2026-11-20"
+research_checkpoint: "KB-2026-11-20-01"
 source_html: "07-burninator.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "07-burninator.html"
 # Burninator: delivery testing and validation integration
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 18, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 20, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 18, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 20, 2026. Feature descriptions do not imply Production readiness.
 
 ### Evidence-limited integration overview
 
@@ -52,13 +52,29 @@ The E6 connectivity discussion identifies the Burninator team as working with E6
 
 [[#Changes, newest first|See dated changes and their source links below.]]
 
+### Operator evidence boundary
+
+The November 19 walkthrough associates pre-handover Ticket Wizard grouping with Burninator test-case names. Test identity and diagnostic evidence therefore matter to operator investigation in that described flow. Exact transport and payload contracts were not reviewed.
+
 ### Current project context
 
-**Reviewed November 18, 2026:** Both E6 compute and gateway racks participate in Bootstrap and burn-in. Service-team investigations currently route through AI2CO/Jira SD while monitoring integration is requested. [November 17: Burninator gateway-scope confirmation](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1794949323529189>); [November 18: interim service-team routing instruction](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1794996719190229>).
+**Reviewed November 20, 2026:** The Ticket Wizard walkthrough associates pre-handover grouping with Burninator test names and test evidence. This adds operator-facing context but does not verify new Burninator internals, interfaces or deployment status.
+
+[[#November 20, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 20, 2026: incremental update
+
+Review date: November 20. Events are from November 19–20; source times are retained where material. Meeting summaries are AI-generated and reported tests were not independently repeated.
+
+**Operator-facing integration clarified.** The November 19 Ticket Wizard walkthrough says pre-handover tickets are grouped by test-case name and use Burninator tests. Operators can apply bulk prechecks/actions. This supports preserving test identity and evidence into the operator workflow; the exact API, payload and all supported repair categories remain unverified.
+
+**Readiness boundary.** The walkthrough is an AI summary, not a Burninator specification or a completed GoBig end-to-end test. The November 20 Hub discussion reports GoBig Production ingestion had not started as of 5:59 a.m. PST. Do not infer Production test traffic from portal availability.
+
+**Sources:** [November 19 Tango migration and Ticket Wizard walkthrough: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpgAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20, 5:59 a.m. PST: Production ingestion had not started](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795183165118529>).
 
 ### November 18, 2026: incremental update
 

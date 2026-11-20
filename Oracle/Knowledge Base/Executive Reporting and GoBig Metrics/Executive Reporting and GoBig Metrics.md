@@ -3,9 +3,9 @@ title: "Executive Reporting and GoBig Metrics"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-19"
-source_review_date: "2026-11-19"
-research_checkpoint: "KB-2026-11-19-01"
+modified: "2026-11-20"
+source_review_date: "2026-11-20"
+research_checkpoint: "KB-2026-11-20-01"
 source_html: "13-executive-reporting.html"
 ---
 
@@ -14,7 +14,7 @@ source_html: "13-executive-reporting.html"
 # Executive Reporting and GoBig Metrics
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 19, 2026 | Sources: Zoom AI summaries, project emails and Slack. Direct recording and authoritative interface specifications remain unreviewed.
+> Working knowledge base | Source review: November 20, 2026 | Sources: Zoom AI summaries, project emails and Slack. Direct recording and authoritative interface specifications remain unreviewed.
 
 ## Project overview
 
@@ -54,11 +54,23 @@ ROMA/Commercial provide the reporting pattern, but their OTS labels/component hi
 
 ### Current project context
 
-**Reviewed November 19, 2026:** The November 17 API-first plan is now under review after Ritesh canceled the November 18 Repair-data meeting because the design changed. Distinct repair counts and AI-assisted population are clarified in the standup; cycle/reopen definitions, source contracts and delivery dates still need agreement.
+**Reviewed November 20, 2026:** GoBig Production had no ingestion yet as of November 20, 5:59 a.m. PST, while ROMA 22.3 dashboard data was reported stale. Empty or stale views cannot support accepted delivery metrics. The reporting design and metric definitions remain under review.
 
-[[#November 19, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 20, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
+
+### November 20, 2026: incremental update
+
+Review date: November 20. Events are from November 19–20; source times are retained where material. Meeting summaries are AI-generated and reported tests were not independently repeated.
+
+**Report freshness and population need explicit checks.** Himanshu says GoBig Production ingestion had not started as of November 20, 5:59 a.m. PST. An empty dashboard at that time is not evidence of zero repairs or zero failures. ROMA 22.3 dashboard data is separately reported stale and unusable for rack-progress tracking. Keep these source-readiness gaps visible before publishing leadership figures.
+
+**Normalization progress is not reconciliation.** Pratima reports query/OTS-normalizer optimization and a same-day completion target. No validated backlog-completion result or reconciled metric sample is supplied. Planned backend separation also needs a confirmed data boundary and transition design; the summary's policy rationale was not independently verified.
+
+**Acceptance remains open.** The stakeholder review asks teams to log end-to-end testing results in a common tracker and notes live integration failures plus a mocked Otter result used for downstream testing. Do not count mock-assisted tests as completed live repairs or assume a successful next action means the work order closed. No new agreed replacement for the reopened GoBig reporting design or final metric dictionary was found.
+
+**Sources:** [November 20, 5:59 a.m. PST: Production ingestion had not started](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795183165118529>); [November 19: ROMA 22.3 dashboard stale](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795098525247049>); [November 19 ROMA post-handover standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpdAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 19 Repair V2 stakeholder review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwNAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 19, 2026: incremental update
 

@@ -3,9 +3,9 @@ title: "Operations Hub and Dashboards"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-19"
-source_review_date: "2026-11-19"
-research_checkpoint: "KB-2026-11-19-01"
+modified: "2026-11-20"
+source_review_date: "2026-11-20"
+research_checkpoint: "KB-2026-11-20-01"
 source_html: "05-operations-dashboard.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "05-operations-dashboard.html"
 # Operations Hub and dashboards: delivery visibility
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 19, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 20, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 19, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 20, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and boundaries
 
@@ -52,15 +52,33 @@ ROMA delivery, post-handover, and network queues were present in dashboard compa
 
 [[#Changes, newest first|See dated changes and their source links below.]]
 
+### Current data and separation boundaries
+
+ROMA 22.3 refresh failure and an empty GoBig Production view have different reported causes. The latter had no ingestion yet as of November 20, 5:59 a.m. PST. Nikhil and Pratima are discussing backend separation across GoBig, ROMA and Commercial; approved architecture, data boundaries, transition checks and cutover results remain unverified.
+
 ### Current project context
 
-**Reviewed November 19, 2026:** GDY E6 gateway integration is reported in the standup, with full Production acceptance still unverified. Production ConfigMap capacity and manually mounted configuration blocked backend deployment. CP normalization and metric correctness remain open, and workload tenancy separation is proposed.
+**Reviewed November 20, 2026:** The ROMA 22.3 dashboard was reported stale and unusable for rack-progress tracking. GoBig Production is accessible but had no ingestion data as of November 20, 5:59 a.m. PST. Backend separation and normalizer optimization are in progress, with no confirmed cutover or final data reconciliation.
 
-[[#November 19, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 20, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 20, 2026: incremental update
+
+Review date: November 20. Events are from November 19–20; source times are retained where material. Meeting summaries are AI-generated and reported tests were not independently repeated.
+
+**ROMA dashboard data is stale.** Jihane reported on November 19 that the operations dashboard was not refreshing 22.3 data and was unusable for rack-progress tracking. She requested a context meeting with Pavan, Himanshu and Roman. No resolved state or reconciled data sample is shown. Do not infer current rack progress from that stale view.
+
+**Empty GoBig Production has a stated cause.** An operator reported Production access working but no data. At 5:59 a.m. PST on November 20, Himanshu said GoBig ingestion had not started in Production. This is an as-of statement, not proof of the eventual November 20 start or a canceled delivery target. The preproduction denial is a separate access issue requiring a use case before privileges are selected.
+
+**Backend and normalization progress are source reports.** The ROMA standup describes query/OTS-normalizer optimization and backend separation for GoBig, ROMA and Commercial, with Nikhil and Pratima to review architecture and transition with Ritesh. It cites a data-separation rationale, but no policy text or approved security architecture was reviewed. Do not treat that rationale as a verified Oracle policy. The reported same-day normalization target is not proof the historical backlog completed.
+
+**Release-start evidence remains limited.** A November 19 backend PR 27 roll-forward notice asks for a completion reply; no completion or validation outcome is supplied. Darsh separately reports an operational-dashboard change completed in the Asgard summary, but its transcribed change identifier and relation to the stale 22.3 view are unverified. Earlier ConfigMap and data-quality issues are not closed by these notices.
+
+**Sources:** [November 19: ROMA 22.3 dashboard stale](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795098525247049>); [November 20, 5:59 a.m. PST: Production ingestion had not started](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795183165118529>); [November 20: preproduction access depends on use case](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795184107674809>); [November 19 ROMA post-handover standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpdAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 19: backend PR 27 roll-forward notice](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795098600751559>); [November 19 Asgard/GoBig standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpfAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 19, 2026: incremental update
 

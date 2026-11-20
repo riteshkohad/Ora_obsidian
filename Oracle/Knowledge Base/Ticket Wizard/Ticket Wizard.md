@@ -3,9 +3,9 @@ title: "Ticket Wizard"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-19"
-source_review_date: "2026-11-19"
-research_checkpoint: "KB-2026-11-19-01"
+modified: "2026-11-20"
+source_review_date: "2026-11-20"
+research_checkpoint: "KB-2026-11-20-01"
 source_html: "02-ticket-wizard.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "02-ticket-wizard.html"
 # Ticket Wizard: operator workflow and cloud integration
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 19, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 20, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 19, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 20, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and scope
 
@@ -27,6 +27,7 @@ Ticket Wizard is an operator-facing application used to inspect repairs, comment
 ### Features and scope
 
 - Operator investigations, repair comments and history.
+- Reported bulk prechecks/actions and draft runbook creation, followed by administrator review/publication.
 - Commercial HPC, BMP, RPR, manufacturing and GoBig experiences.
 - Cloud UI/backend with a local agent for applicable workflows.
 - Tango model integration and model switching are proposed work, not confirmed deployed features.
@@ -53,15 +54,31 @@ For ROMA, Ticket Wizard supports operator investigations and repair visibility. 
 
 [[#Changes, newest first|See dated changes and their source links below.]]
 
+### Ticket grouping and operator learning loop
+
+The November 19 walkthrough describes pre-handover grouping by test name with Burninator evidence, and post-handover grouping by error signature with Warminator evidence. It demonstrates bulk prechecks/actions and draft runbook creation from operator actions, followed by administrator review/publication. Exact generated artifacts and enforcement controls remain unverified. Himanshu led the separately shared GoBig training session.
+
 ### Current project context
 
-**Reviewed November 19, 2026:** Ticket Wizard remains the assisted operator layer after L1 rules and Tango automation. The proposed backend tenancy split affects its shared Hub integration. A calendar time-off fix has a release-start notice; local-agent and Tango-pairing closure remain unverified.
+**Reviewed November 20, 2026:** The new walkthrough describes pre-handover grouping by test name, post-handover grouping by error signature, bulk prechecks/actions and draft runbook creation for administrator review. GoBig training was shared. Production is reported accessible but empty because ingestion had not started; preproduction privileges depend on the use case.
 
-[[#November 19, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 20, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 20, 2026: incremental update
+
+Review date: November 20. Events are from November 19–20; source times are retained where material. Meeting summaries are AI-generated and reported tests were not independently repeated.
+
+**Operator workflow clarified.** The November 19 walkthrough describes pre-handover tickets grouped by Burninator test names and post-handover tickets grouped by Warminator error signatures. Bulk updates and automated prechecks reduce repeated manual investigation. These are AI-summary descriptions, not a verified specification for every deployment.
+
+**Learning loop includes review.** The demonstration describes creating a runbook from operator actions, then administrator review and publication before future reuse. This supports a draft-and-review workflow; it does not establish automatic approval, unrestricted command execution or availability for every error signature. Exact generated format, storage and approval controls remain unverified.
+
+**Training and access.** Hajar shared a Ticket Wizard session and thanked Himanshu for the walkthrough. The attachment itself was not reviewed. On November 20, an operator reported Production access working but no data. Himanshu said GoBig Production ingestion had not started. The separate preproduction denial requires a use-case-based privilege review; no universal group or entitlement was supplied. This does not close HUB-10208 keepalive reliability or Tango-pairing acceptance gaps.
+
+**Sources:** [November 19 Tango migration and Ticket Wizard walkthrough: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpgAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 19: Ticket Wizard training session shared](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795109231719239>); [November 20, 5:59 a.m. PST: Production ingestion had not started](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795183165118529>); [November 20: preproduction access depends on use case](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795184107674809>).
 
 ### November 19, 2026: incremental update
 

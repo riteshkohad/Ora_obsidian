@@ -3,9 +3,9 @@ title: "ROMA"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-19"
-source_review_date: "2026-11-19"
-research_checkpoint: "KB-2026-11-19-01"
+modified: "2026-11-20"
+source_review_date: "2026-11-20"
+research_checkpoint: "KB-2026-11-20-01"
 source_html: "09-roma.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "09-roma.html"
 # ROMA: delivery and post-handover project map
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 19, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 20, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 19, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 20, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and scope
 
@@ -67,13 +67,27 @@ This is an integration map assembled from operational discussions, not a stateme
 
 ### Current project context
 
-**Reviewed November 19, 2026:** Ritesh and Pratima are assigned to drive the post-handover Tango migration and reporting follow-up with Thomas. Pre-handover migration is outside that direction. CP normalization, metric validation, tool access and fallback checks remain delivery dependencies; Nikhil is ramping with Pratima.
+**Reviewed November 20, 2026:** The 22.3 operations dashboard is reported stale. Runbook fixes and OTS-normalizer optimization progressed, but deployment coverage, backlog completion and the platform cutover remain unverified. TANGO-688 is reported released in Abilene Production and awaits operator experimentation.
 
-[[#November 19, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 20, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 20, 2026: incremental update
+
+Review date: November 20. Events are from November 19–20; source times are retained where material. Meeting summaries are AI-generated and reported tests were not independently repeated.
+
+**Operational visibility is impaired.** Jihane reported stale 22.3 dashboard data on November 19, preventing rack-progress tracking. No confirmed recovery is present. Pratima reports an optimized OTS query/normalizer, but a same-day backlog-completion target is not evidence of complete or correct historical data.
+
+**Runbook changes have remaining cases.** Hossam reports a published/tested transceiver-error runbook, with SSH/tool limitations and five agent-runbook edge cases still under investigation. Saif reports a merged correction for cable-cartridge naming variants in NVSwitch repair handling. Production regression coverage is not shown. Hossam is to list manually removed blocking labels for rehydration follow-up; do not assume all hold/release behavior is automated.
+
+**Platform transition is not complete.** The walkthrough describes substantial Tango migration progress and the intended ability to develop tools/runbooks with less external release dependency. Thomas still needs to confirm next steps and when the team can use it. The percentage is a meeting estimate, not measured acceptance. The previously directed scope remains post-handover only. Nikhil and Pratima also plan an OpsHub backend-separation architecture/transition review with Ritesh.
+
+**Hold/release release status changed.** Hesam reports TANGO-688 released to Prod Tango ABL, and Ritesh asks Pratima to organize experimentation with Hridya and Tomas. Acceptance is not confirmed and this is distinct from kill-switch readiness. A separate unsupported Phoenix signature needs SOP approval and a dedicated runbook under AI2CO-2042; source authors requested TANGO-790 closure, but closure is unconfirmed.
+
+**Sources:** [November 19: ROMA 22.3 dashboard stale](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795098525247049>); [November 19 ROMA post-handover standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpdAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 19 Tango migration and Ticket Wizard walkthrough: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpgAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 19: TANGO-688 released to Prod Tango ABL](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795125471666109>); [November 20: operator discussion requested for TANGO-688](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795187330785379>); [November 20: unsupported error signature needs SOP and runbook](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795175067528389>); [November 20: AI2CO-2042 created for follow-up](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795177974192759>).
 
 ### November 19, 2026: incremental update
 

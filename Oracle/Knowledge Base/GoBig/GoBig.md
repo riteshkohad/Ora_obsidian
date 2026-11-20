@@ -3,9 +3,9 @@ title: "GoBig"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-19"
-source_review_date: "2026-11-19"
-research_checkpoint: "KB-2026-11-19-01"
+modified: "2026-11-20"
+source_review_date: "2026-11-20"
+research_checkpoint: "KB-2026-11-20-01"
 source_html: "10-gobig.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "10-gobig.html"
 # GoBig: delivery architecture and readiness dependencies
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 19, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 20, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 19, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 20, 2026. Feature descriptions do not imply Production readiness.
 
 ### Delivery objective
 
@@ -62,13 +62,31 @@ These are people identified in the reviewed sources. Contributor or contact stat
 
 ### Current project context
 
-**Reviewed November 19, 2026:** AGA4 GPU ingestion still targets November 20 in the latest reviewed readiness message; E6/Ring-1 remains undated. NVSwitch checks progressed after configuration updates. AI2CO escalation through Tango has cross-team stories, while reporting design, backend migration and end-to-end controls remain open.
+**Reviewed November 20, 2026:** Production ingestion had not started as of November 20, 5:59 a.m. PST, despite the earlier November 20 target. TANGO-813 blocks PS-rack switch-IP resolution, and Otter procedure/validation issues remain. Service-team routing needs agreement. Multi-node runbook work needs clearer repair-order and error-code inputs.
 
-[[#November 19, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 20, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 20, 2026: incremental update
+
+Review date: November 20. Events are from November 19–20; source times are retained where material. Meeting summaries are AI-generated and reported tests were not independently repeated.
+
+**Latest ingestion fact.** At 5:59 a.m. PST on November 20, Himanshu said GoBig Production ingestion had not started, explaining the empty Production Hub view. This supersedes relying only on the earlier November 20 target. It does not establish a revised start date or that the target will be missed for the entire day. No newer E6/Ring-1 readiness date was found.
+
+**Tango readiness is rack and environment specific.** TANGO-813 blocks switch-IP resolution for the ZHE17 PS rack through Montreal NMC; the QS rack works in the source report. Production deployment was described as likely on November 20, and SJC preproduction deployment was requested for testing. Completion is not confirmed. The earlier successful NVSwitch checks remain limited to their tested path.
+
+**Human-work and validation gaps persist.** Tango selected a broken Otter demo procedure, and a fresh order then hit procedure/team and part-availability issues. No completed post-repair validation is shown. The stakeholder summary reports intermittent work-order closure failures, NMC 404 validation errors, pending RMA/onsite cross-region access and deferred Generic Link Repair post-handover testing. A mocked Otter success used to test downstream validation must not count as a live end-to-end pass.
+
+**Escalation architecture needs a decision.** Mayank proposes Otter work orders and C&C next actions instead of Jira for long-term service-team tracking. The second Tango engagement remains planned. The November 20 discussion was scheduled but its outcome is not available. Cross-team stories do not establish delivery before ingestion.
+
+**Training and multi-node work.** Hajar shared Himanshu's Ticket Wizard walkthrough. Mohamed is working on a multi-node agent runbook but needs Krishna's team to clarify the SOP, repair-order type and test error code/label. See [[Knowledge Base/Multi-node Repair Automation/Multi-node Repair Automation|Multi-node Repair Automation]] for the evidence-limited workstream note. The exact project acronym in the AI summary is unconfirmed.
+
+**Reporting and platform limits.** An empty Production view is not a zero-repair or zero-failure metric. The ROMA dashboard is separately stale, and backend separation/normalization work remains in progress. These findings do not settle the previously reopened GoBig reporting design.
+
+**Sources:** [November 20, 5:59 a.m. PST: Production ingestion had not started](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795183165118529>); [November 19: TANGO-813 PS-rack switch-IP blocker](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795105038395759>); [November 19 evening: likely next-day Production deployment](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795150780792159>); [November 19: SJC preproduction deployment requested](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795156330826149>); [November 19: broken demo procedure mapping identified](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795140429549239>); [November 19: part availability and procedure/team mismatch](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795145243310619>); [November 19 Repair V2 stakeholder review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwNAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 19: Otter/C&C next-action route proposed instead of Jira](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795110062283329>); [November 19: cross-team discussion scheduled for November 20](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795120069549519>); [November 19: Ticket Wizard training session shared](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795109231719239>); [November 19 Asgard/GoBig standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpfAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 19: ROMA 22.3 dashboard stale](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795098525247049>); [November 19 ROMA post-handover standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpdAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 19, 2026: incremental update
 

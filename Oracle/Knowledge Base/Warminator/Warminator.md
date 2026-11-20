@@ -3,9 +3,9 @@ title: "Warminator"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-18"
-source_review_date: "2026-11-18"
-research_checkpoint: "KB-2026-11-18-01"
+modified: "2026-11-20"
+source_review_date: "2026-11-20"
+research_checkpoint: "KB-2026-11-20-01"
 source_html: "08-warminator.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "08-warminator.html"
 # Warminator: post-handover diagnostics integration
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 18, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 20, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 18, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 20, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and scope
 
@@ -61,13 +61,31 @@ For post-handover repairs, diagnostics provide evidence before Tango triage. The
 
 [[#Changes, newest first|See dated changes and their source links below.]]
 
+### Clarified job naming and operator evidence
+
+In the reviewed C&C/BM test, the confirmed pre-repair job is `PRE_REPAIR_DIAGNOSTICS`, mapped by BM to `RMA_DIAGNOSTICS`. The November 19 clarification supersedes the earlier pre-validation wording for this case. Ticket Wizard's described post-handover view groups Warminator evidence by error signature. A full deployed API contract remains unreviewed.
+
 ### Current project context
 
-**Reviewed November 18, 2026:** A post-handover validation test is still waiting on an Otter work order. No new Warminator defect or completed downstream test is established. [November 17: blocked validation-test follow-up](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1794948882976499>).
+**Reviewed November 20, 2026:** C&C clarified the reviewed pre-repair job as PRE_REPAIR_DIAGNOSTICS, with the BM test mapping it to RMA_DIAGNOSTICS. The Ticket Wizard walkthrough associates post-handover grouping with Warminator error signatures. Downstream Otter validation still lacks a successful live trace.
+
+[[#November 20, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 20, 2026: incremental update
+
+Review date: November 20. Events are from November 19–20; source times are retained where material. Meeting summaries are AI-generated and reported tests were not independently repeated.
+
+**Correction to earlier naming.** The November 19 follow-up explicitly asks whether the prior pre-repair validation wording meant `PRE_REPAIR_DIAGNOSTICS`, noting that the BM test maps it to `RMA_DIAGNOSTICS`. Himanish confirms `PRE_REPAIR_DIAGNOSTICS`. This supersedes treating `PRE_REPAIR_VALIDATION` as a confirmed current V2 job name in that comparison. It does not establish additional Warminator APIs or erase the distinction from `POST_REPAIR_VALIDATION`.
+
+**Operator evidence.** The Ticket Wizard walkthrough groups post-handover tickets by error signature using Warminator tests. Preserve the signature and diagnostic evidence across the handoff; exact input/output schemas and coverage remain unverified.
+
+**Validation remains incomplete.** The Otter test still encounters broken procedure mapping, part availability and a procedure/team mismatch. The stakeholder summary reports a mocked Otter success used to continue a downstream test. Neither constitutes a successful live diagnostics-to-repair-to-post-validation trace. Krishna is named in the stakeholder summary as a Warminator/runbook coordination contact; service ownership is not established by that mention.
+
+**Sources:** [November 19: PRE_REPAIR_DIAGNOSTICS naming clarified](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795128165980359>); [November 19 Tango migration and Ticket Wizard walkthrough: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpgAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 19: broken demo procedure mapping identified](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795140429549239>); [November 19: part availability and procedure/team mismatch](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795145243310619>); [November 19 Repair V2 stakeholder review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwNAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 18, 2026: incremental update
 

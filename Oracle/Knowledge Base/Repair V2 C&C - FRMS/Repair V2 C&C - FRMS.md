@@ -3,9 +3,9 @@ title: "Repair V2 C&C - FRMS"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-19"
-source_review_date: "2026-11-19"
-research_checkpoint: "KB-2026-11-19-01"
+modified: "2026-11-20"
+source_review_date: "2026-11-20"
+research_checkpoint: "KB-2026-11-20-01"
 source_html: "03-repair-v2-cnc.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "03-repair-v2-cnc.html"
 # Repair V2 C&C / FRMS: repair lifecycle orchestration
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 19, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 20, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 19, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 20, 2026. Feature descriptions do not imply Production readiness.
 
 ### Identity and responsibility
 
@@ -70,15 +70,39 @@ ROMA migration requires preserving diagnostic evidence and operational history f
 
 [[#Changes, newest first|See dated changes and their source links below.]]
 
+### Clarified diagnostics and acceptance boundary
+
+The November 19 C&C clarification confirms `PRE_REPAIR_DIAGNOSTICS` in the reviewed pre-repair flow; the BM test maps it to `RMA_DIAGNOSTICS`. It is separate from `POST_REPAIR_VALIDATION`. A mocked Otter success message can test downstream behavior but cannot prove the live Tango/C&C/Otter chain. Procedure selection, team assignment, part availability and terminal-event handling must all be correct for an end-to-end result.
+
 ### Current project context
 
-**Reviewed November 19, 2026:** Engage Tango second-assessment work now has cross-team stories. FRMS fallback mitigation is reported in SJC preproduction, with a merged Tango default-timeout change still awaiting confirmed deployment. New status-history and work-order completion defects are tracked. GoBig reporting design is under review.
+**Reviewed November 20, 2026:** C&C confirmed PRE_REPAIR_DIAGNOSTICS as the pre-repair job name in the reviewed probe comparison. Broken Otter procedure mapping and part availability still block post-repair validation. A force-cancel attempt on an older workflow required manual recovery. Service-team escalation design and complete end-to-end acceptance remain open.
 
-[[#November 19, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 20, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 20, 2026: incremental update
+
+Review date: November 20. Events are from November 19–20; source times are retained where material. Meeting summaries are AI-generated and reported tests were not independently repeated.
+
+**Correction to earlier probe wording.** Sindhu asked whether the earlier pre-repair validation statement actually meant `PRE_REPAIR_DIAGNOSTICS`, which the BM test maps to `RMA_DIAGNOSTICS`. Himanish confirmed `PRE_REPAIR_DIAGNOSTICS` on November 19. This supersedes treating `PRE_REPAIR_VALIDATION` as a confirmed current V2 job name in that comparison. Keep `POST_REPAIR_VALIDATION` separate. Exact mappings for all repair types still need contract review.
+
+**Validation remains blocked at the human-work boundary.** Nikunj identified a broken old CPVTier1 demo procedure still selected by Tango. He asked for Generic Manual Triage instead. A fresh work-order procedure change was rejected and the order became blocked. Nikunj attributed the block to part availability and an incorrect procedure/team combination; the appropriate VR CT replacement procedure/team must match the intended work. Mayank was asked to investigate Tango mapping. No successful post-repair validation is shown.
+
+**End-to-end evidence must exclude mocks.** The stakeholder summary reports intermittent next-action completion leaving Otter work orders open and a fix target by week end. It also reports a test using a mocked successful Otter Kafka result to reach downstream validation. That demonstrates downstream testing under a substituted input, not a successful live Otter-to-C&C repair trace. Generic Link Repair post-handover testing was deferred to the following week; pre-handover testing was requested separately. GPU-switch changes were reported complete by that team, with NMC 404 errors still affecting post-repair validation. All dates are targets or source reports.
+
+**Cancellation has a concrete recovery result, not universal closure.** One November 19 force-cancel request was accepted but stayed in CANCELING because an older Temporal workflow hit nondeterministic replay after compatibility changes. Pooja performed operational recovery and the tester confirmed cancellation. This proves recovery for that repair only. It does not show that all old workflows or all cancellation paths are fixed.
+
+**Tracking and access dependencies.** Mayank proposed using Otter work orders and C&C next actions instead of Jira for the final service-team handoff. The second Tango engagement remains under development. The stakeholder review also reports RMA/onsite whitelisting and cross-region API access pending, and metering infrastructure PRs needed before deployment. A new CHANGE-5266445 peer-review request is still an approval request, not rollout evidence.
+
+**Design references recovered from email.** The forwarded recurring invitation links `CC_Architecture.docx`, `CC_System_Boundaries.docx` and an execution-plan page. Their contents and current versions were not retrieved. The invitation's historical contact list names Sreerag Sreenivasan for C&C, Priya Walia for infrastructure, Yan Sun for Warminator, Matt Strong for Otter, Hesam Fathi Moghadam for Tango and Ravi Gottumukkala for Inventory. This is an older series contact list, not a verified current ownership roster.
+
+**Unreviewed design references:** [CC_Architecture.docx](<https://oracle-my.sharepoint.com/:w:/p/benjamin_roux/IQDuCp2R_u1IQYh-51YWUzdQAdLt--UgwLG7Gn3CSzoJnTQ>); [CC_System_Boundaries.docx](<https://oracle-my.sharepoint.com/:w:/p/benjamin_roux/IQAjMlci5PTsRrNFkl73I_FQAYE_XCPGvCcQUKRxR9lCqHg>); [execution plan and weekly demo goals](<https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=21566368416>).
+
+**Sources:** [November 19: PRE_REPAIR_DIAGNOSTICS naming clarified](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795128165980359>); [November 19: broken demo procedure mapping identified](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795140429549239>); [November 19: part availability and procedure/team mismatch](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795145243310619>); [November 19 Repair V2 stakeholder review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwNAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 19: old-workflow replay failure and manual cancellation](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795132071120279>); [November 19: tester confirmed repaired cancellation](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795132198436749>); [November 19: Otter/C&C next-action route proposed instead of Jira](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795110062283329>); [November 19 FRMS infrastructure peer-approval request](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAQRv5SAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSRToAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 19 forwarded stakeholder invitation, containing older series details](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQRxY7AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 19, 2026: incremental update
 

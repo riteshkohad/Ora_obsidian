@@ -3,9 +3,9 @@ title: "Bootstrap Manager and L1 Rule Engine"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-19"
-source_review_date: "2026-11-19"
-research_checkpoint: "KB-2026-11-19-01"
+modified: "2026-11-20"
+source_review_date: "2026-11-20"
+research_checkpoint: "KB-2026-11-20-01"
 source_html: "12-bootstrap-l1.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "12-bootstrap-l1.html"
 # Bootstrap Manager and L1 rule engine
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 19, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 20, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 19, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 20, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose
 
@@ -60,13 +60,23 @@ L1 handles bounded recurring failures before more costly triage. Tango adds runb
 
 ### Current project context
 
-**Reviewed November 19, 2026:** The November 18 walkthrough places L1 rules at the test level before OTS ticket creation, with configurable actions and eligibility checks. Test evidence must follow escalation into Tango and assisted operator work. Exact limits, contracts and the active V2 implementation remain unverified.
+**Reviewed November 20, 2026:** A C&C/BM test explicitly maps PRE_REPAIR_DIAGNOSTICS to RMA_DIAGNOSTICS. This is a repair diagnostics mapping, separate from L1 test-remediation rules. No new L1 limits or deployed implementation are established.
 
-[[#November 19, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 20, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 20, 2026: incremental update
+
+Review date: November 20. Events are from November 19–20; source times are retained where material. Meeting summaries are AI-generated and reported tests were not independently repeated.
+
+**BM integration naming clarified.** Sindhu's November 19 follow-up states that C&C code and the test event use `PRE_REPAIR_DIAGNOSTICS`, which BM maps to `RMA_DIAGNOSTICS`. Himanish confirms the C&C job name. This is evidence for the cited diagnostics test, not a full Bootstrap Manager API specification.
+
+**Keep layers distinct.** That repair diagnostics mapping is separate from L1 per-test rerun/reboot/power-cycle rules. The new evidence does not define global retry limits, authorization or L1 Production coverage. A downstream test using a mocked Otter success should remain labeled as a substituted-input test rather than a complete live repair workflow.
+
+**Sources:** [November 19: PRE_REPAIR_DIAGNOSTICS naming clarified](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795128165980359>); [November 19 Repair V2 stakeholder review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwNAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 19, 2026: incremental update
 

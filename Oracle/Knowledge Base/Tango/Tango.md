@@ -3,9 +3,9 @@ title: "Tango"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-19"
-source_review_date: "2026-11-19"
-research_checkpoint: "KB-2026-11-19-01"
+modified: "2026-11-20"
+source_review_date: "2026-11-20"
+research_checkpoint: "KB-2026-11-20-01"
 source_html: "01-tango.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "01-tango.html"
 # Tango: automated assessment and runbooks
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 19, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 20, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 19, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 20, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and scope
 
@@ -40,7 +40,9 @@ These are people identified in the reviewed sources. Contributor or contact stat
 | Mayank Jikadara | Tango integration and runbook coordination. |
 | Niklas Zwingenberger | Queue-consumption incident investigation. |
 | Darsh Parikh; Hajar Belmehdi | AI2CO runbook coordination and tracking. |
-| Hesam Fathi Moghadam | Tango readiness and kill-switch release clarification. |
+| Hesam Fathi Moghadam | Tango readiness, release-status and kill-switch clarification. |
+| Hridya Ramesh; Tomas Rodriguez | Contacts for TANGO-688 operator experimentation in Abilene Production. |
+| Saif Elislam Bettaoui; Hossam Chalabi | ROMA runbook investigation and implementation contributors. |
 | Taranjeet Singh; Arush Jaiswal | NVSwitch runbook and procedure integration contributors in November 16 discussions. |
 
 ### Platform and escalation boundaries
@@ -62,15 +64,37 @@ ROMA runbooks provide an existing automation base. Porting to GoBig requires new
 
 [[#Changes, newest first|See dated changes and their source links below.]]
 
+### Current controls and routing dependencies
+
+TANGO-688 hold/release is reported released in Prod Tango ABL; operator validation remains pending. It is distinct from the LSE kill switch. GoBig service-team routing is under review: Mayank favors retaining Otter work-order and C&C next-action tracking rather than using Jira as the long-term orchestration path. The second Tango assessment remains planned, with no verified final contract. See the newest dated entry for the conflicting proposals and source links.
+
 ### Current project context
 
-**Reviewed November 19, 2026:** NVSwitch tool and runbook retests are reported successful after configuration updates. TANGO-978 fallback timeout changes are merged but deployment remains unconfirmed. AI2CO escalation through Tango is now tracked across three teams. Kill-switch readiness and the post-handover migration still require validation.
+**Reviewed November 20, 2026:** TANGO-688 hold/release is reported released in Abilene Production, with operator experimentation pending. TANGO-813 still blocks PS-rack testing through Montreal NMC. Unsupported-signature coverage is tracked in AI2CO-2042. Service-team escalation design remains contested, and kill-switch readiness is unconfirmed.
 
-[[#November 19, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 20, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 20, 2026: incremental update
+
+Review date: November 20. Events are from November 19–20; source times are retained where material. Meeting summaries are AI-generated and reported tests were not independently repeated.
+
+**Hold/release progressed.** Hesam reported TANGO-688 released to Prod Tango ABL on November 19 and asked engineers to experiment with Hridya Ramesh and Tomas Rodriguez. Ritesh asked Pratima to arrange that discussion on November 20. This supersedes the earlier release-status gap for that environment. No successful operator acceptance test is shown, and this does not establish kill-switch readiness or deployment in every Tango environment.
+
+**New rack-specific blocker.** TANGO-813 concerns failure to resolve switch IPs through Montreal NMC for the ZHE17 PS rack; the QS rack reportedly works. Code changes were said to be entering the next Production release. On November 19 evening, Hesam said deployment would likely occur November 20, while Neha requested SJC preproduction deployment for the actual test environment. Neither rollout nor successful retest is confirmed. This is separate from the earlier NVOS configuration issue.
+
+**Unsupported error coverage.** Eight Phoenix jobs selected `frontend_bios_boot_failure.yaml` but returned `frontend_mpo1_link_down_pxe_no_media` as unsupported. Saif reviewed some jobs and said evidence-based selection chose the BIOS runbook because a dedicated SOP/agent runbook was missing. An SOP PR exists, but approval, an accountable implementer and runbook implementation still need confirmation. AI2CO-2042 now tracks follow-up. TANGO-790 closure was requested after linking that work; closure is not confirmed.
+
+**Escalation design is not settled.** Mayank challenged Jira as the long-term GoBig service-team route because it loses Repair V2 tracking. He proposed Otter work orders, C&C next actions and the planned second Tango engagement. The stakeholder summary also defers Jira access discussion offline. A discussion with Tango/Otter was scheduled for November 20 at 11:30 a.m. PST; no outcome is available. Preserve Darsh's earlier interim AI2CO/Jira SD instruction as historical operational guidance, not an approved final architecture.
+
+**ROMA runbooks and migration.** The standup reports Hossam's transceiver-error runbook published and tested, with SSH/tool limitations and five agent-runbook cases still under investigation. Saif reports a cable-cartridge spelling/matching correction merged to main, not independently verified in Production. Hossam is to list blocking labels manually removed during testing for the rehydration workflow. The migration walkthrough reports substantial progress and an intended reduction in release dependency, but actual cutover, access and validation remain unconfirmed. The current migration direction remains post-handover only.
+
+**Other release gaps remain.** Rereading the kill-switch and TANGO-978 fallback threads found no new deployment or end-to-end acceptance confirmation. The November 19 stakeholder review reports networking runbooks in progress, including an Ankur PR and a Friday first-runbook target for Bobin. These are development reports and targets, not full runbook coverage.
+
+**Sources:** [November 19: TANGO-688 released to Prod Tango ABL](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795125471666109>); [November 20: operator discussion requested for TANGO-688](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795187330785379>); [November 19: TANGO-813 PS-rack switch-IP blocker](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795105038395759>); [November 19 evening: likely next-day Production deployment](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795150780792159>); [November 19: SJC preproduction deployment requested](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795156330826149>); [November 20: unsupported error signature needs SOP and runbook](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795175067528389>); [November 20: AI2CO-2042 created for follow-up](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795177974192759>); [November 19: Otter/C&C next-action route proposed instead of Jira](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795110062283329>); [November 19: cross-team discussion scheduled for November 20](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795120069549519>); [November 19 ROMA post-handover standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpdAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 19 Tango migration and Ticket Wizard walkthrough: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpgAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 19 Repair V2 stakeholder review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwNAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [Kill-switch thread reread November 20; no new readiness confirmation](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1794866290641709>); [Fallback thread reread November 20; deployment still unconfirmed](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795036499517759>).
 
 ### November 19, 2026: incremental update
 

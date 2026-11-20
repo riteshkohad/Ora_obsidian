@@ -3,9 +3,9 @@ title: "DevOps Portal Migration"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-19"
-source_review_date: "2026-11-19"
-research_checkpoint: "KB-2026-11-19-01"
+modified: "2026-11-20"
+source_review_date: "2026-11-20"
+research_checkpoint: "KB-2026-11-20-01"
 source_html: "06-devops-portal-migration.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "06-devops-portal-migration.html"
 # DevOps Portal migration: access, parity, and cutover
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 19, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 20, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 19, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 20, 2026. Feature descriptions do not imply Production readiness.
 
 ### Project specification
 
@@ -56,13 +56,25 @@ The portal is the common operator entry point for delivery and repair tools. ROM
 
 ### Current project context
 
-**Reviewed November 19, 2026:** Portal deployment still has backend reliability dependencies: Production ConfigMap exhaustion and manually mounted configuration were reported. A tenancy split is proposed. The operations-calendar time-off fix has a roll-forward notice, with completion unconfirmed.
+**Reviewed November 20, 2026:** Production portal access works in the reported GoBig case, while the empty view is attributed to ingestion not yet starting. Preproduction privileges require use-case review. Backend separation across GoBig, ROMA and Commercial is being discussed, and a new backend roll-forward notice has no completion evidence.
 
-[[#November 19, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 20, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 20, 2026: incremental update
+
+Review date: November 20. Events are from November 19–20; source times are retained where material. Meeting summaries are AI-generated and reported tests were not independently repeated.
+
+**Access and data readiness are separate.** The November 20 operator report says Production opens but has no data. Himanshu attributes that to GoBig ingestion not yet starting. Preproduction instead displays Hub-unavailable/access-denied messages; Himanshu requests the use case before selecting privileges. No general entitlement or approval path was established. Do not copy the Production result into a claim that all environments are ready.
+
+**Backend transition still needs design review.** Nikhil and Pratima are described as working on separation across GoBig, ROMA and Commercial and planning an architecture/transition discussion with Ritesh. The summary's data-separation rationale is not independently verified policy. No completed tenancy move, cutover or rollback test is shown.
+
+**Release and usability limits.** A November 19 backend PR 27 roll-forward notice is a release-start signal, not a completed deployment. The ROMA 22.3 dashboard is separately reported stale. Portal reachability therefore does not establish fresh data or functional parity.
+
+**Sources:** [November 20, 5:59 a.m. PST: Production ingestion had not started](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795183165118529>); [November 20: preproduction access depends on use case](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795184107674809>); [November 19 ROMA post-handover standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpdAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 19: backend PR 27 roll-forward notice](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795098600751559>); [November 19: ROMA 22.3 dashboard stale](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795098525247049>).
 
 ### November 19, 2026: incremental update
 

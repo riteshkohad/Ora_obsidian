@@ -3,9 +3,9 @@ title: "Otter"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-19"
-source_review_date: "2026-11-19"
-research_checkpoint: "KB-2026-11-19-01"
+modified: "2026-11-20"
+source_review_date: "2026-11-20"
+research_checkpoint: "KB-2026-11-20-01"
 source_html: "04-otter.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "04-otter.html"
 # Otter: procedures, work orders, and human repair
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 19, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 20, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 19, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 20, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose
 
@@ -30,7 +30,8 @@ Otter manages repair procedures and work orders for human execution. The integra
 - Procedure IDs/versions, team routing and eligibility requirements.
 - Inventory lookup for compatible replacement parts.
 - Follow-up procedures and C&C-controlled blocked state.
-- Next Action cannot engage NMC in the reviewed routing model.
+- Next Action cannot engage NMC in the earlier reviewed routing model; the service-team route remains under discussion.
+- Ocean paging integration is reported tested, with operations-team routing setup still required.
 
 ### People and responsibilities
 
@@ -64,15 +65,33 @@ Existing ROMA GPU/switch repair teams asked how to migrate SOPs and OTS-linked a
 
 [[#Changes, newest first|See dated changes and their source links below.]]
 
+### Notification and procedure-selection dependencies
+
+Ocean paging integration is reported tested with Otter, with routing/setup instructions and a demonstration available. Each operations team still needs the appropriate configuration; this review did not validate notification delivery. The reported replacement flow checks part availability by part number. Tango's procedure and team selection must match the intended repair action. A stale demo procedure is not a valid substitute for a registered production procedure.
+
 ### Current project context
 
-**Reviewed November 19, 2026:** CHSSW-884 tracks routing AI2CO-targeted escalations through Tango. Engage Tango remains planned. CHSSW-860 and CHSSW-891 track status-detail and Close Run completion gaps. Predev blocked-state bypass is a testing exception and does not describe Production behavior.
+**Reviewed November 20, 2026:** An old demo procedure and a procedure/team mismatch still block validation testing. Part availability is checked by part number in the reported case. Ocean paging integration is reported tested but needs routing setup. Work-order completion, handover distinction and cross-region access remain open dependencies.
 
-[[#November 19, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 20, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 20, 2026: incremental update
+
+Review date: November 20. Events are from November 19–20; source times are retained where material. Meeting summaries are AI-generated and reported tests were not independently repeated.
+
+**Procedure selection remains a blocker.** Nikunj identified Tango selecting a broken CPVTier1 demo procedure and requested a Generic Manual Triage mapping. A fresh order could not change procedure and became blocked. Nikunj said part availability is checked by part number and identified the procedure/team combination as incorrect. For the intended VR CT replacement case, CHS must be paired with the VR CT replacement procedure. This is case-specific guidance, not a universal assignment rule. No completed post-repair validation is established.
+
+**Ocean paging integration is reported available.** Zhicheng linked the Repair V2/Otter guide. Brian confirmed routing/setup instructions and a video demonstration, said the integration was tested with the Otter team, and noted SCU coordination. Operations teams still need the applicable routing rules and escalation-policy configuration. Successful paging for every team and region was not validated here.
+
+**Completion and environment gaps.** The stakeholder summary reports an intermittent issue where a next action closes but the work order remains open. The team is investigating, with a week-end fix target. Another test mocked Otter success on C&C to continue downstream validation; this is not live end-to-end acceptance. The summary also flags missing pre/post-handover distinction in work orders and procedure-ID differences across environments. Feature-flag ID overrides were described as a plan, not a verified contract.
+
+**Additional dependencies.** RMA and onsite flow still need whitelisting and cross-region API access. Generic Link Repair post-handover testing is deferred to the following week. Mayank proposes retaining service-team escalations inside Otter work orders/C&C next actions rather than adopting Jira as the final flow. Engage Tango remains planned, with no new implementation confirmation.
+
+**Sources:** [November 19: broken demo procedure mapping identified](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795140429549239>); [November 19: part availability and procedure/team mismatch](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795145243310619>); [November 19: Ocean routing setup and reported testing](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795132142285669>); [November 19 Repair V2 stakeholder review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwNAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 19: Otter/C&C next-action route proposed instead of Jira](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795110062283329>).
 
 ### November 19, 2026: incremental update
 
