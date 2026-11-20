@@ -64,8 +64,7 @@
               "title": "ROMA"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -271,14 +270,14 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "27ffbf36e39d1877",
+  "active": "36fc4bb07d990a68",
   "lastOpenFiles": [
+    "Daily Notes/2026-11-20.md",
     "TaskNotes/Views/calendar-default.base",
     "Keep it Handy.md",
     "Knowledge Base/ROMA/ROMA.md",
     "Knowledge Base/ROMA/Attachments/file-20261120084543439.png",
     "Knowledge Base/ROMA/Attachments",
-    "Daily Notes/2026-11-20.md",
     "Knowledge Base/GoBig/GoBig.md",
     "Daily Notes/Attachments/file-20261120083000327.png",
     "Daily Notes/Attachments/file-20261120082852861.png",
