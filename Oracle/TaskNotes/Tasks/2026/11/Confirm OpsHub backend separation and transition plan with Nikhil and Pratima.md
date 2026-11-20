@@ -1,0 +1,28 @@
+---
+title: "Confirm OpsHub backend separation and transition plan with Nikhil and Pratima"
+status: open
+priority: by-chatgpt
+scheduled: 2026-11-20
+dateCreated: 2026-11-20T09:03:38-06:00
+dateModified: 2026-11-20T09:03:38-06:00
+tags:
+  - task
+  - chatgpt
+contexts:
+  - DevOps
+projects:
+  - "[[Knowledge Base/Operations Hub and Dashboards/Operations Hub and Dashboards]]"
+id: 11a79f24-179a-4c2a-bb87-62a74a4af71c
+createdBy: ChatGPT
+sourceMeetingDate: 2026-11-19
+sourceDailyNote: "[[Daily Notes/2026-11-19]]"
+---
+
+- Ritesh requested a review of the high-level OpsHub backend separation and transition plan with Nikhil and Pratima.
+- Nikhil owned arranging a November 19 1:00-1:30 PM meeting. Confirm whether it occurred and capture decisions; do not arrange a duplicate meeting if already held. The summary does not provide a timezone.
+- Clarify workstream/data boundaries, architecture, migration phases, owners, risks, fallback, and the transition path. The meeting's stated data-separation requirement has not been independently verified as Oracle policy.
+- This is a personal review follow-up inferred from Ritesh's explicit request. Nikhil/Pratima own implementation and scheduling dependencies.
+- Suggested review November 20. No source delivery deadline was specified; no due date invented.
+- No meeting, permissions, application, or operational change has been performed by this workflow.
+- Source: [November 19 Roma stand-up](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpdAAA%3D&exvsurl=1&viewmodel=ReadMessageItem).
+- [[Daily Notes/2026-11-19]]
