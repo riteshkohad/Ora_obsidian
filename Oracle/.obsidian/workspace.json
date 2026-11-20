@@ -64,7 +64,8 @@
               "title": "ROMA"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -270,10 +271,11 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "36fc4bb07d990a68",
+  "active": "27ffbf36e39d1877",
   "lastOpenFiles": [
-    "Daily Notes/2026-11-20.md",
+    "Daily Notes/Attachments/file-20261120113611048.png",
     "TaskNotes/Views/calendar-default.base",
+    "Daily Notes/2026-11-20.md",
     "Keep it Handy.md",
     "Knowledge Base/ROMA/ROMA.md",
     "Knowledge Base/ROMA/Attachments/file-20261120084543439.png",
