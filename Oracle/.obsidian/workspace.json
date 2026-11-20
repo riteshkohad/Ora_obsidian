@@ -8,31 +8,18 @@
         "type": "tabs",
         "children": [
           {
-            "id": "f9f19a2cfc7b50d5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Knowledge Base/GoBig/GoBig.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "GoBig"
-            }
-          },
-          {
             "id": "36fc4bb07d990a68",
             "type": "leaf",
+            "pinned": true,
             "state": {
-              "type": "markdown",
+              "type": "bases",
               "state": {
-                "file": "Daily Notes/2026-11-20.md",
-                "mode": "source",
-                "source": false
+                "file": "TaskNotes/Views/calendar-default.base",
+                "viewName": "Calendar"
               },
-              "icon": "lucide-file",
-              "title": "2026-11-20"
+              "pinned": true,
+              "icon": "tasknotes-simple",
+              "title": "calendar-default"
             }
           },
           {
@@ -41,16 +28,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Daily Notes/2026-11-19.md",
+                "file": "Knowledge Base/ROMA/ROMA.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-11-19"
+              "title": "ROMA"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -258,13 +244,16 @@
   },
   "active": "36fc4bb07d990a68",
   "lastOpenFiles": [
+    "Knowledge Base/ROMA/ROMA.md",
+    "Knowledge Base/ROMA/Attachments/file-20261120084543439.png",
+    "Knowledge Base/ROMA/Attachments",
+    "Daily Notes/2026-11-20.md",
+    "Knowledge Base/GoBig/GoBig.md",
+    "TaskNotes/Views/calendar-default.base",
     "Daily Notes/Attachments/file-20261120083000327.png",
     "Daily Notes/Attachments/file-20261120082852861.png",
     "Daily Notes/Attachments/file-20261120080849894.png",
     "Daily Notes/Attachments/file-20261120080454547.png",
-    "Knowledge Base/GoBig/GoBig.md",
-    "TaskNotes/Views/calendar-default.base",
-    "Daily Notes/2026-11-20.md",
     "Daily Notes/2026-11-19.md",
     "Knowledge Base/Multi-node Repair Automation/Multi-node Repair Automation.md",
     "Knowledge Base/Multi-node Repair Automation",
@@ -274,7 +263,6 @@
     "Knowledge Base/DevOps Portal Migration/DevOps Portal Migration.md",
     "Knowledge Base/Warminator/Warminator.md",
     "Knowledge Base/Knowledge Base.md",
-    "Knowledge Base/ROMA/ROMA.md",
     "Knowledge Base/Tango/Tango.md",
     "Daily Notes/2026-11-17.md",
     "Daily Notes/2026-11-18.md",
@@ -294,14 +282,12 @@
     "Daily Notes/Attachments",
     "Daily Notes/2026-11-16.md",
     "Daily Notes",
-    "Attachments/file-137d3b0a9359c6f60be8c3678a795fe7.png",
     "Attachments",
     "Knowledge Base/Ticket Wizard/Ticket Wizard.md",
     "Knowledge Base/Repair V2 C&C - FRMS/Repair V2 C&C - FRMS.md",
     "Knowledge Base/knowledge-base-checkpoint.json",
     "Knowledge Base/Warminator",
     "Knowledge Base/Ticket Wizard",
-    "Knowledge Base/Tango",
-    "Knowledge Base/Repair V2 C&C - FRMS"
+    "Knowledge Base/Tango"
   ]
 }

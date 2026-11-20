@@ -31,6 +31,10 @@ The reviewed sources describe ROMA delivery and post-handover repair operations,
 - Ticket Wizard investigations and operational dashboards.
 - Migration of selected workflows to Repair V2/Otter; complete migration is not established.
 
+### Roma Ingestion Phases
+
+![[file-20261120084543439.png]]
+
 ### People and responsibilities
 
 These are people identified in the reviewed sources. Contributor or contact status does not establish formal ownership. Unconfirmed owners remain marked.

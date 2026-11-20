@@ -1,13 +1,14 @@
 ---
-status: open
+status: done
 priority: normal
 due: 2026-11-20
 scheduled: 2026-11-18
 dateCreated: 2026-11-18T10:11:12.223-06:00
-dateModified: 2026-11-18T10:12:24.558-06:00
+dateModified: 2026-11-20T08:47:27.031-08:00
 tags:
   - task
 id: 5201f2f8-34e5-4616-ab7b-d31e14179e89
+completedDate: 2026-11-20
 ---
 
 - Pratima knows data
