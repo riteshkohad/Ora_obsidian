@@ -3,9 +3,9 @@ title: "Operations Hub and Dashboards"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-20"
-source_review_date: "2026-11-20"
-research_checkpoint: "KB-2026-11-20-01"
+modified: "2026-11-21"
+source_review_date: "2026-11-21"
+research_checkpoint: "KB-2026-11-21-01"
 source_html: "05-operations-dashboard.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "05-operations-dashboard.html"
 # Operations Hub and dashboards: delivery visibility
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 20, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 21, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 20, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 21, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and boundaries
 
@@ -44,7 +44,7 @@ These are people identified in the reviewed sources. Contributor or contact stat
 
 ### Backend and reporting dependencies
 
-The proposed tenancy split places Commercial workloads in HPC and GoBig workloads in a GoBig tenancy. Himanshu is coordinating the story and prioritization with Muthu and Oleksii. Deployment is not established. CP reporting also depends on reliable extraction and normalization before metric calculation; raw fetched-record counts do not establish usable report coverage. Pratima and Ritesh are assigned the ROMA calculation follow-up, while Hajar is reconciling GoBig weekly reporting with Roman's team.
+The November 20 design-review invitation proposes ROMA, GoBig and HPC backend/data tenancies behind a shared DevOps Portal frontend. Himanshu, Roman, Nikhil and Pratima are involved in migration coordination; exact network, data and operational ownership boundaries require design review. CP reporting separately needs sourced Tango/Ticket Wizard counts and reconciled populations; raw record counts do not prove correct metrics.
 
 ### ROMA and GoBig delivery
 
@@ -54,17 +54,31 @@ ROMA delivery, post-handover, and network queues were present in dashboard compa
 
 ### Current data and separation boundaries
 
-ROMA 22.3 refresh failure and an empty GoBig Production view have different reported causes. The latter had no ingestion yet as of November 20, 5:59 a.m. PST. Nikhil and Pratima are discussing backend separation across GoBig, ROMA and Commercial; approved architecture, data boundaries, transition checks and cutover results remain unverified.
+Hajar reports E6 ingestion and Burninator bootstrapping started on November 20, but dashboard record freshness was not verified. The ROMA 22.3 stale-data issue has no confirmed resolution. The proposed Hub split retains a common frontend; its exact tenancy/data placement and migration acceptance remain under review.
 
 ### Current project context
 
-**Reviewed November 20, 2026:** The ROMA 22.3 dashboard was reported stale and unusable for rack-progress tracking. GoBig Production is accessible but had no ingestion data as of November 20, 5:59 a.m. PST. Backend separation and normalizer optimization are in progress, with no confirmed cutover or final data reconciliation.
+**Reviewed November 21, 2026:** E6 ingestion/bootstrapping is now reported started. The Hub migration proposal keeps DevOps Portal as a common frontend over separate ROMA/GoBig/HPC backends and data. An initial Tango-to-OpsHub LSE pause test works, with final enablement pending. Fresh dashboard data and agreed CP metric sources remain unverified.
 
-[[#November 20, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 21, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 21, 2026: incremental update
+
+Review date: November 21. Events are from November 20–21. Meeting summaries are AI-generated; tests, releases and plans are attributed to their sources and were not independently repeated.
+
+**Migration target clarified by the invitation.** The infrastructure design review proposes moving Hub backend services and supporting data into ROMA, GoBig and HPC tenancies while retaining DevOps Portal as the common frontend. Network/access requirements, operational ownership and next steps are review topics, not approved outcomes. The Asgard AI summary gives inconsistent placement descriptions, so the exact tenancy and DB model must come from the reviewed design. Nikhil/Pratima continue dev/preproduction setup, DB planning and a milestone tracker. No cutover is confirmed.
+
+**LSE interface tested initially.** Mahesh reports verified RMC Tango ABL-to-OpsHub ABL access and tool-call response enrichment of the Tango job payload. The initial pause case worked. Iliass must still make final changes and enable the feature in Abilene Production. No full rollout or automatic-unblock acceptance is shown.
+
+**Ingestion does not prove dashboard freshness.** Hajar's November 20 E6 ingestion/bootstrapping update supersedes the earlier not-started snapshot. No source demonstrates new GoBig records in the dashboard or resolution of ROMA 22.3 staleness. CP sync still needs dependable created/resolved counts from Tango and Ticket Wizard, with Darsh coordinating Himanshu and Roman's team. A zero-incident/improved-metrics statement lacks a verified population/window and is not adopted as an accepted result.
+
+**Release notices remain incomplete evidence.** November 20 roll-forward notices name backend PRs 22/53 and a Main release. They request completion acknowledgements; the retrieved channel provides no completed rollout or data reconciliation. The cited Hub design document was linked but not retrieved.
+
+**Sources:** [November 20 Hub infrastructure design-review invitation](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hQtAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20 Asgard/GoBig standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwQAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20 ROMA post-handover standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwOAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20: initial LSE pause test works; final enablement pending](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795196402002259>); [November 20, 10:27 a.m. PST: E6 ingestion started; Burninator bootstrapping](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795199250046309>); [November 20 GoBig CP sync: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hQxAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20: dashboard channel release-start notice](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795222943455199>).
 
 ### November 20, 2026: incremental update
 

@@ -3,9 +3,9 @@ title: "Executive Reporting and GoBig Metrics"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-20"
-source_review_date: "2026-11-20"
-research_checkpoint: "KB-2026-11-20-01"
+modified: "2026-11-21"
+source_review_date: "2026-11-21"
+research_checkpoint: "KB-2026-11-21-01"
 source_html: "13-executive-reporting.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "13-executive-reporting.html"
 # Executive Reporting and GoBig Metrics
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 20, 2026 | Sources: Zoom AI summaries, project emails and Slack. Direct recording and authoritative interface specifications remain unreviewed.
+> Working knowledge base | Source review: November 21, 2026 | Sources: Zoom AI summaries, project emails and Slack. Direct recording and authoritative interface specifications remain unreviewed.
 
 ## Project overview
 
-Based on November 17–18 Zoom AI summaries, project emails and Slack. The reporting design is under review following the November 18 cancellation. Recordings, API specifications and implementation were not reviewed.
+Based on Zoom AI summaries, project emails and Slack reviewed through November 21. The reporting design is under review following the November 18 cancellation. Recordings, API specifications and implementation were not reviewed.
 
 ### Purpose and scope
 
@@ -54,11 +54,25 @@ ROMA/Commercial provide the reporting pattern, but their OTS labels/component hi
 
 ### Current project context
 
-**Reviewed November 20, 2026:** GoBig Production had no ingestion yet as of November 20, 5:59 a.m. PST, while ROMA 22.3 dashboard data was reported stale. Empty or stale views cannot support accepted delivery metrics. The reporting design and metric definitions remain under review.
+**Reviewed November 21, 2026:** The November 20 CP sync still needs dependable created/resolved Tango and Ticket Wizard counts for Roman's reporting work. E6 bootstrapping is reported started, and VR batch 1 has a December 3 bootstrap-readiness target. Metric populations, interfaces, dashboard freshness and final architecture remain unconfirmed.
 
-[[#November 20, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 21, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
+
+### November 21, 2026: incremental update
+
+Review date: November 21. Events are from November 20–21. Meeting summaries are AI-generated; tests, releases and plans are attributed to their sources and were not independently repeated.
+
+**Reporting inputs remain the immediate gap.** Ritesh clarified that the CP sync is for leadership incident/delivery reporting. Darsh is to align with Himanshu on sources for created/resolved Tango and Ticket Wizard counts, then involve Roman in delivery planning. Iris is mentioned as a possible Ticket Wizard data contact, but the AI summary transcribes the name inconsistently. No reviewed endpoint, schema, delivered dataset or reconciled report is supplied.
+
+**Do not publish unsupported performance claims.** Hajar reports no concerning incidents and improved MTTR/bounce trends in the summary, but no accepted numbers, cohort or time window are present. The ROMA standup contains conflicting bounce numerators/percentages. Keep these as source discussion, not validated program metrics. A first ingestion signal also does not prove dashboard freshness or zero repair volume.
+
+**Milestones must retain their meaning.** Hajar says E6 ingestion has started while Burninator performs bootstrapping. Yan Sun separately targets VR batch-1 bootstrap readiness for December 3. Construction RFS milestones, energization, bootstrap readiness, ingestion and customer handover are different events. The AI summaries mix dates and terminology; use explicit source milestones rather than collapsing them into one delivery date.
+
+**Architecture still needs a contract.** The CP sync does not finalize the reopened GoBig reporting design or settle API versus event collection. The proposed Hub tenancy split may affect source placement/access; it is still under review. Keep `repair.events`, `repair.timeline`, distinct repair IDs and work-order/cycle definitions separate until agreed.
+
+**Sources:** [November 20 GoBig CP sync: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hQxAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20 ROMA post-handover standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwOAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20, 10:27 a.m. PST: E6 ingestion started; Burninator bootstrapping](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795199250046309>); [November 20: Yan Sun gives December 3 VR batch-1 bootstrap-readiness target](<https://oracle.enterprise.slack.com/archives/C07D3PAMN91/p1795216595115549>); [November 20 GoBig weekly program update](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hQ0AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20 Hub infrastructure design-review invitation](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hQtAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 20, 2026: incremental update
 

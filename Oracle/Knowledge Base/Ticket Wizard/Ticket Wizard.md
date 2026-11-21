@@ -3,9 +3,9 @@ title: "Ticket Wizard"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-20"
-source_review_date: "2026-11-20"
-research_checkpoint: "KB-2026-11-20-01"
+modified: "2026-11-21"
+source_review_date: "2026-11-21"
+research_checkpoint: "KB-2026-11-21-01"
 source_html: "02-ticket-wizard.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "02-ticket-wizard.html"
 # Ticket Wizard: operator workflow and cloud integration
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 20, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 21, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 20, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 21, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and scope
 
@@ -60,13 +60,23 @@ The November 19 walkthrough describes pre-handover grouping by test name with Bu
 
 ### Current project context
 
-**Reviewed November 20, 2026:** The new walkthrough describes pre-handover grouping by test name, post-handover grouping by error signature, bulk prechecks/actions and draft runbook creation for administrator review. GoBig training was shared. Production is reported accessible but empty because ingestion had not started; preproduction privileges depend on the use case.
+**Reviewed November 21, 2026:** The CP sync identifies Ticket Wizard created/resolved counts as an input needed by Roman's reporting team, with Darsh/Himanshu coordinating sources. The proposed backend tenancy split retains DevOps Portal as the shared frontend. No new agent-reliability, pairing or metrics-API acceptance is established.
 
-[[#November 20, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 21, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 21, 2026: incremental update
+
+Review date: November 21. Events are from November 20–21. Meeting summaries are AI-generated; tests, releases and plans are attributed to their sources and were not independently repeated.
+
+**Reporting integration requested.** The November 20 CP sync asks for sourced created/resolved Ticket Wizard and Tango counts so Roman's team can build leadership reporting. Darsh is to align with Himanshu first. Iris may supply Ticket Wizard data, but the summary's name transcription and exact responsibility need confirmation. No specific API, metric denominator or delivered result is verified.
+
+**Backend boundary.** The Hub design-review invitation retains a shared DevOps Portal frontend over separated ROMA/GoBig/HPC backend/data tenancies. That may affect Ticket Wizard's data and access dependencies, but final placement and cutover are unreviewed. E6 ingestion/bootstrapping is now reported started; this does not prove fresh operator data or close HUB-10208 keepalive/pairing gaps.
+
+**Sources:** [November 20 GoBig CP sync: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hQxAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20 Hub infrastructure design-review invitation](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hQtAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20, 10:27 a.m. PST: E6 ingestion started; Burninator bootstrapping](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795199250046309>).
 
 ### November 20, 2026: incremental update
 

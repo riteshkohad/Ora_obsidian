@@ -3,9 +3,9 @@ title: "GoBig"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-20"
-source_review_date: "2026-11-20"
-research_checkpoint: "KB-2026-11-20-01"
+modified: "2026-11-21"
+source_review_date: "2026-11-21"
+research_checkpoint: "KB-2026-11-21-01"
 source_html: "10-gobig.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "10-gobig.html"
 # GoBig: delivery architecture and readiness dependencies
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 20, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 21, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 20, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 21, 2026. Feature descriptions do not imply Production readiness.
 
 ### Delivery objective
 
@@ -62,13 +62,29 @@ These are people identified in the reviewed sources. Contributor or contact stat
 
 ### Current project context
 
-**Reviewed November 20, 2026:** Production ingestion had not started as of November 20, 5:59 a.m. PST, despite the earlier November 20 target. TANGO-813 blocks PS-rack switch-IP resolution, and Otter procedure/validation issues remain. Service-team routing needs agreement. Multi-node runbook work needs clearer repair-order and error-code inputs.
+**Reviewed November 21, 2026:** Hajar reports E6 ingestion started with Burninator bootstrapping at 10:27 a.m. PST on November 20. Yan Sun gives December 3 as VR batch-1 bootstrap readiness, not ingestion completion. Jira service-team integration has a runbook direction; handover routing PRs, removed GPU-burn coverage, metrics contracts and backend migration remain open.
 
-[[#November 20, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 21, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 21, 2026: incremental update
+
+Review date: November 21. Events are from November 20–21. Meeting summaries are AI-generated; tests, releases and plans are attributed to their sources and were not independently repeated.
+
+**E6 status supersedes the earlier not-started snapshot.** Hajar reports E6 racks already in ingestion at 10:27 a.m. PST on November 20, with Burninator handling bootstrapping and possible operator assistance later. Ritesh's message one minute later still says likely later that day. Preserve the terminology/stage mismatch rather than inventing a precise end-to-end start. Neither message proves completion, customer handover or fresh dashboard population. Jialin requested shadow coverage while another team was focused on ROMA L4 targets.
+
+**VR date is a readiness target.** The forwarded GDY message from Yan Sun says VR batch 1 is scheduled to be ready for bootstrap by December 3. This is stronger than the AI summaries that inconsistently assign December 3 to E6 or GPU ingestion. It is not a guaranteed ingestion start or completion date. E6 front-end validation, ASIC-related prerequisites and GPU ramp timing remain distinct. Confirm dates with Ravi/Charles and the relevant owners. The wider GoBig construction newsletter also describes separate RFS milestones, not repair/ingestion completion.
+
+**Service escalation direction progressed.** The Jira review describes Tango creating/monitoring NMC/Burninator tickets before Otter work-order creation and resuming after resolution. Darsh is to implement the GoBig runbook with timeout/fallback using existing tools. The example two-day wait is not a standard, and the fallback destination remains unconfirmed. Customer tools/runbooks move to GoBig-team ownership with Tango transition support; detailed boundaries still need agreement. Second Tango engagement from Otter remains separate planned work.
+
+**Integration and test coverage still need checks.** Tango Production serves ZHE/SJC preproduction test labs; the TANGO-813 release remains unconfirmed. PR 78 proposes Generic Manual Triage for inconclusive CT assessments, revised to AI2CO for pre-handover and CPVTier1 for post-handover; merge/deployment is not shown. A flagged GPU-burn tool and its runbook were removed and released by Sreeram; replacement coverage and scan closure are unverified. CHSSW-929 now tracks ORCA GetWorkOrder access, not a completed external API rollout.
+
+**Platform and reporting.** The Hub design invitation proposes separate ROMA, GoBig and HPC backend/data tenancies with DevOps Portal as the common frontend. Exact placement and DB transition remain under review. CP sync still needs sourced created/resolved Tango and Ticket Wizard counts for Roman's team; apparent metric improvements in the AI summary have no defined cohort or verified figures. The first ingestion signal does not close the reporting design or data-quality gaps.
+
+**Sources:** [November 20, 10:27 a.m. PST: E6 ingestion started; Burninator bootstrapping](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795199250046309>); [November 20: first-day war-room staffing request](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795199306814509>); [November 20: Yan Sun gives December 3 VR batch-1 bootstrap-readiness target](<https://oracle.enterprise.slack.com/archives/C07D3PAMN91/p1795216595115549>); [November 20 ingestion workflow discussion: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwPAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20 GoBig CP sync: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hQxAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20 GoBig weekly program update](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hQ0AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20 NMC/Burninator Jira integration review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwSAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20: Tango Production connects to SJC preproduction test labs](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795214138184419>); [November 20: routing PR revised for pre/post-handover teams](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795210350952049>); [November 20: flagged tool and runbook removed and released](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795218830986899>); [November 20: CHSSW-929 tracks ORCA GetWorkOrder access](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795243000032409>); [November 20 Hub infrastructure design-review invitation](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hQtAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 20, 2026: incremental update
 

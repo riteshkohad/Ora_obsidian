@@ -3,9 +3,9 @@ title: "Bootstrap Manager and L1 Rule Engine"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-20"
-source_review_date: "2026-11-20"
-research_checkpoint: "KB-2026-11-20-01"
+modified: "2026-11-21"
+source_review_date: "2026-11-21"
+research_checkpoint: "KB-2026-11-21-01"
 source_html: "12-bootstrap-l1.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "12-bootstrap-l1.html"
 # Bootstrap Manager and L1 rule engine
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 20, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 21, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 20, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 21, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose
 
@@ -60,13 +60,23 @@ L1 handles bounded recurring failures before more costly triage. Tango adds runb
 
 ### Current project context
 
-**Reviewed November 20, 2026:** A C&C/BM test explicitly maps PRE_REPAIR_DIAGNOSTICS to RMA_DIAGNOSTICS. This is a repair diagnostics mapping, separate from L1 test-remediation rules. No new L1 limits or deployed implementation are established.
+**Reviewed November 21, 2026:** E6 bootstrapping is reported active under the Burninator team. The workflow discussion separates energization, bootstrap, burn-in and handover. No new L1 remediation contract or global action limit is established.
 
-[[#November 20, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 21, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 21, 2026: incremental update
+
+Review date: November 21. Events are from November 20–21. Meeting summaries are AI-generated; tests, releases and plans are attributed to their sources and were not independently repeated.
+
+**Delivery-stage clarification.** Hajar's November 20 workflow discussion treats energization and validation prerequisites as inputs to beginning bootstrap/burn-in, with customer handover later. Terminology differs across teams and some AI summaries conflate E6/ASIC and GPU milestones. Do not translate those terms into a verified Bootstrap Manager state machine without the actual workflow contract.
+
+**New operational evidence.** Hajar reports E6 ingestion already underway with Burninator bootstrapping. Yan Sun separately gives December 3 for VR batch-1 readiness to bootstrap. These are distinct milestones and hardware cohorts, not evidence that L1 rule execution is complete or all repair paths work. Existing PRE_REPAIR_DIAGNOSTICS/BM mapping remains a separate repair-integration fact.
+
+**Sources:** [November 20 ingestion workflow discussion: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwPAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20, 10:27 a.m. PST: E6 ingestion started; Burninator bootstrapping](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795199250046309>); [November 20: Yan Sun gives December 3 VR batch-1 bootstrap-readiness target](<https://oracle.enterprise.slack.com/archives/C07D3PAMN91/p1795216595115549>).
 
 ### November 20, 2026: incremental update
 

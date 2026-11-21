@@ -3,9 +3,9 @@ title: "Tango"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-20"
-source_review_date: "2026-11-20"
-research_checkpoint: "KB-2026-11-20-01"
+modified: "2026-11-21"
+source_review_date: "2026-11-21"
+research_checkpoint: "KB-2026-11-21-01"
 source_html: "01-tango.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "01-tango.html"
 # Tango: automated assessment and runbooks
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 20, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 21, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 20, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 21, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and scope
 
@@ -47,7 +47,7 @@ These are people identified in the reviewed sources. Contributor or contact stat
 
 ### Platform and escalation boundaries
 
-AI2CO develops runbooks and tools; the Tango team supplies the platform and releases, according to the November 18 walkthrough. It describes YAML runbooks with state-machine-like paths and fallback states. Runtime details remain unverified. The current ROMA migration direction applies to post-handover workflows only. A proposed second assessment routes AI2CO-targeted escalations from any team through Tango before Otter creates the AI2CO work order. This is separate from initial assessment and is tracked in TANGO-981, BESA-31329 and CHSSW-884. The deployed contract and loop controls are not yet established.
+The current ROMA migration applies to post-handover CPVTier1 traffic. Tomas is coordinating the staged move from RMC ABL to Tango Platform/ROMA v3, retaining temporary RMC fallback and a conditional repository transition. The GoBig/customer team is to own customer tools and runbooks, with Tango providing platform capability and transition support; detailed accountability is still being settled. The separate second-assessment work remains tracked in TANGO-981, BESA-31329 and CHSSW-884 with no verified deployed contract.
 
 ### Architecture and integration
 
@@ -66,17 +66,35 @@ ROMA runbooks provide an existing automation base. Porting to GoBig requires new
 
 ### Current controls and routing dependencies
 
-TANGO-688 hold/release is reported released in Prod Tango ABL; operator validation remains pending. It is distinct from the LSE kill switch. GoBig service-team routing is under review: Mayank favors retaining Otter work-order and C&C next-action tracking rather than using Jira as the long-term orchestration path. The second Tango assessment remains planned, with no verified final contract. See the newest dated entry for the conflicting proposals and source links.
+TANGO-688 is reported deployed in Abilene, but its single-ticket operator test failed and Hridya is investigating. LSE pausing has a separate initial successful test, with Iliass's final changes/enablement still pending. The November 20 Jira review describes a pre-Otter-work-order service-ticket wait/resume pattern. Darsh must implement the GoBig runbook's bounded wait and fallback; this does not establish Otter second engagement or a final production contract.
 
 ### Current project context
 
-**Reviewed November 20, 2026:** TANGO-688 hold/release is reported released in Abilene Production, with operator experimentation pending. TANGO-813 still blocks PS-rack testing through Montreal NMC. Unsupported-signature coverage is tracked in AI2CO-2042. Service-team escalation design remains contested, and kill-switch readiness is unconfirmed.
+**Reviewed November 21, 2026:** The TANGO-688 operator test failed to release the hold. Initial LSE pausing works in a reported Abilene test, with final enablement pending. The Jira integration review describes a supported pre-work-order wait/resume pattern, but GoBig runbook timeout/fallback and customer-tool ownership still need implementation detail. ROMA v3 has a conditional rollout and repository transition plan.
 
-[[#November 20, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 21, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 21, 2026: incremental update
+
+Review date: November 21. Events are from November 20–21. Meeting summaries are AI-generated; tests, releases and plans are attributed to their sources and were not independently repeated.
+
+**Hold/release failed acceptance.** Pratima reports the single-ticket TANGO-688 test left the human-action label in place after a component change and return to CPVTier1. Hridya is investigating logs and working on UI debugging visibility. The meeting summary describes a three-occurrence cap leading to an unsupported label, but the exact counter semantics need confirmation. This supersedes the prior “released, awaiting experiment” status with a failed operator test; release is not acceptance.
+
+**LSE control progressed separately.** Mahesh reports RMC Tango ABL-to-OpsHub ABL access verified, the tool response enriching the Tango job payload, and an initial case pausing jobs as expected. Iliass still needs final runbook changes and Abilene Production enablement. Do not equate this initial test with universal kill-switch readiness or with TANGO-688 hold release.
+
+**Jira discussion outcome.** The November 20 review describes creating and monitoring NMC/Burninator Jira tickets inside Tango before Otter work-order creation, then resuming after resolution. This is more recent than Mayank's earlier objection to Jira and changes the working direction. Darsh is to author the GoBig runbook using existing tools, with a bounded wait and fallback. Two days was an example, not an agreed global timeout; the fallback destination is not reliably available in the retrieved summary. Queue/component availability, monitoring behavior and exact failure handling still need verification. This does not implement Otter-to-Tango second engagement.
+
+**Ownership boundary.** The summary assigns customer tools/runbooks to the GoBig/customer team led by Darsh and Ritesh, with Tango support during launch transition. Detailed responsibility and support boundaries were left for offline follow-up. Mayank forwarded the summary; Ritesh's reply adds thanks, not an additional technical approval or delivery commitment.
+
+**ROMA v3 migration plan.** Tomas reports post-handover CPVTier1 traffic already processed on Tango Platform with temporary automatic fallback of failed/canceled jobs to RMC. Tool/networking gaps remain, including SSHFS and power-cycle testing. The plan is to return traffic to RMC for the weekend, attempt all-traffic Platform processing from Monday if tests pass, monitor Monday/Tuesday, and only then authorize the repository transition around Wednesday. The summary also says later in the week in places, so no fixed cutover date is adopted. Keep old/new repository changes synchronized daily for one week after transition. This is a staged plan, not completed cutover.
+
+**Other readiness changes.** Mayank clarifies that Tango Production serves ZHE test labs and connects to SJC preproduction, so TANGO-813 requires the Tango Production release. No successful rollout/retest is shown. On-call announced TANGO-790 closure because the error is unsupported; AI2CO-2042 remained unassigned and awaited SOP PR 710. Sreeram reports removing a scan-flagged GPU-burn tool and its runbook, merging and releasing the removal. The scanner finding was described as a likely false positive, not a verified credential exposure. Rescan closure and replacement test coverage are unconfirmed.
+
+**Sources:** [November 20: hold-release test failed; Hridya investigating](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795207588771159>); [November 20 hold-release test: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwRAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20: initial LSE pause test works; final enablement pending](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795196402002259>); [November 20 NMC/Burninator Jira integration review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwSAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20 Mayank email forwarding the Jira review summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hQ2AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20 ROMA platform migration review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwTAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20 migration invitation and plan link](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hQzAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20: Tango Production connects to SJC preproduction test labs](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795214138184419>); [November 20: on-call announces TANGO-790 closure; coverage remains open](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795201295286919>); [November 20: GoBig tool scan finding and mitigation thread](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795214838589709>); [November 20: flagged tool and runbook removed and released](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795218830986899>).
 
 ### November 20, 2026: incremental update
 

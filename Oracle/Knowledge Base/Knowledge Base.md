@@ -3,15 +3,15 @@ title: "Knowledge Base"
 type: "index"
 tags: ["knowledge-base"]
 created: "2026-11-18"
-modified: "2026-11-20"
-source_review_date: "2026-11-20"
-research_checkpoint: "KB-2026-11-20-01"
+modified: "2026-11-21"
+source_review_date: "2026-11-21"
+research_checkpoint: "KB-2026-11-21-01"
 ---
 
 # Project Knowledge Base
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 20, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 21, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## How the articles are organized
 
@@ -37,25 +37,25 @@ People are labeled as contributors, contacts or confirmed task owners. Formal se
 
 14. [[Knowledge Base/Multi-node Repair Automation/Multi-node Repair Automation|Multi-node Repair Automation: evidence-limited workstream]]
 
-## Latest research: November 20, 2026
+## Latest research: November 21, 2026
 
-Updated 12 existing project articles and added [[Knowledge Base/Multi-node Repair Automation/Multi-node Repair Automation|Multi-node Repair Automation]] as an evidence-limited workstream. Manufacturing remains unchanged because no new service-specific facts were established. Project overviews come first; dated changes remain newest first.
+Updated 12 of the 14 project articles using seven new substantive Zoom summaries, Slack and project emails. Warminator and Multi-node Repair Automation remain unchanged because no new service-specific evidence was established. Overviews stay first; dated changes remain newest first.
 
-- GoBig Production ingestion had not started as of November 20, 5:59 a.m. PST. An empty Production view is not a zero-repair metric or evidence of eventual start time.
-- TANGO-813 blocks PS-rack switch-IP resolution through Montreal NMC. Production and SJC preproduction deployment/retest remain unconfirmed.
-- TANGO-688 hold/release is reported released to Prod Tango ABL; operator experimentation is pending. Kill-switch readiness remains separate and unconfirmed.
-- C&C clarified PRE_REPAIR_DIAGNOSTICS naming. Otter procedure mapping, part availability and work-order completion still affect validation. A recovered old cancellation is confirmed for one repair only.
-- Mayank proposes Otter work orders/C&C next actions instead of Jira as the final service-team escalation route. The cross-team outcome and second-engagement contract remain open.
-- ROMA 22.3 dashboard data is reported stale. Normalizer optimization, backend separation and platform cutover remain unverified.
-- Ticket Wizard's walkthrough adds grouping, bulk actions and administrator-reviewed runbook creation. Multi-node automation still needs a proper SOP and input contract.
+- E6 ingestion/bootstrapping is reported started on November 20. VR batch 1 is targeted ready for bootstrap by December 3, a separate milestone.
+- TANGO-688 failed its single-ticket hold-release test. A separate initial LSE pause test worked, with final Abilene enablement pending.
+- The Jira review describes service-team ticket creation/monitoring before Otter work orders. Darsh must implement the GoBig runbook's timeout/fallback; customer-tool ownership transitions to the GoBig team with Tango support.
+- ROMA v3 reports post-handover traffic and RMC fallback. Weekend rollback, next-week full-traffic monitoring and repository transition are conditional plans, not completed cutover.
+- CT triage PR 78 distinguishes pre/post-handover teams. ORCA GetWorkOrder access is tracked in CHSSW-929. Neither is confirmed deployed end to end.
+- The Hub proposal keeps DevOps Portal shared over separate ROMA/GoBig/HPC backends/data. Manufacturing stabilization, backfill and handoff to Jialin's team remain planned.
+- A flagged GPU-burn tool/runbook was removed and released; scan closure and replacement coverage are unconfirmed. CP source counts and dashboard freshness still need validation.
 
 ## Coverage and update checkpoint
 
-**Checkpoint KB-2026-11-20-01.** Research marker: November 20, 2026, 15:17:05 UTC / 7:17:05 a.m. PST. Reviewed six targeted Slack channels after November 18 and before November 21, reaching the end of all searches, plus six tracked full threads. Reviewed five new Zoom summary notices through email: four substantive summaries and one insufficient-transcript notice. Also reviewed project-email searches, a forwarded stakeholder invitation and a FRMS infrastructure approval request.
+**Checkpoint KB-2026-11-21-01.** Research marker: November 21, 2026, 17:57:07 UTC / 9:57:07 a.m. PST. Six targeted Slack channel searches after November 19 and before November 22 reached the end, with five full threads read, including a forwarded VR schedule update. Six email searches reached the end. Sixteen full emails were reviewed: seven unique Zoom summary meetings, two forward/reply copies, and seven project/administrative messages. Duplicate copies were not counted as additional meetings.
 
-Modern Zoom Search/Ask tools were unavailable, so summaries were read through email. Direct recordings, the newly linked architecture documents and independent deployment validation remain unreviewed. Historical and all-workspace coverage remain incomplete; complete watermarks stay unset. Release notices, estimates and mocked test inputs are not end-to-end acceptance.
+Modern Zoom Search/Ask tools were unavailable, so summaries were retrieved through email. Direct recordings, linked design-page contents and independent project/deployment checks remain unreviewed. Some fetched fields were withheld by the connector; missing fallback details were not reconstructed. Historical and workspace-wide coverage remain incomplete; complete watermarks stay unset.
 
-Use [[Knowledge Base/knowledge-base-checkpoint.json|the checkpoint]] for reviewed messages, tracked issues and missing history. Obsidian is the primary knowledge-management destination. HTML originals remain migration backups and OneNote updates remain disabled.
+Use [[Knowledge Base/knowledge-base-checkpoint.json|the checkpoint]] for reviewed messages, tracked issues and missing history. Obsidian remains the primary destination. HTML backups and OneNote are not update destinations.
 
 ## Rules for future updates
 

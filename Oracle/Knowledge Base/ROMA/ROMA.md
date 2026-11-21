@@ -3,9 +3,9 @@ title: "ROMA"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-20"
-source_review_date: "2026-11-20"
-research_checkpoint: "KB-2026-11-20-01"
+modified: "2026-11-21"
+source_review_date: "2026-11-21"
+research_checkpoint: "KB-2026-11-21-01"
 source_html: "09-roma.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "09-roma.html"
 # ROMA: delivery and post-handover project map
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 20, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 21, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 20, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 21, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and scope
 
@@ -49,13 +49,20 @@ These are people identified in the reviewed sources. Contributor or contact stat
 
 ### Current delivery responsibilities
 
-The November 18 standup assigns Ritesh and Pratima to drive the post-handover Tango migration with Thomas. Nikhil is ramping alongside Pratima on repair automation; a final handoff is not established. Pratima also has normalization and CP metric-calculation follow-up. Migration scope excludes pre-handover under this direction, and completion depends on compatible tools, access and fallback validation.
+Tomas Rodriguez coordinates the staged Platform/ROMA v3 traffic and repository transition. Pratima coordinates post-handover engineers and tool verification; contributions move only after Tomas's green signal. Ritesh supports dependency and migration coordination. Nikhil and Pratima own the described backend infrastructure/DB planning follow-up, while Nikhil continues ramping on repair automation. These tasks do not establish a complete service RACI.
 
 ### Existing workflow and migration
 
-In the cited ROMA-Tango workflow, Tango records operations as OTS comments. Diagnostic descriptions, DCGM output, recovery history, rerun results, and job/log references inform repair decisions. Moving a runbook to Repair V2 requires preserving that evidence and translating its input and output contracts.
+In the cited ROMA-Tango workflow, OTS comments retain operations, diagnostic output and recovery history. The November 20 review reports post-handover CPVTier1 traffic running on Tango Platform with temporary RMC fallback for failed/canceled jobs. Full rollout and repository transition remain gated on tests and monitoring. The old and new repositories must stay synchronized for a week after transition under the reported plan. Earlier onboarding identified the [ROMA repository](<https://github.oci.oraclecorp.com/tango-platform-devs/roma>); the new Platform repository URL was not retrieved.
 
-On November 5, an onboarding message identified [tango-platform-devs/roma](<https://github.oci.oraclecorp.com/tango-platform-devs/roma>) as the migrated repository. Repository content and deployment state were not inspected.
+```mermaid
+flowchart LR
+    A[OTS post-handover CPVTier1 traffic] --> B[Tango Platform: ROMA v3]
+    B --> C[Platform processing]
+    B -- Failure or cancellation --> D[Temporary RMC fallback]
+```
+
+This is the source-described migration flow, not proof of a completed cutover. Tool/endpoints differ across repositories; review the dated plan and its limits below.
 
 ### How the projects fit
 
@@ -71,13 +78,27 @@ This is an integration map assembled from operational discussions, not a stateme
 
 ### Current project context
 
-**Reviewed November 20, 2026:** The 22.3 operations dashboard is reported stale. Runbook fixes and OTS-normalizer optimization progressed, but deployment coverage, backlog completion and the platform cutover remain unverified. TANGO-688 is reported released in Abilene Production and awaits operator experimentation.
+**Reviewed November 21, 2026:** Tomas reports ROMA v3 processing post-handover traffic with temporary RMC fallback. Full-traffic rollout and repository transition are conditional next-week steps, with a weekend return to RMC planned. Hold release failed its operator test; initial LSE pausing worked with final enablement pending. Backend infrastructure and DB migration planning continue.
 
-[[#November 20, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 21, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 21, 2026: incremental update
+
+Review date: November 21. Events are from November 20–21. Meeting summaries are AI-generated; tests, releases and plans are attributed to their sources and were not independently repeated.
+
+**Migration now has a staged plan.** The November 20 review reports post-handover CPVTier1 traffic processed on Tango Platform/ROMA v3, using connectivity and tools in the Platform tenancy. Failed/canceled jobs fall back to RMC temporarily. Tomas is to validate remaining fixes, return to RMC over the weekend, and aim for all-traffic processing from Monday if testing succeeds. Repository contribution switches only after a green signal, tentatively Wednesday after monitoring. The summary's timing varies, so these are conditional next-week targets, not completed milestones. Based on the meeting date, Monday/Wednesday refer to November 23/25, but confirmation is required.
+
+**Continuity and acceptance.** For one week after the repository transition, keep old and new repository changes synchronized daily to preserve fallback. The new repository differs in tools/endpoints. Some tool coverage remains untested, including power-cycle/SSHFS concerns. Source-reported job/tool counts lack a consistent observation window and do not establish a stable success rate. The migration plan invitation links TANGO-508 and the ABL-to-PHX plan; the plan page itself was not retrieved.
+
+**Controls differ.** Pratima's TANGO-688 experiment failed to release the human-action hold and Hridya is investigating. Mahesh separately reports an initial successful LSE pause test through OpsHub; Iliass still needs final changes and Production enablement. These are separate controls with separate acceptance evidence.
+
+**Runbooks and backend.** Hossam reports an NVLink-related change merged/released, with validation still needed and a job-creation limit after repeated AI-triage visits. Treat that limit as a reported case, not a verified global threshold. Nikhil is setting up dev/preproduction infrastructure and DB connectivity; Pratima/Nikhil are to maintain a migration milestone tracker and plan DB migration if live data begins arriving. A Monday Production push was discussed but not confirmed. Bounce counts in the AI summary conflict, so no new accepted bounce rate is recorded.
+
+**Sources:** [November 20 ROMA platform migration review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwTAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20 migration invitation and plan link](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hQzAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20: hold-release test failed; Hridya investigating](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795207588771159>); [November 20: initial LSE pause test works; final enablement pending](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795196402002259>); [November 20 ROMA post-handover standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwOAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 20, 2026: incremental update
 
@@ -168,3 +189,4 @@ Confirm which ROMA repair types remain on OTS, which run in Repair V2, who owns 
 ---
 
 Facts are attributed to source discussions and labeled meeting-summary evidence. Inferences and recommendations are labeled. Reported tests are tests described by source authors; no project systems or deployments were tested in this review. Follow the checkpoint in the index for updates.
+

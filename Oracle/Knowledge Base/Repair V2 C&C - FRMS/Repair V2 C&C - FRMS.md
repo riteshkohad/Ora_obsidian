@@ -3,9 +3,9 @@ title: "Repair V2 C&C - FRMS"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-20"
-source_review_date: "2026-11-20"
-research_checkpoint: "KB-2026-11-20-01"
+modified: "2026-11-21"
+source_review_date: "2026-11-21"
+research_checkpoint: "KB-2026-11-21-01"
 source_html: "03-repair-v2-cnc.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "03-repair-v2-cnc.html"
 # Repair V2 C&C / FRMS: repair lifecycle orchestration
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 20, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 21, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 20, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 21, 2026. Feature descriptions do not imply Production readiness.
 
 ### Identity and responsibility
 
@@ -56,7 +56,7 @@ This is a flow assembled from specific source scenarios. It is not a complete st
 
 ### Planned second-assessment integration
 
-The November 18 requirement covers escalations from any team that would create an AI2CO work order. C&C must coordinate Engage Tango next actions and a second-engagement contract with Tango, then Otter maps the escalation accordingly. BESA-31329, TANGO-981 and CHSSW-884 track the work. Initial assessment, human procedure completion and second assessment are distinct transitions. Payload fields, idempotency, loop limits and failure handling are not yet verified.
+The second Tango assessment remains tracked in BESA-31329, TANGO-981 and CHSSW-884. It is distinct from the November 20 Jira review's pre-work-order service-ticket wait/resume pattern. That review describes Tango retaining the assessment while a service-team Jira is open; exact Repair V2 state/payload contracts and timeout/fallback behavior remain unverified. Do not merge the two integration points into one implemented transition.
 
 ### Contracts and observability
 
@@ -76,13 +76,29 @@ The November 19 C&C clarification confirms `PRE_REPAIR_DIAGNOSTICS` in the revie
 
 ### Current project context
 
-**Reviewed November 20, 2026:** C&C confirmed PRE_REPAIR_DIAGNOSTICS as the pre-repair job name in the reviewed probe comparison. Broken Otter procedure mapping and part availability still block post-repair validation. A force-cancel attempt on an older workflow required manual recovery. Service-team escalation design and complete end-to-end acceptance remain open.
+**Reviewed November 21, 2026:** The Jira review describes Tango-held service-team investigation before Otter work-order creation. The CT triage routing PR now separates pre/post-handover teams, but merge/retest is unconfirmed. ORCA GetWorkOrder access is tracked in CHSSW-929. New FRMS application/infrastructure approval requests do not establish deployment.
 
-[[#November 20, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 21, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 21, 2026: incremental update
+
+Review date: November 21. Events are from November 20–21. Meeting summaries are AI-generated; tests, releases and plans are attributed to their sources and were not independently repeated.
+
+**Service-team flow is now described more specifically.** The November 20 Jira review says Tango can create/monitor NMC or Burninator service tickets before creating an Otter work order and resume after ticket resolution. The GoBig runbook still needs bounded waiting and fallback. Exact Repair V2 waiting states, result payloads and failure/retry semantics are unreviewed. This is distinct from re-engaging Tango after an Otter work order and does not close BESA-31329/TANGO-981/CHSSW-884.
+
+**Wrong procedure was traced to retrieved memory.** Mayank says the pinned `critical_label_ct_replacement` runbook requested a dynamically discovered procedure, while the exact broken CPVTier1 demo title came from memory retrieved from another workflow. Sindhu requested review of GoBigProd PR 78 to specify Generic Manual Triage for inconclusive cases. After Mayank asked about handover scope, she revised receiving-team routing to AI2CO before handover and CPVTier1 after handover. The CHS replacement branch was reported unchanged. Merge, deployment and a passing end-to-end retest are not shown.
+
+**Procedure mutation still blocked in the reported order.** Nikunj's latest explanation is that its procedure had executed and been canceled, so Otter will not change it. This adds context to the tester's earlier report that no procedure had started; it does not prove a successful downstream validation.
+
+**External API infrastructure.** CHSSW-929 tracks ORCA GetWorkOrder access for Otter PreDev and Production with PR 266. Nikunj requires CHSSW tracking and coordinated environment deployments for such Otter infrastructure changes. The ticket reportedly includes SJC validation results, but the results themselves and deployed access were not reviewed.
+
+**Release requests remain requests.** November 21 emails request peer review for FRMS 0.0.258 in SJC/ORD excluding SJC interim, and for rebuilding three SJC interim service gateways for Production classification. These are CHANGE-5283208 and CHANGE-5283254 requests, not proof of approval, deployment or validation. Keep the environment exclusions visible when assessing readiness.
+
+**Sources:** [November 20 NMC/Burninator Jira integration review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwSAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20: wrong procedure title came from retrieved memory](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795208413764919>); [November 20: routing PR revised for pre/post-handover teams](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795210350952049>); [November 20: executed/canceled procedure cannot be changed in this case](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795236866578689>); [November 20: CHSSW-929 tracks ORCA GetWorkOrder access](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795243000032409>); [November 21 FRMS application peer-approval request](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAQRv5SAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2ekxAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 21 SJC interim infrastructure peer-approval request](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAQRv5SAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2ekzAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 20, 2026: incremental update
 

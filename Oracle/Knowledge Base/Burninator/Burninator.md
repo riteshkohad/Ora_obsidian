@@ -3,9 +3,9 @@ title: "Burninator"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-20"
-source_review_date: "2026-11-20"
-research_checkpoint: "KB-2026-11-20-01"
+modified: "2026-11-21"
+source_review_date: "2026-11-21"
+research_checkpoint: "KB-2026-11-21-01"
 source_html: "07-burninator.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "07-burninator.html"
 # Burninator: delivery testing and validation integration
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 20, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 21, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 20, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 21, 2026. Feature descriptions do not imply Production readiness.
 
 ### Evidence-limited integration overview
 
@@ -42,9 +42,7 @@ These are people identified in the reviewed sources. Contributor or contact stat
 
 ### Known interfaces
 
-Onboarding references identify [burninator-test-bundle](<https://bitbucket.oci.oraclecorp.com/projects/RMC/repos/burninator-test-bundle/browse>) and [burninator-orchestration-svc](<https://bitbucket.oci.oraclecorp.com/projects/RMC/repos/burninator-orchestration-svc/browse>). These links were discovered through Slack; repository contents were not reviewed.
-
-The E6 connectivity discussion identifies the Burninator team as working with E6 devices and able to provide integration information for Tango connectivity. This establishes a coordination dependency, not a confirmed connectivity implementation.
+Onboarding identifies [burninator-test-bundle](<https://bitbucket.oci.oraclecorp.com/projects/RMC/repos/burninator-test-bundle/browse>) and [burninator-orchestration-svc](<https://bitbucket.oci.oraclecorp.com/projects/RMC/repos/burninator-orchestration-svc/browse>); repository contents remain unreviewed. The November 20 operations update reports Burninator performing E6 bootstrap. A separate Tango-runbook review describes Jira-based Burninator investigation before Otter work-order creation, with queue availability, wait limits and fallback still requiring validation.
 
 ### ROMA and GoBig role
 
@@ -58,13 +56,25 @@ The November 19 walkthrough associates pre-handover Ticket Wizard grouping with 
 
 ### Current project context
 
-**Reviewed November 20, 2026:** The Ticket Wizard walkthrough associates pre-handover grouping with Burninator test names and test evidence. This adds operator-facing context but does not verify new Burninator internals, interfaces or deployment status.
+**Reviewed November 21, 2026:** Hajar reports Burninator handling E6 bootstrapping after ingestion began. The service-team Jira review describes a Tango wait/resume route for Burninator investigation, with manual-triage availability and GoBig runbook timeout/fallback still needing verification.
 
-[[#November 20, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 21, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 21, 2026: incremental update
+
+Review date: November 21. Events are from November 20–21. Meeting summaries are AI-generated; tests, releases and plans are attributed to their sources and were not independently repeated.
+
+**E6 delivery role is now observed in operations.** Hajar reports E6 racks in ingestion and Burninator handling bootstrapping on November 20 at 10:27 a.m. PST. Assistance from the operations team may be needed. This is source-reported activity, not proof of complete bootstrap, burn-in, customer handover or coverage for VR GPUs.
+
+**Investigation handoff.** The Jira review describes existing Tango ticket-creation/monitoring capability for Burninator service issues, holding the assessment before Otter work-order creation and resuming after service-ticket resolution. Brian reportedly identifies a Manual Triage assignment option, so availability/routing should be verified rather than declaring no Burninator team route exists. Darsh still needs the GoBig runbook, bounded wait and fallback; two days is only an example.
+
+**Milestone boundaries.** Energization is an input to bootstrap/burn-in readiness in the workflow discussion, not automatic completion. Yan Sun's December 3 VR batch-1 bootstrap-readiness target is separate from the E6 activity. Exact Burninator APIs, supported node types and full validation remain unreviewed.
+
+**Sources:** [November 20, 10:27 a.m. PST: E6 ingestion started; Burninator bootstrapping](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795199250046309>); [November 20 NMC/Burninator Jira integration review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwSAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20 ingestion workflow discussion: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwPAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20: Yan Sun gives December 3 VR batch-1 bootstrap-readiness target](<https://oracle.enterprise.slack.com/archives/C07D3PAMN91/p1795216595115549>).
 
 ### November 20, 2026: incremental update
 

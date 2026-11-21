@@ -3,9 +3,9 @@ title: "Otter"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-20"
-source_review_date: "2026-11-20"
-research_checkpoint: "KB-2026-11-20-01"
+modified: "2026-11-21"
+source_review_date: "2026-11-21"
+research_checkpoint: "KB-2026-11-21-01"
 source_html: "04-otter.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "04-otter.html"
 # Otter: procedures, work orders, and human repair
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 20, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 21, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 20, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 21, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose
 
@@ -42,6 +42,7 @@ These are people identified in the reviewed sources. Contributor or contact stat
 | Nikunj Desai | Otter integration, procedure guidance and fix updates. |
 | Brian Shook | Training and repair-process clarification. |
 | Javier de Paula; William Yoon | Otter integration contacts in the cited threads. |
+| Manvitha Reddy Chada | ORCA GetWorkOrder access request/validation contact for CHSSW-929. |
 | NRE/NHI runbook owner | Owner and procedure-registration responsibility still need confirmation. |
 | Taranjeet Singh | Authored the missing-BMC-IP procedure draft; review remains open. |
 
@@ -57,7 +58,7 @@ A procedure can specify a next-action follow-up procedure. C&C then creates anot
 
 ### Planned escalation behavior
 
-CHSSW-884, BESA-31329 and TANGO-981 track a proposed second Tango assessment before an AI2CO-targeted work order is created, regardless of the originating team. Engage Tango next-action handling and its data contract remain delivery dependencies. No final active-work-order concurrency rule was established by the reviewed summaries. Production blocked-state enforcement must be evaluated separately from the Predev testing bypass.
+The CT inconclusive-assessment PR specifies Generic Manual Triage and separate pre/post-handover receiving teams, but is not verified deployed. CHSSW-929 separately tracks ORCA read access to GetWorkOrder across Otter environments. The planned second Tango assessment in CHSSW-884/BESA-31329/TANGO-981 is separate from Jira investigation before work-order creation and still lacks a verified deployed contract.
 
 ### ROMA and GoBig delivery
 
@@ -71,13 +72,25 @@ Ocean paging integration is reported tested with Otter, with routing/setup instr
 
 ### Current project context
 
-**Reviewed November 20, 2026:** An old demo procedure and a procedure/team mismatch still block validation testing. Part availability is checked by part number in the reported case. Ocean paging integration is reported tested but needs routing setup. Work-order completion, handover distinction and cross-region access remain open dependencies.
+**Reviewed November 21, 2026:** CHSSW-929 tracks ORCA GetWorkOrder access with separate PreDev/Production deployment work. The proposed CT fallback mapping now distinguishes handover teams. A previously executed/canceled procedure explains why the reported order cannot change procedure; passing post-repair validation remains unconfirmed.
 
-[[#November 20, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 21, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 21, 2026: incremental update
+
+Review date: November 21. Events are from November 20–21. Meeting summaries are AI-generated; tests, releases and plans are attributed to their sources and were not independently repeated.
+
+**ORCA integration is tracked.** Manvitha created CHSSW-929 for ORCA GetWorkOrder access in Otter PreDev and Production and linked control-plane-config PR 266. Nikunj asks that external API infrastructure changes be tracked through CHSSW for assignment and coordinated deployment. SJC validation results are mentioned in the ticket, but the test details and successful access in both target environments were not reviewed. Manvitha is a request/validation contact; Nikunj coordinates the Otter change process, not a verified complete ownership roster.
+
+**Procedure selection fix remains a PR.** Mayank traced the broken demo procedure title to retrieved memory from another workflow, rather than the pinned runbook explicitly naming it. Sindhu revised PR 78 to select Generic Manual Triage for inconclusive CT assessment and route pre-handover to AI2CO, post-handover to CPVTier1. This is case/runbook-specific, not a universal Otter assignment policy. Merge and retest are unconfirmed.
+
+**Procedure-change restriction clarified.** Nikunj says the tested procedure executed and was canceled, so Otter disallows changing it. The earlier tester account differed. Neither account establishes a completed post-repair validation. The separate Jira review describes service-team investigation occurring before Otter work-order creation; it does not prove Engage Tango next actions are implemented.
+
+**Sources:** [November 20: CHSSW-929 tracks ORCA GetWorkOrder access](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795243000032409>); [November 20: wrong procedure title came from retrieved memory](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795208413764919>); [November 20: routing PR revised for pre/post-handover teams](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795210350952049>); [November 20: executed/canceled procedure cannot be changed in this case](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795236866578689>); [November 20 NMC/Burninator Jira integration review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwSAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 20, 2026: incremental update
 

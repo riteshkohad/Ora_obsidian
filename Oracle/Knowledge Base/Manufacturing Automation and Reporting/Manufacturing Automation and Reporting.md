@@ -3,9 +3,9 @@ title: "Manufacturing Automation and Reporting"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-19"
-source_review_date: "2026-11-19"
-research_checkpoint: "KB-2026-11-19-01"
+modified: "2026-11-21"
+source_review_date: "2026-11-21"
+research_checkpoint: "KB-2026-11-21-01"
 source_html: "11-manufacturing.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "11-manufacturing.html"
 # Manufacturing automation and reporting
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 19, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 21, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 19, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 21, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and scope
 
@@ -38,12 +38,15 @@ These are people identified in the reviewed sources. Contributor or contact stat
 | Person or team | Role supported by the evidence |
 | --- | --- |
 | Himanshu Anil Joshi | Coordinates manufacturing automation/reporting in the meeting summaries. |
-| Yamini Bommineni; Sai | Yamini is named for QUANTA/Daily Pareto and CDU reporting in the November 18 summary. Sai contributes runbook/reporting work; full identity and exact division remain unconfirmed. |
+| Yamini Bommineni | Runbook stabilization, backfill and planned handoff documentation; QUANTA/Daily Pareto/CDU reporting contributor. |
+| Sai Krishna Kuncha | Manufacturing runbook contributor with Jira-routing dependency; final assignment still to be confirmed. |
+| Jialin Wang / receiving team | Proposed handover recipient; engineer list and acceptance remain pending. |
+| Sreeram Kollu | Vendor chassis-ID work and deployment verification reported in the November 20 standup. |
 | Pawan | Infrastructure contact named in a meeting summary; full name and formal ownership are unconfirmed. |
 
 ### Current reporting contribution
 
-Yamini Bommineni is the named QUANTA/Daily Pareto and CDU reporting contributor in the November 18 summary. Missing input is reported received; CDU implementation and report correctness remain unverified. Tango older-OTS-ticket backfill is still a tracked dependency. The upstream factory-to-ROMA/GoBig handoff contract remains unknown.
+Yamini Bommineni is preparing manufacturing runbook stabilization, paused-ticket backfill and a monitored handoff to Jialin's team. Himanshu coordinates the receiving team and Sai Krishna's assignments; Sreeram is verifying the vendor chassis-ID deployment. QUANTA CDU input and Jira OCI routing still have open dependencies. Completed handover and reporting correctness remain unverified.
 
 ### Process and architecture
 
@@ -59,13 +62,25 @@ Nine Touchstone runbooks reportedly received Jira-creation changes. Oracle Corp 
 
 ### Current project context
 
-**Reviewed November 19, 2026:** Yamini is working on QUANTA Daily Pareto data and moving to CDU reporting after missing input was received. Tango OTS-ticket backfill still needs Jira follow-up. Manufacturing Tango requirements belong in the consolidated Tango tracker; API contracts and reporting accuracy remain unverified.
+**Reviewed November 21, 2026:** Yamini reports condensing runbooks to address a step cap, with PR merge, poller restart and two-day backfill still planned. Handover to Jialin's team is being prepared after testing. Jira-routing and QUANTA CDU data dependencies remain open; vendor chassis-ID deployment is being verified.
 
-[[#November 19, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 21, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 21, 2026: incremental update
+
+Review date: November 21. Events are from November 20–21. Meeting summaries are AI-generated; tests, releases and plans are attributed to their sources and were not independently repeated.
+
+**Runbook step cap and backfill.** Yamini says the manufacturing runbooks hit a step cap and were condensed to 20 or fewer steps for the discussed workflow. She reports testing several tickets, with PR merge, poller re-enable, roughly two days of backlog and Production monitoring still next steps. This is not proof of a universal Tango limit, complete backfill or stable Production operation.
+
+**Planned handover.** Himanshu is to coordinate with Jialin and identify receiving engineers. Yamini is to produce a handoff document with UI links and job-monitoring procedures, process weekend tickets and test on Monday before a proposed Tuesday discussion. Based on the meeting date, those targets refer to November 23/24; the handover is not confirmed complete. Ritesh supports the coordination.
+
+**Remaining dependencies.** Sai Krishna's Jira OCI routing work remains blocked, and Himanshu plans another manufacturing assignment. QUANTA CDU input remains a dependency needing Pawan's follow-up, despite the earlier report that some missing input had arrived. Sreeram reports vendor chassis-ID work complete but deployment verification ongoing. No final API/data contract or validated yield/downtime metric is established.
+
+**Sources:** [November 20 Asgard/GoBig standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwQAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 19, 2026: incremental update
 

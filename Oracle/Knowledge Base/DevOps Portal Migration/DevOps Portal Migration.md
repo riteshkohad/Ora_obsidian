@@ -3,9 +3,9 @@ title: "DevOps Portal Migration"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-20"
-source_review_date: "2026-11-20"
-research_checkpoint: "KB-2026-11-20-01"
+modified: "2026-11-21"
+source_review_date: "2026-11-21"
+research_checkpoint: "KB-2026-11-21-01"
 source_html: "06-devops-portal-migration.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "06-devops-portal-migration.html"
 # DevOps Portal migration: access, parity, and cutover
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 20, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 21, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 20, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 21, 2026. Feature descriptions do not imply Production readiness.
 
 ### Project specification
 
@@ -56,13 +56,25 @@ The portal is the common operator entry point for delivery and repair tools. ROM
 
 ### Current project context
 
-**Reviewed November 20, 2026:** Production portal access works in the reported GoBig case, while the empty view is attributed to ingestion not yet starting. Preproduction privileges require use-case review. Backend separation across GoBig, ROMA and Commercial is being discussed, and a new backend roll-forward notice has no completion evidence.
+**Reviewed November 21, 2026:** The Hub design-review invitation proposes separate ROMA/GoBig/HPC backends and supporting data with DevOps Portal remaining the shared frontend. Network/access, ownership and DB transition are still review items. E6 bootstrapping has started in source reports, but portal data freshness and cutover acceptance remain unconfirmed.
 
-[[#November 20, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 21, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 21, 2026: incremental update
+
+Review date: November 21. Events are from November 20–21. Meeting summaries are AI-generated; tests, releases and plans are attributed to their sources and were not independently repeated.
+
+**Common frontend, separated backend proposal.** Roman's design-review invitation explicitly keeps DevOps Portal as the common frontend while Hub backend services/supporting data move into ROMA, GoBig and HPC tenancies. It calls for agreement on target placement, network/access needs and operational ownership. This is a proposal for review, not a completed deployment or approved security policy.
+
+**Source conflict requires the actual design.** The Asgard AI summary alternates between HPC, observability and RMC arrangements and describes a sanitized database without a precise boundary. Do not treat these as settled placement or data-residency rules. Pratima/Nikhil are working on repository separation, dev/preproduction infrastructure, DB connectivity and a DB migration plan. Production timing remains conditional.
+
+**Independent acceptance dimensions.** E6 bootstrapping being reported started does not establish that new backend data is visible, all privileges work or the migration passed. The latest release-start notices also do not close those checks. The linked design page and final review outcome remain unreviewed.
+
+**Sources:** [November 20 Hub infrastructure design-review invitation](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hQtAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20 Asgard/GoBig standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwQAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20 ROMA post-handover standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwOAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 20, 10:27 a.m. PST: E6 ingestion started; Burninator bootstrapping](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795199250046309>); [November 20: dashboard channel release-start notice](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795222943455199>).
 
 ### November 20, 2026: incremental update
 
