@@ -1,5 +1,4 @@
-This is your new *vault*.
+![[file-20261121111353813.png]]
 
-Make a note of something, [[create a link]], or try [the Importer](obsidian://show-plugin?id=obsidian-importer)!
+![[file-20261121111658951.png]]
 
-When you're ready, delete this note and make the vault your own.
