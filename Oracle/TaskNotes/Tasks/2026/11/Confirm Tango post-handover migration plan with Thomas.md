@@ -29,3 +29,7 @@ sourceDailyNote: "[[Daily Notes/2026-11-18]]"
 <!-- chatgpt-review-2026-11-20 -->
 - November 19 walkthrough: Pratima owns asking Thomas for availability and connecting him with Ritesh. Reported migration progress remains about 90%, not verified completion. Confirm scope, remaining tests, fallback and go/no-go ownership through this existing task; avoid duplicate scheduling. Preserve the user-set normal priority and November 19 review date.
 - Source: [November 19 meeting summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpgAAA%3D&exvsurl=1&viewmodel=ReadMessageItem).
+
+<!-- chatgpt-review-2026-11-22 -->
+- November 20 migration discussion occurred with Tomas and Pratima; Ritesh expressed comfort with the plan and fallback. The source targets Monday November 23 Platform traffic and conditional Wednesday November 25 repo transition after monitoring, with conflicting end-of-week language. Confirm tool tests, fallback and actual green signal instead of arranging a duplicate introductory review. Do not infer operational completion.
+- Source: [November 20 Zoom summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwTAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)

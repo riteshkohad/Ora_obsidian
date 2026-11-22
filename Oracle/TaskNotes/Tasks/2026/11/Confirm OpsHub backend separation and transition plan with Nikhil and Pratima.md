@@ -26,3 +26,7 @@ sourceDailyNote: "[[Daily Notes/2026-11-19]]"
 - No meeting, permissions, application, or operational change has been performed by this workflow.
 - Source: [November 19 Roma stand-up](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpdAAA%3D&exvsurl=1&viewmodel=ReadMessageItem).
 - [[Daily Notes/2026-11-19]]
+
+<!-- chatgpt-review-2026-11-22 -->
+- November 20: Nikhil and Pratima own dev/pre-prod setup, database migration planning and a milestone tracker. Ingestion was unconfirmed. Himanshu separately described tenancy/code separation in Asgard; reconcile the designs and architecture-review outcome rather than assume approval.
+- Source: [November 20 Zoom summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwOAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)

@@ -10,3 +10,6 @@ tags:
 id: c317afd8-118a-46d7-9df0-0290741b6175
 ---
 
+<!-- chatgpt-review-2026-11-22 -->
+- November 20 Hajar sync: read the end-to-end Roma ingestion workflow once Hajar shares it. Focus on energization, bootstrap, burn-in and handover terminology. This reuses the existing reading task; no new deadline.
+- Source: [November 20 Zoom summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwPAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)

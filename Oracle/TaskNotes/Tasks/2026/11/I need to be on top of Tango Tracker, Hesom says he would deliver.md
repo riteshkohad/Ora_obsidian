@@ -19,3 +19,7 @@ title: "I need to be on top of #Tango Tracker, Hesom says he would deliver"
 <!-- chatgpt-review-2026-11-20 -->
 - November 19 stand-up: Pratima owns watching the Tango tracker and gathering Roma platform details. Hossam owns unresolved runbook edge cases and blocking-label handoff. Carry those as team dependencies in the existing tracker follow-up. The user's current November 19 due date and normal priority are retained; no assumption of delivery completion.
 - Source: [November 19 meeting summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpdAAA%3D&exvsurl=1&viewmodel=ReadMessageItem).
+
+<!-- chatgpt-review-2026-11-22 -->
+- November 20: Darsh owns requesting tracker story updates. A separate Hridya/Pratima hold-release test failed; Hridya owns log investigation and UI-debugging PR. Capture the unresolved release behavior and owner ETA here. No resolution or production change verified.
+- Source: [November 20 Zoom summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwRAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
