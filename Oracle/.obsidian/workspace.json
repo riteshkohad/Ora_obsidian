@@ -51,7 +51,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -256,10 +256,12 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "5573028d82e5c41d",
+  "active": "53bd6047b84107e5",
   "lastOpenFiles": [
-    "Daily Notes/2026-11-20.md",
+    "TaskNotes/Tasks/2026/11/Document Sai's 11 meeting summary on confluence page.md",
+    "TaskNotes/Tasks/2026/11/He needs more work, asked Himanshu to unlbock him by providing more context otherwise, Sai needs more work.md",
     "Team/1 On 1s/Sai/Sai Krishna Kuncha.md",
+    "Daily Notes/2026-11-20.md",
     "Team/1 On 1s/Sai",
     "Team/1 On 1s",
     "Team",
@@ -297,8 +299,6 @@
     "Knowledge Base/Tango/Tango.md",
     "Daily Notes/2026-11-17.md",
     "TaskNotes/Tasks/2026/11/Clarify the unnamed action assigned by Oleksii in Roma stand-up.md",
-    "TaskNotes/Tasks/2026/11/Support Darsh at Friday Tango commitments review.md",
-    "TaskNotes/Tasks/2026/11/Confirm Tango post-handover migration plan with Thomas.md",
     "Pasted image 20261118135044.png",
     "Daily Notes/Attachments",
     "Daily Notes",
