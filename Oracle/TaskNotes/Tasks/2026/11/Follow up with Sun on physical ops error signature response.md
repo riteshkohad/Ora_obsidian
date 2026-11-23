@@ -1,22 +1,23 @@
 ---
-title: "Follow up with Sun on physical ops error signature response"
-status: "open"
-priority: "by-chatgpt"
-scheduled: "2026-11-23"
-dateCreated: "2026-11-22T16:29:57.480336+00:00"
-dateModified: "2026-11-22T16:29:57.480336+00:00"
+title: Follow up with Sun on physical ops error signature response
+status: done
+priority: normal
+scheduled: 2026-11-23
+dateCreated: 2026-11-22T16:29:57.480336+00:00
+dateModified: 2026-11-23T06:45:00.991-08:00
 tags:
-  - "task"
-  - "chatgpt"
+  - task
+  - chatgpt
 contexts:
-  - "ROMA"
+  - ROMA
 projects:
   - "[[Knowledge Base/ROMA/ROMA]]"
-id: "312d7fc1-8413-4225-8e3e-bd40e2ef29ba"
-createdBy: "ChatGPT"
-sourceMeetingDate: "2026-11-20"
+id: 312d7fc1-8413-4225-8e3e-bd40e2ef29ba
+createdBy: ChatGPT
+sourceMeetingDate: 2026-11-20
 sourceDailyNote: "[[Daily Notes/2026-11-20]]"
-sourceLink: "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwOAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwOAAA%3D&exvsurl=1&viewmodel=ReadMessageItem
+completedDate: 2026-11-23
 ---
 
 - Owner: Ritesh Kohad

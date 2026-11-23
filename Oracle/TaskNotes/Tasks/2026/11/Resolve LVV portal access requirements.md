@@ -1,22 +1,22 @@
 ---
-title: "Resolve LVV portal access requirements"
-status: "open"
-priority: "by-chatgpt"
-scheduled: "2026-11-23"
-dateCreated: "2026-11-22T16:29:57.480336+00:00"
-dateModified: "2026-11-22T16:29:57.480336+00:00"
+title: Resolve LVV portal access requirements
+status: open
+priority: normal
+scheduled: 2026-11-23
+dateCreated: 2026-11-22T16:29:57.480336+00:00
+dateModified: 2026-11-23T06:45:56.350-08:00
 tags:
-  - "task"
-  - "chatgpt"
+  - task
+  - chatgpt
 contexts:
-  - "GoBig"
+  - GoBig
 projects:
   - "[[Knowledge Base/GoBig/GoBig]]"
-id: "6ad2d01b-4ae8-4d9a-82ef-627119d74863"
-createdBy: "ChatGPT"
-sourceMeetingDate: "2026-11-20"
+id: 6ad2d01b-4ae8-4d9a-82ef-627119d74863
+createdBy: ChatGPT
+sourceMeetingDate: 2026-11-20
 sourceDailyNote: "[[Daily Notes/2026-11-20]]"
-sourceLink: "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwPAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwPAAA%3D&exvsurl=1&viewmodel=ReadMessageItem
 ---
 
 - Owner: Ritesh Kohad
