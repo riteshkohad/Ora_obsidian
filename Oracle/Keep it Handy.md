@@ -34,3 +34,19 @@ Need help? These support options, and other resources, are available to you:
 > :slacknew:**  Search feature in slack **\(press Control + F \(or Command + F on a Mac\) within the #newhires-us channel to search previous questions and threads\)\]
 > :oracle-volunteering:  **[Social Impact](https://oracle.sharepoint.com/sites/social-impact)** \([Volunteering](https://apex.oraclecorp.com/pls/apex/f?p=42137:1::::::) / [Oracle Matching Gifts](https://oracle.benevity.org/user/login)\)
 > :remote-work: **WFH Policies and Support: **[US Employee Handbook](https://oracle.sharepoint.com/sites/policies-and-handbooks/SitePages/US-employee-handbook.aspx)>[Working remotely](https://oracle.sharepoint.com/sites/policies-and-handbooks/SitePages/US-employee-handbook.aspx?pIndex=4&cIndex=8) / [CA Employee Handbook](https://oracle.sharepoint.com/sites/policies-and-handbooks/SitePages/Canada-employee-handbook.aspx?pIndex=0&cIndex=-1)>[Working remotely](https://oracle.sharepoint.com/sites/policies-and-handbooks/SitePages/Canada-employee-handbook.aspx?pIndex=7&cIndex=5)
+
+
+# Why higher Roma Numbers:
+
+1. More data halls than earlier 
+	1. ```
+	   the previous report's query included 8 data halls:
+abl21.dha, abl21.dhe, abl21.dhd, abl21.dhc, abl22.dha, abl22.dhc, abl22.dhe, and abl22.dhb.
+
+The later report included those same eight plus abl21.dhb, making 9.
+	   ```
+2. How difference is splited 
+		![[file-20261123151642497.png]]
+
+3. How test based tickets increased:
+![[file-20261123151819764.png]]

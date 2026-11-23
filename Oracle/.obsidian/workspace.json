@@ -28,12 +28,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Daily Notes/2026-11-24.md",
+                "file": "Keep it Handy.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-11-24"
+              "title": "Keep it Handy"
             }
           },
           {
@@ -258,6 +258,10 @@
   },
   "active": "53bd6047b84107e5",
   "lastOpenFiles": [
+    "Attachments/file-20261123151819764.png",
+    "Attachments/file-20261123151814375.png",
+    "Attachments/file-20261123151642497.png",
+    "Daily Notes/2026-11-24.md",
     "TaskNotes/Tasks/2026/11/Roma executive dashboard is reporting inconsistent data, need to fix source.md",
     "TaskNotes/Tasks/2026/11/Document Sai's 11 meeting summary on confluence page.md",
     "TaskNotes/Tasks/2026/11/He needs more work, asked Himanshu to unlbock him by providing more context otherwise, Sai needs more work.md",
@@ -271,7 +275,6 @@
     "Keep it Handy.md",
     "Welcome.md",
     "TaskNotes/Views/calendar-default.base",
-    "Daily Notes/2026-11-24.md",
     "Knowledge Base/ROMA/ROMA.md",
     "TaskNotes/Tasks/2026/11/Review GoBig ownership of Jira tools and Tango runbooks.md",
     "TaskNotes/Tasks/2026/11/Arrange Tuesday Tango Manufacturing handover review with Jialin.md",
@@ -288,7 +291,6 @@
     "Daily Notes/Attachments/file-20261120083000327.png",
     "Daily Notes/Attachments/file-20261120082852861.png",
     "Daily Notes/Attachments/file-20261120080849894.png",
-    "Daily Notes/Attachments/file-20261120080454547.png",
     "Knowledge Base/Multi-node Repair Automation/Multi-node Repair Automation.md",
     "Knowledge Base/Multi-node Repair Automation",
     "TaskNotes/Tasks/2026/11/Confirm OpsHub backend separation and transition plan with Nikhil and Pratima.md",
@@ -298,8 +300,6 @@
     "Knowledge Base/Warminator/Warminator.md",
     "Knowledge Base/Knowledge Base.md",
     "Knowledge Base/Tango/Tango.md",
-    "Daily Notes/2026-11-17.md",
-    "Pasted image 20261118135044.png",
     "Daily Notes/Attachments",
     "Daily Notes",
     "Attachments",
