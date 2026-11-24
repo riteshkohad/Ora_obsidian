@@ -1,3 +1,6 @@
+# Script to get JIT permissions
+
+
 :welcome2:** Welcome North America New Hires!**  The #newhires-us channel is resource for **US** and **Canada** new hires to gain assistance while onboarding here at Oracle. Please take a moment to **review the **:pushpin:**pinned items** and :open_file_folder: **folders** in this channel, where you'll find direct links to resources that are most helpful to new hires.
 
 Need help? These support options, and other resources, are available to you:
@@ -50,3 +53,4 @@ The later report included those same eight plus abl21.dhb, making 9.
 
 3. How test based tickets increased:
 ![[file-20261123151819764.png]]
+
