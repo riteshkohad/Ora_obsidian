@@ -1,0 +1,3 @@
+- Schedule time to update your value prop
+- To update values in the evidence 
+- 
