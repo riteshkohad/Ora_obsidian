@@ -3,9 +3,9 @@ title: "Operations Hub and Dashboards"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-21"
-source_review_date: "2026-11-21"
-research_checkpoint: "KB-2026-11-21-01"
+modified: "2026-11-24"
+source_review_date: "2026-11-24"
+research_checkpoint: "KB-2026-11-24-01"
 source_html: "05-operations-dashboard.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "05-operations-dashboard.html"
 # Operations Hub and dashboards: delivery visibility
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 21, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 24, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 21, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 24, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and boundaries
 
@@ -54,17 +54,31 @@ ROMA delivery, post-handover, and network queues were present in dashboard compa
 
 ### Current data and separation boundaries
 
-Hajar reports E6 ingestion and Burninator bootstrapping started on November 20, but dashboard record freshness was not verified. The ROMA 22.3 stale-data issue has no confirmed resolution. The proposed Hub split retains a common frontend; its exact tenancy/data placement and migration acceptance remain under review.
+For ROMA, Redis is reported inside the backend pod; deployment resets the local cache and can temporarily corrupt the apparent rack-phase/repair distribution. A recovered display does not prove lifecycle refresh or CP counts reconciled. Beacon and Exec Services API have independent release targets in the same codebase. This build/release split is separate from the proposed backend-tenancy/data migration.
 
 ### Current project context
 
-**Reviewed November 21, 2026:** E6 ingestion/bootstrapping is now reported started. The Hub migration proposal keeps DevOps Portal as a common frontend over separate ROMA/GoBig/HPC backends and data. An initial Tango-to-OpsHub LSE pause test works, with final enablement pending. Fresh dashboard data and agreed CP metric sources remain unverified.
+**Reviewed November 24, 2026:** ROMA deployments reset Redis running inside the backend pod, temporarily distorting rack phases and repair views while caches rebuild. A sample dashboard recovered, but lifecycle refresh and CP counts still need validation. Beacon and Exec Services API now have independent build/release targets. LSE API scope produces continue-fallback responses for post-handover halls.
 
-[[#November 21, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 24, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 24, 2026: incremental update
+
+Review date: November 24. Events are from November 21–24. Meeting summaries and source-reported deployments/tests are attributed evidence, not independently repeated validation.
+
+**Cache topology explains a concrete failure mode.** Sreeram says ROMA Redis runs inside the backend pod, so deployments reset its local cache. During rebuild, rack phases/repair data may look incomplete or incorrect. He asks releasers to notify the operations channel before deployments. Pavan proposes removing the Redis artifact from the release list and says another Shepherd change reintroduced it. No completed infrastructure correction is shown. This is a ROMA deployment finding, not proof all GoBig cache instances share the same topology.
+
+**Reported recovery is narrower than data acceptance.** The November 23 meeting reports an incorrect all-management-ready rack distribution, then Pratima sees the view loading correctly. Lifecycle-repair refresh/source ages and a large CP created-ticket jump still need investigation. The summary is uncertain about the exact snapshot mechanism; use the Slack cache explanation rather than inventing a second RADIUS subsystem. Pratima is to confirm data and share the collection method with Roman/Sreeram/Darsh. No accepted KPI reconciliation is supplied.
+
+**Deployment lifecycle split is reported complete.** Gowtham separates Beacon (Telemetry Collection Engine) and Exec Services API from the monolith's build/release lifecycle while keeping all three in one codebase. CI publishes affected service image/chart artifacts; Shepherd uses dedicated targets, with independently selected versions. He reports both dedicated phases succeeded in Production Abilene with 12/12 replicas ready. The build/deploy-time samples are observations, not SLAs. See [[Knowledge Base/Beacon Telemetry Collection Engine/Beacon Telemetry Collection Engine|Beacon]] and [[Knowledge Base/Exec Services API/Exec Services API|Exec Services API]].
+
+**LSE and pipeline scope.** The LSE stop flow is reported live, but `/lse-alarms` returns invalid-hall 409s for post-handover lookups. All 96 sampled jobs reportedly chose continue; Iliass says conditional enrichment is not supported in the current policy. The Asgard summary also calls for platform-dependent pipeline-phase display. Backend-tenancy migration and fresh end-to-end data remain distinct acceptance items.
+
+**Sources:** [November 23: ROMA backend deployment resets local Redis cache](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795478764163039>); [November 23 dashboard and CP data review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh0AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 23: Beacon and Exec Services API independent releases](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795478073679019>); [November 22: LSE stop flow reported live](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795375166920589>); [November 23: LSE API 409s with continue fallback](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795473710495389>); [November 24: enrichment also runs for post-handover tickets](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795516862255159>); [November 23 Asgard standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwhxAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 21, 2026: incremental update
 

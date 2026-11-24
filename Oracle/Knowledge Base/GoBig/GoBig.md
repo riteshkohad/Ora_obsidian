@@ -3,9 +3,9 @@ title: "GoBig"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-21"
-source_review_date: "2026-11-21"
-research_checkpoint: "KB-2026-11-21-01"
+modified: "2026-11-24"
+source_review_date: "2026-11-24"
+research_checkpoint: "KB-2026-11-24-01"
 source_html: "10-gobig.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "10-gobig.html"
 # GoBig: delivery architecture and readiness dependencies
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 21, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 24, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 21, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 24, 2026. Feature descriptions do not imply Production readiness.
 
 ### Delivery objective
 
@@ -44,6 +44,8 @@ These are people identified in the reviewed sources. Contributor or contact stat
 | Tango, FRMS/C&C, Otter, Inventory and Burninator teams | Cross-team integration dependencies; a complete program RACI is not established. |
 | Ritesh Kohad | Named with Oleksii in the November 16 portfolio project row; standup and CP-status coordination described in the leadership AI summary. |
 
+**Organization update, November 23:** Mohamed Laharraf leads MADC automation and reports to Oleksii Korshenko. Hajar reports directly to Oleksii. Commercial repair execution moves to Safaa Aithagga's organization. This does not establish every project's service owner. [November 23 MADC repair and automation organization announcement](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWApwfAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
 ### Architecture map
 
 **Working integration model:** delivery/testing services generate results and repair needs; Repair V2/C&C orchestrates repair state and prerequisites; Tango performs assessment/automation; Otter handles human procedures; validation confirms repair outcome; Ticket Wizard and dashboards expose work and progress. This synthesis combines several source scenarios. A single authoritative end-to-end GoBig design was not available.
@@ -62,13 +64,31 @@ These are people identified in the reviewed sources. Contributor or contact stat
 
 ### Current project context
 
-**Reviewed November 21, 2026:** Hajar reports E6 ingestion started with Burninator bootstrapping at 10:27 a.m. PST on November 20. Yan Sun gives December 3 as VR batch-1 bootstrap readiness, not ingestion completion. Jira service-team integration has a runbook direction; handover routing PRs, removed GPU-burn coverage, metrics contracts and backend migration remain open.
+**Reviewed November 24, 2026:** GPU rack ingestion is now scheduled to begin December 3. Three GDY1 E6 racks completed bootstrap but still fail network readiness, with burn-in start unconfirmed. ORCA access and TANGO-813 each have source-reported progress, while inventory, validation, access and reporting gaps remain. Daily operations now use the dedicated handoff channel.
 
-[[#November 21, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 24, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 24, 2026: incremental update
+
+Review date: November 24. Events are from November 21–24. Meeting summaries and source-reported deployments/tests are attributed evidence, not independently repeated validation.
+
+**GPU schedule is now explicit.** Hajar's November 23 message schedules the first GPU rack ingestion batch to begin Thursday, December 3, 2026. This advances the earlier wording of bootstrap readiness to a current ingestion-start schedule; it remains a future schedule, not completed delivery.
+
+**Use rack-specific stage evidence.** The portfolio email says E6 bootstrap is complete and burn-in in progress, and labels readiness milestones Done. The more specific November 24 handoff says all three tracked GDY1 E6 racks completed bootstrap but Network_Readiness remains IN_PROGRESS; compute-to-frontend validation still fails and BURNINATOR start is unconfirmed. NMC-6770 tracks that gate. CHS reports DAC corrections done; two fiber replacements on one rack remain with LVV and a missing NMC device record is under investigation. These facts do not support calling all E6 burn-in complete or every milestone accepted. The portfolio also contains a November/December date inconsistency; use Hajar's explicit December 3 message for the current GPU schedule.
+
+**Lifecycle and repair paths progressed independently.** RMCS-40122's Ring1 rack was corrected from NETWORK to SERVER and advanced to INSTALLING/MANAGEMENT_READY, a fix for that rack rather than the full network-readiness problem. Two repairs initially blocked by FRMS SJC-to-Chicago Inventory connectivity reportedly progressed to waiting on Tango after connection recovery. ORCA's Otter access PR 266 is reported deployed in Production, with requester validation not yet recorded. Some IDC participants still report incomplete Repair V2 onboarding/access.
+
+**NVSwitch readiness remains case-specific.** TANGO-813 has a successful routing retest after removal of the ZHE16 override. A separate PS-rack null-BMC inventory issue now blocks endpoint resolution. A mock verifier changed a simulated-timeout test into a live-success path, so that result does not validate timeout recovery. PR 79 addresses empty-target semantics in ROMA reboot requests but lacks verified release/acceptance.
+
+**Operations and people.** Hajar designates `#gobig-ai2co-burninator-initial-handoff` for daily shifts/progress/issues; the existing ingestion-team channel remains for major updates and partner collaboration. This is the posted operating guidance, not a new organization-wide policy. Jialin's announcement names Mohamed Laharraf as MADC automation lead and separates commercial repair execution under Safaa Aithagga; exact project accountability still needs per-workstream assignment.
+
+**Tooling and reporting.** The Asgard summary reports production pod-alarm tickets needing context, platform-specific pipeline-phase UI work, manufacturing poller enabled and a multi-node runbook in validation. Transcribed E6 feature/region names are unclear and are not adopted as verified specifications. The monolith now has separately released Beacon and Exec Services API components. Cache reset/data-quality findings remain relevant to leadership reporting; source labels of Done do not close those gaps.
+
+**Sources:** [November 23 GPU ingestion schedule: December 3](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795461468796429>); [November 23 portfolio status excerpt received through email](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWApwyAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 24: three E6 racks still failing network readiness](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795516330123409>); [November 24 shift handoff: bootstrap complete, burn-in start unconfirmed](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795512929783009>); [November 23: RMCS-40122 rack classification corrected](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795485118411739>); [November 21: FRMS-Inventory connectivity recovered for two repairs](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795325800403399>); [November 23: Otter PR 266 reported deployed to Production](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795452410498849>); [November 22: IDC Repair V2 onboarding incomplete](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795420202454509>); [November 23: Tango device access/health-check retest succeeded](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795457334808589>); [November 24: PS rack null BMC address blocks endpoint resolution](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795522194128349>); [November 24: verifier confuses mock and real tool log names](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795514945806139>); [November 24: PR 79 accepts empty NVSwitch reboot target](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795508572196979>); [November 23 operational handoff channel guidance](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795460965930219>); [November 23 MADC repair and automation organization announcement](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWApwfAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 23 Asgard standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwhxAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 23: Beacon and Exec Services API independent releases](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795478073679019>).
 
 ### November 21, 2026: incremental update
 

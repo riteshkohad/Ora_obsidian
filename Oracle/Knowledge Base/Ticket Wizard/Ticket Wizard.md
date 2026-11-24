@@ -3,9 +3,9 @@ title: "Ticket Wizard"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-21"
-source_review_date: "2026-11-21"
-research_checkpoint: "KB-2026-11-21-01"
+modified: "2026-11-24"
+source_review_date: "2026-11-24"
+research_checkpoint: "KB-2026-11-24-01"
 source_html: "02-ticket-wizard.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "02-ticket-wizard.html"
 # Ticket Wizard: operator workflow and cloud integration
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 21, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 24, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 21, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 24, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and scope
 
@@ -60,13 +60,25 @@ The November 19 walkthrough describes pre-handover grouping by test name with Bu
 
 ### Current project context
 
-**Reviewed November 21, 2026:** The CP sync identifies Ticket Wizard created/resolved counts as an input needed by Roman's reporting team, with Darsh/Himanshu coordinating sources. The proposed backend tenancy split retains DevOps Portal as the shared frontend. No new agent-reliability, pairing or metrics-API acceptance is established.
+**Reviewed November 24, 2026:** Manufacturing Pareto views failed after V2 labels changed while the frontend still queried old labels; Pavan reports tickets showing after a fix. A separate MTM backend outage remains unclosed. ROMA backend cache resets can distort views during deployment; pairing and agent reliability still need their own acceptance.
 
-[[#November 21, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 24, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 24, 2026: incremental update
+
+Review date: November 24. Events are from November 21–24. Meeting summaries and source-reported deployments/tests are attributed evidence, not independently repeated validation.
+
+**Pareto V2 compatibility defect.** Sitangshu reports both L10/L11 factory Pareto views failing despite a paired local agent and connected factory checks. Pavan traces this to V2 tables/query changes and site-specific `IGS-l10-pareto`/`QFM-l10-pareto` labels while the frontend still queried `l10-pareto`. Older tickets retain older labels, and L11 coverage also needs checking. Pavan later reports OTS tickets appearing again. This is source-reported recovery, not validation of every old/new label and site combination.
+
+**MTM is a separate unresolved dependency.** Sitangshu then reports the MTM backend unavailable; Pavan points to the MTM team. The Pareto query fix does not close that issue, HUB-10208 keepalive or Tango pairing acceptance.
+
+**Current entry point and cache boundary.** The ingestion channel shares the GoBig Ticket Wizard link alongside Repair V2 and Otter. ROMA Redis/cache reset during backend deployment can temporarily distort rack-phase/repair data; that source explicitly identifies ROMA, so do not automatically apply it to every GoBig instance. The common DevOps Portal and independent service-release targets do not prove fresh data or full migration parity.
+
+**Sources:** [November 23: Pareto V2 label/query mismatch](<https://oracle.enterprise.slack.com/archives/C0C309HSL2W/p1795446336374619>); [November 23: OTS tickets showing again in Ticket Wizard](<https://oracle.enterprise.slack.com/archives/C0C309HSL2W/p1795448070101869>); [November 23: separate MTM backend still reported unavailable](<https://oracle.enterprise.slack.com/archives/C0C309HSL2W/p1795453086290889>); [November 23 operator entry points](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795426714797539>); [November 23: ROMA backend deployment resets local Redis cache](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795478764163039>); [November 23: Beacon and Exec Services API independent releases](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795478073679019>).
 
 ### November 21, 2026: incremental update
 

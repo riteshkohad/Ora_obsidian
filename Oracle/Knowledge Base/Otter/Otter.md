@@ -3,9 +3,9 @@ title: "Otter"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-21"
-source_review_date: "2026-11-21"
-research_checkpoint: "KB-2026-11-21-01"
+modified: "2026-11-24"
+source_review_date: "2026-11-24"
+research_checkpoint: "KB-2026-11-24-01"
 source_html: "04-otter.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "04-otter.html"
 # Otter: procedures, work orders, and human repair
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 21, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 24, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 21, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 24, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose
 
@@ -72,13 +72,25 @@ Ocean paging integration is reported tested with Otter, with routing/setup instr
 
 ### Current project context
 
-**Reviewed November 21, 2026:** CHSSW-929 tracks ORCA GetWorkOrder access with separate PreDev/Production deployment work. The proposed CT fallback mapping now distinguishes handover teams. A previously executed/canceled procedure explains why the reported order cannot change procedure; passing post-repair validation remains unconfirmed.
+**Reviewed November 24, 2026:** PR 266 for ORCA GetWorkOrder access is reported live in Otter Production, with requester validation still unrecorded. SCU procedure/runbook onboarding remains under discussion. GoBig's shared operator entry points are documented, but the full onsite repair and second-Tango-engagement flows remain unverified.
 
-[[#November 21, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 24, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 24, 2026: incremental update
+
+Review date: November 24. Events are from November 21–24. Meeting summaries and source-reported deployments/tests are attributed evidence, not independently repeated validation.
+
+**ORCA rollout now reported.** Weigang confirms PR 266 deployed to Production on November 23. Manvitha's preceding message says she will validate once it is live; no completed validation reply is present. CHSSW-929 therefore has reported deployment progress, not an established successful onsite repair workflow. PR 268 later receives an approval reaction, but its content and deployment are not established and it is not assumed equivalent to PR 266.
+
+**SCU is still a readiness question.** Zhicheng asks whether SCU has an Otter procedure and onboarded Tango runbooks. Mayank references Tony Sampige's email about runbooks and diagnostic-log access. No answer establishes registration, paging or completed SCU execution. Preserve the prior procedure/version, team, part-availability and terminal-event acceptance gaps.
+
+**Operator access remains independent.** The ingestion channel shares the Production Otter work-order entry point alongside Repair V2 and Ticket Wizard. Some IDC participants still lack Repair V2 onboarding/access. Portal availability and an API allowlist release do not substitute for authorized operator access or a passing full repair trace.
+
+**Sources:** [November 23: Otter PR 266 reported deployed to Production](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795452410498849>); [November 23: SCU Tango/Otter onboarding still being checked](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795476245378249>); [November 23 operator entry points](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795426714797539>); [November 22: IDC Repair V2 onboarding incomplete](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795420202454509>).
 
 ### November 21, 2026: incremental update
 

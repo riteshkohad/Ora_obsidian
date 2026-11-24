@@ -3,9 +3,9 @@ title: "Tango"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-21"
-source_review_date: "2026-11-21"
-research_checkpoint: "KB-2026-11-21-01"
+modified: "2026-11-24"
+source_review_date: "2026-11-24"
+research_checkpoint: "KB-2026-11-24-01"
 source_html: "01-tango.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "01-tango.html"
 # Tango: automated assessment and runbooks
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 21, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 24, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 21, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 24, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and scope
 
@@ -45,6 +45,8 @@ These are people identified in the reviewed sources. Contributor or contact stat
 | Saif Elislam Bettaoui; Hossam Chalabi | ROMA runbook investigation and implementation contributors. |
 | Taranjeet Singh; Arush Jaiswal | NVSwitch runbook and procedure integration contributors in November 16 discussions. |
 
+**Organization update, November 23:** Mohamed Laharraf leads MADC automation and reports to Oleksii Korshenko. Hajar reports directly to Oleksii. Commercial repair execution moves to Safaa Aithagga's organization. This does not establish every project's service owner. [November 23 MADC repair and automation organization announcement](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWApwfAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
 ### Platform and escalation boundaries
 
 The current ROMA migration applies to post-handover CPVTier1 traffic. Tomas is coordinating the staged move from RMC ABL to Tango Platform/ROMA v3, retaining temporary RMC fallback and a conditional repository transition. The GoBig/customer team is to own customer tools and runbooks, with Tango providing platform capability and transition support; detailed accountability is still being settled. The separate second-assessment work remains tracked in TANGO-981, BESA-31329 and CHSSW-884 with no verified deployed contract.
@@ -66,17 +68,35 @@ ROMA runbooks provide an existing automation base. Porting to GoBig requires new
 
 ### Current controls and routing dependencies
 
-TANGO-688 is reported deployed in Abilene, but its single-ticket operator test failed and Hridya is investigating. LSE pausing has a separate initial successful test, with Iliass's final changes/enablement still pending. The November 20 Jira review describes a pre-Otter-work-order service-ticket wait/resume pattern. Darsh must implement the GoBig runbook's bounded wait and fallback; this does not establish Otter second engagement or a final production contract.
+LSE stop is reported live in Abilene. Its OpsHub enrichment runs on post-handover tickets too, where invalid-hall responses use a continue fallback; full stop/unblock acceptance remains unverified. TANGO-688 still lacks a passing operator retest. TANGO-1040 shows a development tool profile does not suppress every inherited ingestion side effect. Service-team Jira waiting and Otter second engagement remain separate integration points.
 
 ### Current project context
 
-**Reviewed November 21, 2026:** The TANGO-688 operator test failed to release the hold. Initial LSE pausing works in a reported Abilene test, with final enablement pending. The Jira integration review describes a supported pre-work-order wait/resume pattern, but GoBig runbook timeout/fallback and customer-tool ownership still need implementation detail. ROMA v3 has a conditional rollout and repository transition plan.
+**Reviewed November 24, 2026:** TANGO-813 has a reported successful retest after ZHE routing configuration was corrected. LSE stop is reported live, but invalid-hall lookups continue through fallback. New gaps include null BMC inventory, mock-log verification, inherited manual-job policies, incomplete handback and an NVSwitch target-contract mismatch. TANGO-688 still has no passing retest.
 
-[[#November 21, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 24, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 24, 2026: incremental update
+
+Review date: November 24. Events are from November 21–24. Meeting summaries and source-reported deployments/tests are attributed evidence, not independently repeated validation.
+
+**TANGO-813 progressed to a passing reported case.** Mayank says the release completed Friday evening. Continued test failures were traced to a Kafka configuration overriding automatic routing with ZHE16. Pavel removed the override and Arush reported device access, health checks and successful job completion on November 23. This supersedes the prior deployment/retest gap for that case. Mayank distinguishes shared test-lab Kafka with different site NMC endpoints from Production's per-site Kafka/endpoints; this is a reported environment distinction, not proof every Production path is validated.
+
+**A new inventory block is separate.** On November 24, Arush reports `get_rack_power_inventory` returns NVSwitch BMC addresses for a QS rack but null BMC addresses for the PS rack. `nvswitch_inspect` resolves the endpoint by device serial and rejects the request as outside the allowlist before SSH. Missing upstream data versus response-construction loss is still being investigated. Do not treat the earlier routing fix as resolving this data gap.
+
+**Test validity and manual-job behavior.** The reported verifier uses filename substring matching and confused `mock_nvswitch_inspect` with the real tool. It required a live recheck, which passed and produced RESOLVED instead of exercising the simulated timeout. The requested fix is exact execution-record/tool matching; no fix is confirmed. Separately, TANGO-1040 tracks manually triggered jobs inheriting the original ingestion policy. An OTS ingestion hook posts an SSHFS-start comment even with a development tool profile. The source says that comment was not a live SSHFS tool action. A development profile therefore did not suppress that ingestion side effect in this case.
+
+**Runbook/queue gaps.** TANGO-1028 tracks tickets remaining in AITriage after unsuccessful remediation. NVSwitch reboot jobs also paused after a successful power cycle/health check because the runbook said omit `target` while the tool accepts an empty string. Repeating the power cycle was not permitted in those cases. PR 79 proposes treating an empty target as omitted; merge, deployment and retest remain unconfirmed.
+
+**LSE live, with scope limits.** Iliass reported the stop flow live on November 22. Mahesh later counted 192 HTTP 409 responses across 96 jobs for unregistered data halls; all those jobs reportedly chose continue and started. Iliass explains the API covers active pre-handover halls while enrichment also runs post-handover and lacks a conditional policy in the current setup. The fallback preserves normal processing; the sample is not evidence that every active-LSE stop/unblock path works. The separate TANGO-688 thread still contains the failed hold-release test and no passing retest.
+
+**Current work and ownership.** The ROMA summary reports agent-v13/bulk-ticket changes, an SSD-identity SOP needing Tier 2 review, and SSHFS/ILOM/reader-logic work. Platform contribution start still awaits Pratima's notice; the earlier conditional repository cutover is not marked complete. Jialin's organization email names Mohamed Laharraf as MADC automation lead reporting to Oleksii, with Hajar reporting directly to Oleksii. This is organizational leadership, not a transfer of Tango platform service ownership.
+
+**Sources:** [November 23: ZHE16 routing override removed](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795456010422749>); [November 23: Tango device access/health-check retest succeeded](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795457334808589>); [November 23: shared test-lab Kafka differs from Production](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795468133455759>); [November 24: PS rack null BMC address blocks endpoint resolution](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795522194128349>); [November 24: verifier confuses mock and real tool log names](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795514945806139>); [November 24: TANGO-1040 manual jobs inherit ingestion policy](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795523632344879>); [November 23: ingestion hook posts OTS comment outside tool profile](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795454446333419>); [November 23: TANGO-1028 tracks unsuccessful jobs left in AITriage](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795455835695439>); [November 21: runbook/tool target mismatch causes human pauses](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795299726206859>); [November 24: PR 79 accepts empty NVSwitch reboot target](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795508572196979>); [November 22: LSE stop flow reported live](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795375166920589>); [November 23: LSE API 409s with continue fallback](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795473710495389>); [November 24: enrichment also runs for post-handover tickets](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795516862255159>); [November 23 ROMA standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwhwAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 23 MADC repair and automation organization announcement](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWApwfAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 21, 2026: incremental update
 

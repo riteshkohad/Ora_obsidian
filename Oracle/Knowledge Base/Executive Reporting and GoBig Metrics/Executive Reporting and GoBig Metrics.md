@@ -3,9 +3,9 @@ title: "Executive Reporting and GoBig Metrics"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-21"
-source_review_date: "2026-11-21"
-research_checkpoint: "KB-2026-11-21-01"
+modified: "2026-11-24"
+source_review_date: "2026-11-24"
+research_checkpoint: "KB-2026-11-24-01"
 source_html: "13-executive-reporting.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "13-executive-reporting.html"
 # Executive Reporting and GoBig Metrics
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 21, 2026 | Sources: Zoom AI summaries, project emails and Slack. Direct recording and authoritative interface specifications remain unreviewed.
+> Working knowledge base | Source review: November 24, 2026 | Sources: Zoom AI summaries, project emails and Slack. Direct recording and authoritative interface specifications remain unreviewed.
 
 ## Project overview
 
-Based on Zoom AI summaries, project emails and Slack reviewed through November 21. The reporting design is under review following the November 18 cancellation. Recordings, API specifications and implementation were not reviewed.
+Based on Zoom AI summaries, project emails and Slack reviewed through November 24. The reporting design is under review following the November 18 cancellation. Recordings, API specifications and implementation were not reviewed.
 
 ### Purpose and scope
 
@@ -54,11 +54,23 @@ ROMA/Commercial provide the reporting pattern, but their OTS labels/component hi
 
 ### Current project context
 
-**Reviewed November 21, 2026:** The November 20 CP sync still needs dependable created/resolved Tango and Ticket Wizard counts for Roman's reporting work. E6 bootstrapping is reported started, and VR batch 1 has a December 3 bootstrap-readiness target. Metric populations, interfaces, dashboard freshness and final architecture remain unconfirmed.
+**Reviewed November 24, 2026:** The CP created-ticket jump and lifecycle-refresh ages remain under investigation. ROMA deployment resets local Redis and can temporarily distort rack-stage data. The portfolio Done status is not a substitute for rack-specific readiness or accepted metrics. Exec Services API independent release does not establish this reporting data contract.
 
-[[#November 21, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 24, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
+
+### November 24, 2026: incremental update
+
+Review date: November 24. Events are from November 21–24. Meeting summaries and source-reported deployments/tests are attributed evidence, not independently repeated validation.
+
+**Data anomaly needs reconciliation.** The November 23 dashboard review describes an incorrect all-management-ready rack distribution and then a display recovery. Lifecycle-repair/source refresh ages and a jump in weekly created-ticket counts remain open. Pratima is to verify the figures and share the collection method with Roman and backup contacts. No accepted corrected totals, denominator or root-cause analysis for the ticket jump is supplied.
+
+**Cache behavior affects interpretation.** Sreeram confirms ROMA Redis is local to the backend pod, with deployment resets causing temporary incomplete/wrong rack-phase and repair views during rebuild. Treat those windows as a freshness/coverage issue, not a real bulk lifecycle transition. This source is explicitly ROMA; GoBig cache topology must be checked separately.
+
+**Milestones and service names need boundaries.** Hajar now schedules GPU ingestion to begin December 3. Detailed GDY handoffs still show three E6 racks waiting on network readiness despite portfolio burn-in/Done statements. The portfolio also contains a contradictory November VR date. Do not publish those tracking labels as measured acceptance. Beacon and Exec Services API now release independently, but the announcement does not define this project's metrics API, report schema or pipeline readiness.
+
+**Sources:** [November 23 dashboard and CP data review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh0AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 23: ROMA backend deployment resets local Redis cache](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795478764163039>); [November 23 GPU ingestion schedule: December 3](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795461468796429>); [November 24: three E6 racks still failing network readiness](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795516330123409>); [November 23 portfolio status excerpt received through email](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWApwyAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 23: Beacon and Exec Services API independent releases](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795478073679019>).
 
 ### November 21, 2026: incremental update
 

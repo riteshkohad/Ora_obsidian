@@ -3,9 +3,9 @@ title: "Bootstrap Manager and L1 Rule Engine"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-21"
-source_review_date: "2026-11-21"
-research_checkpoint: "KB-2026-11-21-01"
+modified: "2026-11-24"
+source_review_date: "2026-11-24"
+research_checkpoint: "KB-2026-11-24-01"
 source_html: "12-bootstrap-l1.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "12-bootstrap-l1.html"
 # Bootstrap Manager and L1 rule engine
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 21, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 24, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 21, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 24, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose
 
@@ -60,13 +60,25 @@ L1 handles bounded recurring failures before more costly triage. Tango adds runb
 
 ### Current project context
 
-**Reviewed November 21, 2026:** E6 bootstrapping is reported active under the Burninator team. The workflow discussion separates energization, bootstrap, burn-in and handover. No new L1 remediation contract or global action limit is established.
+**Reviewed November 24, 2026:** The tracked E6 set completed bootstrap but remains gated on network readiness. A DCMS/L1 rack-classification mismatch was corrected for one Ring1 rack. This infrastructure-layout boundary is distinct from the L1 remediation-rule tier and does not define new global action limits.
 
-[[#November 21, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 24, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 24, 2026: incremental update
+
+Review date: November 24. Events are from November 21–24. Meeting summaries and source-reported deployments/tests are attributed evidence, not independently repeated validation.
+
+**A concrete stage gate is now documented.** Three GDY1 E6 racks completed bootstrap, but NMC network readiness remains IN_PROGRESS and BURNINATOR start is unconfirmed. Preserve bootstrap, management readiness, network readiness and burn-in as separate facts for these cases; no universal full state machine is inferred.
+
+**Layout/model contract matters.** The Ring1 issue arose because L1 layout indicated SERVER while naming-based DCMS model creation classified the gateway as NETWORK, selecting a different lifecycle path. Changing the model to SERVER restored INSTALLING/MANAGEMENT_READY for that rack. L1/Inventory classification in this discussion is a separate infrastructure integration from the L1 per-test remediation tier. The future-rack contract still needs joint review.
+
+**Launch date context.** Hajar now schedules GPU batch ingestion to begin December 3. That schedule does not verify L1 remediation coverage or a completed post-repair diagnostics/validation chain.
+
+**Sources:** [November 24 shift handoff: bootstrap complete, burn-in start unconfirmed](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795512929783009>); [November 24: three E6 racks still failing network readiness](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795516330123409>); [November 21: DCMS/L1 classification mismatch analysis](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795278840788239>); [November 23: RMCS-40122 rack classification corrected](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795485118411739>); [November 23 GPU ingestion schedule: December 3](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795461468796429>).
 
 ### November 21, 2026: incremental update
 

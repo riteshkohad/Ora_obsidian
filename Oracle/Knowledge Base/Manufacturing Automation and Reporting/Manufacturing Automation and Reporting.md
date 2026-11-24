@@ -3,9 +3,9 @@ title: "Manufacturing Automation and Reporting"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-21"
-source_review_date: "2026-11-21"
-research_checkpoint: "KB-2026-11-21-01"
+modified: "2026-11-24"
+source_review_date: "2026-11-24"
+research_checkpoint: "KB-2026-11-24-01"
 source_html: "11-manufacturing.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "11-manufacturing.html"
 # Manufacturing automation and reporting
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 21, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 24, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 21, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 24, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and scope
 
@@ -44,9 +44,11 @@ These are people identified in the reviewed sources. Contributor or contact stat
 | Sreeram Kollu | Vendor chassis-ID work and deployment verification reported in the November 20 standup. |
 | Pawan | Infrastructure contact named in a meeting summary; full name and formal ownership are unconfirmed. |
 
+**Organization update, November 23:** Mohamed Laharraf leads MADC automation and reports to Oleksii Korshenko. Hajar reports directly to Oleksii. Commercial repair execution moves to Safaa Aithagga's organization. This does not establish every project's service owner. [November 23 MADC repair and automation organization announcement](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWApwfAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
 ### Current reporting contribution
 
-Yamini Bommineni is preparing manufacturing runbook stabilization, paused-ticket backfill and a monitored handoff to Jialin's team. Himanshu coordinates the receiving team and Sai Krishna's assignments; Sreeram is verifying the vendor chassis-ID deployment. QUANTA CDU input and Jira OCI routing still have open dependencies. Completed handover and reporting correctness remain unverified.
+Yamini reports Production polling enabled and handoff documentation prepared. Recipient confirmation and acceptance remain open. QUANTA CDU columns/data are still missing from the described schema. Pavan reports correcting a Pareto V2 label/query compatibility issue; MTM availability and full site/level coverage are separate checks. Mohamed Laharraf now leads MADC automation organizationally, without an inferred change to this project's specific accountable owner.
 
 ### Process and architecture
 
@@ -62,13 +64,27 @@ Nine Touchstone runbooks reportedly received Jira-creation changes. Oracle Corp 
 
 ### Current project context
 
-**Reviewed November 21, 2026:** Yamini reports condensing runbooks to address a step cap, with PR merge, poller restart and two-day backfill still planned. Handover to Jialin's team is being prepared after testing. Jira-routing and QUANTA CDU data dependencies remain open; vendor chassis-ID deployment is being verified.
+**Reviewed November 24, 2026:** Yamini reports the manufacturing Production poller enabled and handoff documentation prepared, with recipient/meeting confirmation still open. Pareto V2 label compatibility is reported fixed in Ticket Wizard, while MTM and QUANTA CDU data remain dependencies. Organizational automation leadership changed, without proving project handoff acceptance.
 
-[[#November 21, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 24, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 24, 2026: incremental update
+
+Review date: November 24. Events are from November 21–24. Meeting summaries and source-reported deployments/tests are attributed evidence, not independently repeated validation.
+
+**Production processing progressed.** The November 23 standup says Yamini enabled the manufacturing poller in Production on the prior Friday and prepared a handoff document. The summary calls it “Polar”; this is treated as the poller discussed in prior meetings, with exact component identity unverified. Himanshu or Jialin's team still needs to confirm the recipient and meeting. No completed backlog reconciliation or accepted handover is established.
+
+**Pareto regression and recovery.** Factory L10/L11 Ticket Wizard views broke after Pareto V2 introduced site-specific labels/tables while the frontend used the old label filter. Pavan reports OTS tickets showing again. Preserve compatibility with old/new labels and verify both sites/levels; the thread does not demonstrate full coverage. A later MTM backend outage is separate and unclosed.
+
+**Reporting inputs remain incomplete.** QUANTA CDU columns are missing from the current data structure according to the standup; Pawan is following up and Yamini is to supply his full contact identity. Do not mark CDU reporting complete because some earlier input arrived. The 20-step discussion now mentions a Slack-workflow limitation, so no universal Tango runtime cap is established.
+
+**People and assignment.** Jialin's organization announcement names Mohamed Laharraf to lead MADC automation reporting to Oleksii; commercial repair execution moves to Safaa's organization. This is organizational scope, not proof that Jialin's team accepted this project. Sai Krishna is now described as working on GoBig pod-alarm tickets, requiring context from Darsh/Sreeram; exact ticket project prefixes and requirements remain unverified.
+
+**Sources:** [November 23 Asgard standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwhxAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 23: Pareto V2 label/query mismatch](<https://oracle.enterprise.slack.com/archives/C0C309HSL2W/p1795446336374619>); [November 23: OTS tickets showing again in Ticket Wizard](<https://oracle.enterprise.slack.com/archives/C0C309HSL2W/p1795448070101869>); [November 23: separate MTM backend still reported unavailable](<https://oracle.enterprise.slack.com/archives/C0C309HSL2W/p1795453086290889>); [November 23 MADC repair and automation organization announcement](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWApwfAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 21, 2026: incremental update
 

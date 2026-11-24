@@ -3,9 +3,9 @@ title: "DevOps Portal Migration"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-21"
-source_review_date: "2026-11-21"
-research_checkpoint: "KB-2026-11-21-01"
+modified: "2026-11-24"
+source_review_date: "2026-11-24"
+research_checkpoint: "KB-2026-11-24-01"
 source_html: "06-devops-portal-migration.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "06-devops-portal-migration.html"
 # DevOps Portal migration: access, parity, and cutover
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 21, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 24, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 21, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 24, 2026. Feature descriptions do not imply Production readiness.
 
 ### Project specification
 
@@ -56,13 +56,25 @@ The portal is the common operator entry point for delivery and repair tools. ROM
 
 ### Current project context
 
-**Reviewed November 21, 2026:** The Hub design-review invitation proposes separate ROMA/GoBig/HPC backends and supporting data with DevOps Portal remaining the shared frontend. Network/access, ownership and DB transition are still review items. E6 bootstrapping has started in source reports, but portal data freshness and cutover acceptance remain unconfirmed.
+**Reviewed November 24, 2026:** Beacon and Exec Services API now release independently from the monolith in the same codebase, with reported Abilene Production success. This differs from the proposed tenancy migration. ROMA cache resets and manufacturing Pareto/MTM issues show parity and data freshness still need separate checks.
 
-[[#November 21, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 24, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 24, 2026: incremental update
+
+Review date: November 24. Events are from November 21–24. Meeting summaries and source-reported deployments/tests are attributed evidence, not independently repeated validation.
+
+**Build/release separation is reported delivered.** Gowtham says Beacon and Exec Services API use their own CI image/chart builds and Shepherd targets while remaining in the monolith's codebase. A monolith-only change skips those artifacts; service-only releases update only the selected service. He reports both dedicated phases succeeded in Production Abilene with 12/12 replicas ready. The full catalog remaining visible in Shepherd is not evidence every artifact redeploys: target references determine the Terraform diff.
+
+**Do not confuse two migrations.** Independent release targets are distinct from the still-proposed ROMA/GoBig/HPC tenancy/data split. The ROMA standup reports dev ready, preproduction build underway and artifact deployment planned, with no completed final cutover. Pratima still needs to signal Platform-repository contribution start.
+
+**Parity remains workload-specific.** ROMA backend deployment resets local Redis and can temporarily distort dashboard data. Manufacturing Pareto V2 required a frontend label/query fix and is reported showing tickets again, while MTM remains separately unavailable. Preserve these acceptance distinctions rather than treating common portal navigation as complete functional migration.
+
+**Sources:** [November 23: Beacon and Exec Services API independent releases](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795478073679019>); [November 23 ROMA standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwhwAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 23: ROMA backend deployment resets local Redis cache](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795478764163039>); [November 23: Pareto V2 label/query mismatch](<https://oracle.enterprise.slack.com/archives/C0C309HSL2W/p1795446336374619>); [November 23: OTS tickets showing again in Ticket Wizard](<https://oracle.enterprise.slack.com/archives/C0C309HSL2W/p1795448070101869>); [November 23: separate MTM backend still reported unavailable](<https://oracle.enterprise.slack.com/archives/C0C309HSL2W/p1795453086290889>).
 
 ### November 21, 2026: incremental update
 

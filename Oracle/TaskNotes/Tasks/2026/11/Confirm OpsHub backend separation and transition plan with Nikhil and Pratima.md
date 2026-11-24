@@ -30,3 +30,7 @@ sourceDailyNote: "[[Daily Notes/2026-11-19]]"
 <!-- chatgpt-review-2026-11-22 -->
 - November 20: Nikhil and Pratima own dev/pre-prod setup, database migration planning and a milestone tracker. Ingestion was unconfirmed. Himanshu separately described tenancy/code separation in Asgard; reconcile the designs and architecture-review outcome rather than assume approval.
 - Source: [November 20 Zoom summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwOAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
+
+<!-- chatgpt-review-2026-11-24 -->
+- November 23: Nikhil reported dev ready and pre-prod work in progress; deployment completion unverified. Pratima owns the milestone tracker and adding ETA values. Reuse this existing architecture/transition review; no new production approval inferred.
+- Source: [November 23 Zoom summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwhwAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)

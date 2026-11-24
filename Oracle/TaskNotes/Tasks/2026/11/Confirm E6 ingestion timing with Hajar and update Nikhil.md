@@ -1,10 +1,10 @@
 ---
 title: Confirm E6 ingestion timing with Hajar and update Nikhil
-status: open
+status: done
 priority: normal
 scheduled: 2026-11-23
 dateCreated: 2026-11-22T16:29:57.480336+00:00
-dateModified: 2026-11-23T06:44:08.685-08:00
+dateModified: 2026-11-24T07:20:36.024-08:00
 tags:
   - task
   - chatgpt
@@ -17,6 +17,7 @@ createdBy: ChatGPT
 sourceMeetingDate: 2026-11-20
 sourceDailyNote: "[[Daily Notes/2026-11-20]]"
 sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwOAAA%3D&exvsurl=1&viewmodel=ReadMessageItem
+completedDate: 2026-11-24
 ---
 
 - Owner: Ritesh Kohad

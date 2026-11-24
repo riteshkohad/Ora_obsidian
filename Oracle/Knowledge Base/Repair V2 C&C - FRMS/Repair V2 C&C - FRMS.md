@@ -3,9 +3,9 @@ title: "Repair V2 C&C - FRMS"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-21"
-source_review_date: "2026-11-21"
-research_checkpoint: "KB-2026-11-21-01"
+modified: "2026-11-24"
+source_review_date: "2026-11-24"
+research_checkpoint: "KB-2026-11-24-01"
 source_html: "03-repair-v2-cnc.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "03-repair-v2-cnc.html"
 # Repair V2 C&C / FRMS: repair lifecycle orchestration
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 21, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 24, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 21, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 24, 2026. Feature descriptions do not imply Production readiness.
 
 ### Identity and responsibility
 
@@ -76,13 +76,27 @@ The November 19 C&C clarification confirms `PRE_REPAIR_DIAGNOSTICS` in the revie
 
 ### Current project context
 
-**Reviewed November 21, 2026:** The Jira review describes Tango-held service-team investigation before Otter work-order creation. The CT triage routing PR now separates pre/post-handover teams, but merge/retest is unconfirmed. ORCA GetWorkOrder access is tracked in CHSSW-929. New FRMS application/infrastructure approval requests do not establish deployment.
+**Reviewed November 24, 2026:** ORCA's Otter access PR 266 is reported deployed to Production. Two FRMS SJC repairs progressed after Inventory connectivity recovery, while further egress/monitoring changes are still approval requests. GDY network readiness and rack classification exposed separate cross-service gates. SCU procedure/runbook onboarding and IDC access remain incomplete.
 
-[[#November 21, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 24, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 24, 2026: incremental update
+
+Review date: November 24. Events are from November 21–24. Meeting summaries and source-reported deployments/tests are attributed evidence, not independently repeated validation.
+
+**ORCA access advanced.** Weigang reports PR 266 deployed to Otter Production on November 23, following the PreDev/Production rollout discussion in CHSSW-929. Manvitha planned validation after rollout; no resulting Production acceptance is shown. A later PR 268 approval request is separate and its purpose/deployment are unreviewed. Do not count an approval reaction as proof the onsite workflow completed.
+
+**Inventory network dependency.** Charlotte reports two GDY repairs blocked because FRMS SJC lacked an outbound path to Chicago Inventory. She later reports connection recovery and repairs waiting for Tango. This is progress for those two cases, not all regions. Emails separately request CHANGE-5288010 Inventory HTTPS egress and CHANGE-5289550 scoped Kafka health-identity DESCRIBE ACLs for backlog monitoring. They are peer-approval requests, not independent proof of rollout.
+
+**Classification and readiness gates.** RMCS-40122's Ring1 rack progressed after its model classification changed from NETWORK to SERVER, restoring INSTALLING/MANAGEMENT_READY. NMC-6770 still tracks three other rack readiness paths with compute-to-frontend/cabling/record issues. These should not be collapsed into a C&C failure or a completed repair-validation chain.
+
+**Coverage and access.** SCU's Otter procedure/Tango runbook onboarding is still being queried; Mayank points to Tony Sampige's email, but no completed onboarding is shown. IDC participants report incomplete Repair V2 onboarding and access, with another team requested to help create/inspect repairs. The portfolio email's Done milestones coexist with specific unresolved integration tests and should be kept as reported project tracking status.
+
+**Sources:** [November 23: Otter PR 266 reported deployed to Production](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795452410498849>); [November 21: FRMS SJC outbound Inventory path missing](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795305302250279>); [November 21: FRMS-Inventory connectivity recovered for two repairs](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795325800403399>); [November 23 Inventory HTTPS egress peer-approval request](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAQRv5SAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAux9AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 23 Kafka health-identity ACL peer-approval request](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAQRv5SAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAux%2FAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 23: RMCS-40122 rack classification corrected](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795485118411739>); [November 24: three E6 racks still failing network readiness](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795516330123409>); [November 23: SCU Tango/Otter onboarding still being checked](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795476245378249>); [November 22: IDC Repair V2 onboarding incomplete](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795420202454509>); [November 23 portfolio status excerpt received through email](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWApwyAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 21, 2026: incremental update
 

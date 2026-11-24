@@ -64,8 +64,7 @@
               "title": "Sai Krishna Kuncha"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -270,10 +269,17 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "abdbaad22d11039b",
+  "active": "36fc4bb07d990a68",
   "lastOpenFiles": [
-    "Keep it Handy.md",
+    "Knowledge Base/Exec Services API/Exec Services API.md",
+    "Knowledge Base/Exec Services API",
+    "Knowledge Base/Beacon Telemetry Collection Engine/Beacon Telemetry Collection Engine.md",
+    "Knowledge Base/Beacon Telemetry Collection Engine",
+    "TaskNotes/Tasks/2026/11/Confirm approved Codex access to reporting data with Pratima.md",
+    "TaskNotes/Tasks/2026/11/Coordinate Mohammed and Saif inclusion in Asgard meetings.md",
+    "Daily Notes/2026-11-23.md",
     "Daily Notes/2026-11-24.md",
+    "Keep it Handy.md",
     "TaskNotes/Views/calendar-default.base",
     "Daily Notes/Attachments/file-20261123173159515.png",
     "TaskNotes/Tasks/2026/11/We are migrating Tango RMC to Tango Platform (PHX), Once migration is completed, send an email to the Team.md",
@@ -309,13 +315,7 @@
     "Knowledge Base/Multi-node Repair Automation",
     "TaskNotes/Tasks/2026/11/Confirm OpsHub backend separation and transition plan with Nikhil and Pratima.md",
     "Knowledge Base/Bootstrap Manager and L1 Rule Engine/Bootstrap Manager and L1 Rule Engine.md",
-    "Knowledge Base/Burninator/Burninator.md",
-    "Knowledge Base/DevOps Portal Migration/DevOps Portal Migration.md",
-    "Knowledge Base/Warminator/Warminator.md",
-    "Knowledge Base/Knowledge Base.md",
     "Daily Notes/Attachments",
-    "Daily Notes",
-    "Attachments",
-    "Knowledge Base/knowledge-base-checkpoint.json"
+    "Daily Notes"
   ]
 }

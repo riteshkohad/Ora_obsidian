@@ -3,9 +3,9 @@ title: "Burninator"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-21"
-source_review_date: "2026-11-21"
-research_checkpoint: "KB-2026-11-21-01"
+modified: "2026-11-24"
+source_review_date: "2026-11-24"
+research_checkpoint: "KB-2026-11-24-01"
 source_html: "07-burninator.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "07-burninator.html"
 # Burninator: delivery testing and validation integration
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 21, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 24, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 21, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 24, 2026. Feature descriptions do not imply Production readiness.
 
 ### Evidence-limited integration overview
 
@@ -56,13 +56,25 @@ The November 19 walkthrough associates pre-handover Ticket Wizard grouping with 
 
 ### Current project context
 
-**Reviewed November 21, 2026:** Hajar reports Burninator handling E6 bootstrapping after ingestion began. The service-team Jira review describes a Tango wait/resume route for Burninator investigation, with manual-triage availability and GoBig runbook timeout/fallback still needing verification.
+**Reviewed November 24, 2026:** Three tracked GDY1 E6 racks completed bootstrap but still await network readiness before BURNINATOR start. Cabling/fiber/device-record issues remain. The Ring1 classification fix restored a lifecycle substate for one rack. GPU ingestion is scheduled for December 3; these stages must remain separate.
 
-[[#November 21, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 24, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 24, 2026: incremental update
+
+Review date: November 24. Events are from November 21–24. Meeting summaries and source-reported deployments/tests are attributed evidence, not independently repeated validation.
+
+**Bootstrap is complete for the tracked set; burn-in start is not confirmed.** The latest November 24 handoff reports three GDY1 E6 racks through bootstrap but Network_Readiness still IN_PROGRESS, with compute-to-frontend validation failing. NMC-6770 tracks advancement to NETWORK_READY to trigger BURNINATOR. CHS reports DAC corrections complete, LVV still owns two fiber replacements, and NMC is investigating readiness and a missing device record. No successful burn-in start for the three is shown.
+
+**Separate lifecycle classification defect.** A Ring1 model was incorrectly NETWORK although its L1 layout intended SERVER. Dhiraj reports correcting the stored model to SERVER and seeing INSTALLING/MANAGEMENT_READY. That is a case-specific RMCS-40122 recovery, not proof all future naming/classification contracts are fixed or network readiness passed.
+
+**Resolve source granularity.** The portfolio excerpt says E6 burn-in in progress, while the detailed handoff describes these three waiting. Keep broad program status separate from named rack acceptance. Hajar's current GPU batch ingestion date is December 3. Daily operational handoffs belong in the dedicated Burninator/AI2CO handoff channel; major project updates remain in the original ingestion channel.
+
+**Sources:** [November 24 shift handoff: bootstrap complete, burn-in start unconfirmed](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795512929783009>); [November 24: three E6 racks still failing network readiness](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795516330123409>); [November 21: DCMS/L1 classification mismatch analysis](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795278840788239>); [November 23: RMCS-40122 rack classification corrected](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795485118411739>); [November 23 portfolio status excerpt received through email](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEMAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWApwyAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 23 GPU ingestion schedule: December 3](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795461468796429>); [November 23 operational handoff channel guidance](<https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795460965930219>).
 
 ### November 21, 2026: incremental update
 
