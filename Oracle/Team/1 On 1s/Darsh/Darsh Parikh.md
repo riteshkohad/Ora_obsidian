@@ -1,3 +1,6 @@
 - Schedule time to update your value prop
 - To update values in the evidence 
 - Most important, submit PERM documents 
+- Plan to get Nikhil on call, let him start shadowing 
+- Roma to finish by 13 Dec
+	- Gave dates to Darsh
