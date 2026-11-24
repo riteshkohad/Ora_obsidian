@@ -1,10 +1,10 @@
 ---
 title: Resolve LVV portal access requirements
-status: open
+status: done
 priority: normal
 scheduled: 2026-11-23
 dateCreated: 2026-11-22T16:29:57.480336+00:00
-dateModified: 2026-11-23T06:45:56.350-08:00
+dateModified: 2026-11-23T17:24:05.046-08:00
 tags:
   - task
   - chatgpt
@@ -17,6 +17,7 @@ createdBy: ChatGPT
 sourceMeetingDate: 2026-11-20
 sourceDailyNote: "[[Daily Notes/2026-11-20]]"
 sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwPAAA%3D&exvsurl=1&viewmodel=ReadMessageItem
+completedDate: 2026-11-23
 ---
 
 - Owner: Ritesh Kohad
