@@ -1,3 +1,3 @@
 - Schedule time to update your value prop
 - To update values in the evidence 
-- 
+- Most important, submit PERM documents 
