@@ -1,20 +1,21 @@
 ---
-title: "Review Roma bounce-rate dashboard with Meryem"
-status: "open"
-priority: "by-chatgpt"
-scheduled: "2026-11-25"
-dateCreated: "2026-11-25T15:07:27.105699+00:00"
-dateModified: "2026-11-25T15:07:27.105699+00:00"
-id: "102d2fed-3a13-407a-b80f-b86dc8f14592"
-createdBy: "ChatGPT"
-sourceMeetingDate: "2026-11-24"
+title: Review Roma bounce-rate dashboard with Meryem
+status: open
+priority: normal
+scheduled: 2026-11-25
+dateCreated: 2026-11-25T15:07:27.105699+00:00
+dateModified: 2026-11-25T13:53:33.857-08:00
+id: 102d2fed-3a13-407a-b80f-b86dc8f14592
+createdBy: ChatGPT
+sourceMeetingDate: 2026-11-24
 sourceDailyNote: "[[Daily Notes/2026-11-24]]"
-sourceLink: "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh1AAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh1AAA%3D&exvsurl=1&viewmodel=ReadMessageItem
 tags:
   - task
   - chatgpt
 contexts:
   - GoBig
+due: 2026-11-30
 ---
 
 - Owner: Ritesh Kohad

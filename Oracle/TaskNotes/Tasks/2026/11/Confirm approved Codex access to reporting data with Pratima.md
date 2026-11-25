@@ -1,10 +1,10 @@
 ---
 title: Confirm approved Codex access to reporting data with Pratima
-status: open
+status: done
 priority: normal
 scheduled: 2026-11-24
 dateCreated: 2026-11-24T15:21:38.498497+00:00
-dateModified: 2026-11-24T07:48:41.130-08:00
+dateModified: 2026-11-25T13:51:05.753-08:00
 tags:
   - task
   - chatgpt
@@ -17,6 +17,7 @@ createdBy: ChatGPT
 sourceMeetingDate: 2026-11-23
 sourceDailyNote: "[[Daily Notes/2026-11-23]]"
 sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh0AAA%3D&exvsurl=1&viewmodel=ReadMessageItem
+completedDate: 2026-11-25
 ---
 
 - Owner: Ritesh Kohad

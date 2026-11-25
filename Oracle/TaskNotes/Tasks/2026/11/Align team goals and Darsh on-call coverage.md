@@ -1,20 +1,21 @@
 ---
-title: "Align team goals and Darsh on-call coverage"
-status: "open"
-priority: "by-chatgpt"
-scheduled: "2026-11-25"
-dateCreated: "2026-11-25T15:07:27.105699+00:00"
-dateModified: "2026-11-25T15:07:27.105699+00:00"
-id: "87ede498-9aad-415f-9b23-3071daae5c74"
-createdBy: "ChatGPT"
-sourceMeetingDate: "2026-11-24"
+title: Align team goals and Darsh on-call coverage
+status: open
+priority: normal
+scheduled: 2026-11-25
+dateCreated: 2026-11-25T15:07:27.105699+00:00
+dateModified: 2026-11-25T13:52:51.066-08:00
+id: 87ede498-9aad-415f-9b23-3071daae5c74
+createdBy: ChatGPT
+sourceMeetingDate: 2026-11-24
 sourceDailyNote: "[[Daily Notes/2026-11-24]]"
-sourceLink: "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh2AAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh2AAA%3D&exvsurl=1&viewmodel=ReadMessageItem
 tags:
   - task
   - chatgpt
 contexts:
   - GoBig
+due: 2026-11-30
 ---
 
 - Owner: Ritesh Kohad
