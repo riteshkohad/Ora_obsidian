@@ -9,3 +9,6 @@ tags:
 id: e6117a1d-acef-4cc6-9e54-a0c04017712a
 ---
 
+<!-- chatgpt-review-2026-11-25 -->
+- November 24: Darsh and Ritesh should sync with Himanshu offline about epic story priorities. Darsh owns reporting documentation, Otter story and Roman/API sync. Preserve existing user priority and review date.
+- Source: [November 24 Zoom summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh3AAA%3D&exvsurl=1&viewmodel=ReadMessageItem)

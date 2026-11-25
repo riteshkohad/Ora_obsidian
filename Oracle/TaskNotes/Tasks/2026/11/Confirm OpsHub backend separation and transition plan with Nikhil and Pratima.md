@@ -34,3 +34,7 @@ sourceDailyNote: "[[Daily Notes/2026-11-19]]"
 <!-- chatgpt-review-2026-11-24 -->
 - November 23: Nikhil reported dev ready and pre-prod work in progress; deployment completion unverified. Pratima owns the milestone tracker and adding ETA values. Reuse this existing architecture/transition review; no new production approval inferred.
 - Source: [November 23 Zoom summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwhwAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
+
+<!-- chatgpt-review-2026-11-25 -->
+- November 24: schedule architecture/stabilization sessions with Nikhil; he owns sharing updated diagrams and roadmap. Dev/pre-prod setup reported ready, integration/testing and production planning remain. Reuse this review; no production readiness inferred.
+- Source: [November 24 Zoom summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh5AAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
