@@ -54,3 +54,19 @@ The later report included those same eight plus abl21.dhb, making 9.
 3. How test based tickets increased:
 ![[file-20261123151819764.png]]
 
+## To create a work order in Burninator OPs
+```
+burninatorOps --env AGA10 \
+  --auth security_token --profile <profile> \
+  workflow trigger \
+  --rack_serial 2629QJ800B \
+  --device_serials 2628QJ1005 \
+  --kind BOOTSTRAP \
+  --bypass_repair \
+  --test_types scu_prov_verarubin \
+  --inject_failure \
+  --failure_test_name test_scu_prov_verarubin \
+  --failure_message "SCU failure validation" \
+  --failure_error_code SCU_INITIAL_AUX_RESET_START_FAILED
+```
+

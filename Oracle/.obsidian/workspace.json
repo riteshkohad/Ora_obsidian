@@ -42,12 +42,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Daily Notes/2026-11-25.md",
+                "file": "Keep it Handy.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-11-25"
+              "title": "Keep it Handy"
             }
           }
         ],
@@ -258,8 +258,8 @@
   },
   "active": "abdbaad22d11039b",
   "lastOpenFiles": [
-    "TaskNotes/Views/calendar-default.base",
     "Daily Notes/2026-11-25.md",
+    "TaskNotes/Views/calendar-default.base",
     "TaskNotes/Tasks/2026/11/Ask Darsh to create features and tasks and give it to the MDAC team.md",
     "TaskNotes/Tasks/2026/11/Saif to add Confluence page to the story.md",
     "TaskNotes/Tasks/2026/11/Let Nikhil split Features in tasks so that it can be given to the MDAC team-2.md",
