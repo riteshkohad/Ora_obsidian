@@ -42,16 +42,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Keep it Handy.md",
+                "file": "Daily Notes/2026-11-25.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Keep it Handy"
+              "title": "2026-11-25"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -256,8 +255,10 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "abdbaad22d11039b",
+  "active": "36fc4bb07d990a68",
   "lastOpenFiles": [
+    "Daily Notes/2026-11-25.md",
+    "Keep it Handy.md",
     "TaskNotes/Tasks/2026/11/Align team goals and Darsh on-call coverage.md",
     "TaskNotes/Tasks/2026/11/Review Roma bounce-rate dashboard with Meryem.md",
     "Daily Notes/2026-11-24.md",
@@ -279,7 +280,6 @@
     "Knowledge Base/Beacon Telemetry Collection Engine",
     "TaskNotes/Tasks/2026/11/Confirm approved Codex access to reporting data with Pratima.md",
     "TaskNotes/Tasks/2026/11/Coordinate Mohammed and Saif inclusion in Asgard meetings.md",
-    "Keep it Handy.md",
     "Daily Notes/Attachments/file-20261123173159515.png",
     "TaskNotes/Tasks/2026/11/We are migrating Tango RMC to Tango Platform (PHX), Once migration is completed, send an email to the Team.md",
     "Attachments/file-20261123151819764.png",
@@ -295,7 +295,6 @@
     "Daily Notes/2026-11-18.md",
     "Daily Notes/2026-11-19.md",
     "Welcome.md",
-    "Knowledge Base/ROMA/ROMA.md",
     "Attachments/file-20261121112925855.png",
     "Attachments/file-20261121111658951.png",
     "Attachments/file-20261121111353813.png",
