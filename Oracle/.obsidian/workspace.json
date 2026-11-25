@@ -50,7 +50,8 @@
               "title": "2026-11-25"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -255,8 +256,10 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "36fc4bb07d990a68",
+  "active": "abdbaad22d11039b",
   "lastOpenFiles": [
+    "TaskNotes/Tasks/2026/11/Asked Sreeram to followup on Tango Platform migration while Pratima is OOO.md",
+    "TaskNotes/Views/calendar-default.base",
     "Daily Notes/2026-11-25.md",
     "Keep it Handy.md",
     "TaskNotes/Tasks/2026/11/Align team goals and Darsh on-call coverage.md",
@@ -273,7 +276,6 @@
     "TaskNotes/Tasks/2026/11/Update summary to the confluence 📅.md",
     "Daily Notes/2026-11-23.md",
     "Team/1 On 1s/Darsh",
-    "TaskNotes/Views/calendar-default.base",
     "Knowledge Base/Exec Services API/Exec Services API.md",
     "Knowledge Base/Exec Services API",
     "Knowledge Base/Beacon Telemetry Collection Engine/Beacon Telemetry Collection Engine.md",
@@ -294,7 +296,6 @@
     "Team",
     "Daily Notes/2026-11-18.md",
     "Daily Notes/2026-11-19.md",
-    "Welcome.md",
     "Attachments/file-20261121112925855.png",
     "Attachments/file-20261121111658951.png",
     "Attachments/file-20261121111353813.png",
