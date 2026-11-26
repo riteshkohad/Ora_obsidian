@@ -3,9 +3,9 @@ title: "DevOps Portal Migration"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-24"
-source_review_date: "2026-11-24"
-research_checkpoint: "KB-2026-11-24-01"
+modified: "2026-11-26"
+source_review_date: "2026-11-26"
+research_checkpoint: "KB-2026-11-26-01"
 source_html: "06-devops-portal-migration.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "06-devops-portal-migration.html"
 # DevOps Portal migration: access, parity, and cutover
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 24, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 26, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 24, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 26, 2026. Feature descriptions do not imply Production readiness.
 
 ### Project specification
 
@@ -56,13 +56,25 @@ The portal is the common operator entry point for delivery and repair tools. ROM
 
 ### Current project context
 
-**Reviewed November 24, 2026:** Beacon and Exec Services API now release independently from the monolith in the same codebase, with reported Abilene Production success. This differs from the proposed tenancy migration. ROMA cache resets and manufacturing Pareto/MTM issues show parity and data freshness still need separate checks.
+**Reviewed November 26, 2026:** Dev and preproduction setup are reported complete, but architectural integration/testing and Production migration remain open. The standup proposes separating Ticket Wizard, dashboard, Redis and common-service pods. GoBig backend CI triggers are unreliable in a reported PR; no root cause or completed cutover is confirmed.
 
-[[#November 24, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 26, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 26, 2026: incremental update
+
+Review date: November 26. Events are from November 24–26. Source-reported tests, releases and meeting plans were not independently repeated. The reporting-document version is identified separately.
+
+**Infrastructure progress is narrower than cutover.** Nikhil reports dev/preproduction setup complete, with architectural changes still to integrate and test, stories to close and Production preparation remaining. The new GoBig backend repository/PR is referenced in the CI thread; its contents were not reviewed. Do not count environment setup as validated data migration or operator parity.
+
+**Service/cache design remains proposed.** The November 24 summary discusses separate Ticket Wizard backend, dashboard backend, Redis and common services for logging/authentication, plus near-term cache preservation. It also mentions a December 18/19 dashboard handover/removal horizon, but exact component scope and approval are unclear. This does not establish a committed portal shutdown, retention policy or deployed four-pod topology.
+
+**CI trigger issue.** Nikhil says commits to GoBig backend PR 3 are not starting builds. Pavan saw a similar case where another commit triggered a build. No confirmed underlying cause or durable correction is shown. Independent Beacon/Exec API targets from the prior update remain a different delivered release-lifecycle change.
+
+**Sources:** [November 24 ROMA standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh1AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 24 Asgard/GoBig standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh3AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 24: GoBig backend commits not triggering CI](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795539719113709>); [November 24: new commit triggered a build in another case](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795540405571119>).
 
 ### November 24, 2026: incremental update
 

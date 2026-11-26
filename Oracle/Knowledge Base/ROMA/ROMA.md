@@ -3,9 +3,9 @@ title: "ROMA"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-24"
-source_review_date: "2026-11-24"
-research_checkpoint: "KB-2026-11-24-01"
+modified: "2026-11-26"
+source_review_date: "2026-11-26"
+research_checkpoint: "KB-2026-11-26-01"
 source_html: "09-roma.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "09-roma.html"
 # ROMA: delivery and post-handover project map
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 24, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 26, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 24, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 26, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and scope
 
@@ -80,13 +80,25 @@ This is an integration map assembled from operational discussions, not a stateme
 
 ### Current project context
 
-**Reviewed November 24, 2026:** LSE stop is reported live, with post-handover lookup fallback behavior now observed. Manual test jobs can inherit ingestion comments under TANGO-1040. Platform/repository cutover is still awaiting a team go-ahead. NVSwitch reboot target semantics, SSD-identity SOP review, queue handback and dashboard cache/data issues remain open.
+**Reviewed November 26, 2026:** Dev/preproduction setup is reported complete, while architectural integration, Production migration and the Platform repository go-ahead remain unconfirmed. ILOM-before-SSHFS checks and signature/identity investigations continue. Hold-release and context-aware PHX dates are being requested; reported cache and bounce metrics still need acceptance.
 
-[[#November 24, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 26, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 26, 2026: incremental update
+
+Review date: November 26. Events are from November 24–26. Source-reported tests, releases and meeting plans were not independently repeated. The reporting-document version is identified separately.
+
+**Migration progress has not closed acceptance.** Nikhil reports dev/preproduction setup complete and plans another architectural-integration test before closing stories and preparing Production. Hajar's November 26 status request still asks what remains in TANGO-508 after a reported roughly 90% ticket-flow snapshot. No authoritative repository green signal or full cutover is supplied. The percentage is a reported snapshot, not measured completion across tools and fallback paths.
+
+**Runbooks and root-cause work.** Hossam reports backend HCA and NVMe SOP updates. Meryem is implementing an ILOM access check before SSHFS to avoid unnecessary handbacks. Her job-based bounce analysis differs from a dashboard showing zero; no accepted program rate is adopted from the summary's small sample. Saif tracks RMCS-40117 for signatures changing from link-flap to physical-ops after CT replacement, plus ILOM login and stale GNMI checks. Those investigations do not establish a general remediation or data-refresh fix.
+
+**Controls and dashboard dependencies.** Hajar requests PHX dates for TANGO-688 and context-aware matching. The reread Abilene hold-release thread still has its failed operator test and no passing update. Conditional enrichment has TANGO-1042 but no deployment confirmation. Cache-preservation work and the discussed December dashboard transition are pending rather than completed data-quality corrections.
+
+**Sources:** [November 24 ROMA standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh1AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 26: PHX deployment and migration completion status requested](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795699331140969>); [November 24: TANGO-1042 conditional enrichment requested](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795539244562309>); [November 24 Asgard/GoBig standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh3AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 24, 2026: incremental update
 

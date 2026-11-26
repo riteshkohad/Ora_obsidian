@@ -3,9 +3,9 @@ title: "Manufacturing Automation and Reporting"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-24"
-source_review_date: "2026-11-24"
-research_checkpoint: "KB-2026-11-24-01"
+modified: "2026-11-26"
+source_review_date: "2026-11-26"
+research_checkpoint: "KB-2026-11-26-01"
 source_html: "11-manufacturing.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "11-manufacturing.html"
 # Manufacturing automation and reporting
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 24, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 26, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 24, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 26, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and scope
 
@@ -48,7 +48,7 @@ These are people identified in the reviewed sources. Contributor or contact stat
 
 ### Current reporting contribution
 
-Yamini reports Production polling enabled and handoff documentation prepared. Recipient confirmation and acceptance remain open. QUANTA CDU columns/data are still missing from the described schema. Pavan reports correcting a Pareto V2 label/query compatibility issue; MTM availability and full site/level coverage are separate checks. Mohamed Laharraf now leads MADC automation organizationally, without an inferred change to this project's specific accountable owner.
+Yamini reports manufacturing handoff coordination and CDU implementation after receiving Pawan's data. Acceptance, output correctness and backfill remain unverified. The summary mixes hourly cron and ten-minute file-freshness statements; exact stage cadence must be confirmed. No new direct-channel resolution of MTM availability is established.
 
 ### Process and architecture
 
@@ -64,13 +64,25 @@ Nine Touchstone runbooks reportedly received Jira-creation changes. Oracle Corp 
 
 ### Current project context
 
-**Reviewed November 24, 2026:** Yamini reports the manufacturing Production poller enabled and handoff documentation prepared, with recipient/meeting confirmation still open. Pareto V2 label compatibility is reported fixed in Ticket Wizard, while MTM and QUANTA CDU data remain dependencies. Organizational automation leadership changed, without proving project handoff acceptance.
+**Reviewed November 26, 2026:** Yamini has a handoff call planned and reports CDU changes complete after receiving data, with no accepted handover or validated output shown. Cron cadence descriptions conflict between hourly execution and ten-minute file freshness. Current API/workflow readiness and monitoring ownership still need confirmation.
 
-[[#November 24, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 26, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 26, 2026: incremental update
+
+Review date: November 26. Events are from November 24–26. Source-reported tests, releases and meeting plans were not independently repeated. The reporting-document version is identified separately.
+
+**Handoff and CDU progressed in source reports.** The November 24 standup says a manufacturing handoff call is scheduled with IDC contacts and Yamini plans to close stories afterward. It also reports CDU report changes complete after Pawan's input arrived. No handoff outcome, receiving-team acceptance, Production output reconciliation or complete backfill is shown. This updates the input/implementation status without proving report correctness.
+
+**Cron cadence needs a precise contract.** One part of the summary says cadence is changing from daily to hourly; the action list asks whether a related file updates every ten minutes. These may be different stages, but the source does not settle that. Do not publish one as the universal poller/cron schedule until the trigger, generated-file refresh and data-consumer cadence are separated.
+
+**Coverage remains distinct.** The earlier Pareto view recovery and MTM outage have no new direct-channel acceptance update. The GoBig reporting document's exclusions apply to its leadership metric table, not to removal of manufacturing Ticket Wizard functionality.
+
+**Sources:** [November 24 Asgard/GoBig standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh3AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [GoBig Delivery Reporting, version 14, read November 26](<https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22766458861>).
 
 ### November 24, 2026: incremental update
 

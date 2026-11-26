@@ -3,9 +3,9 @@ title: "Otter"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-24"
-source_review_date: "2026-11-24"
-research_checkpoint: "KB-2026-11-24-01"
+modified: "2026-11-26"
+source_review_date: "2026-11-26"
+research_checkpoint: "KB-2026-11-26-01"
 source_html: "04-otter.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "04-otter.html"
 # Otter: procedures, work orders, and human repair
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 24, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 26, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 24, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 26, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose
 
@@ -72,13 +72,25 @@ Ocean paging integration is reported tested with Otter, with routing/setup instr
 
 ### Current project context
 
-**Reviewed November 24, 2026:** PR 266 for ORCA GetWorkOrder access is reported live in Otter Production, with requester validation still unrecorded. SCU procedure/runbook onboarding remains under discussion. GoBig's shared operator entry points are documented, but the full onsite repair and second-Tango-engagement flows remain unverified.
+**Reviewed November 26, 2026:** The E6 PSU work order is blocked by a confirmed Otter issue plus operator access renewal. CHSSW-947 requests creation/finish filters and finishedAt for reporting. Current manual counts use stateUpdatedAt and current team assignment. Repair comments, rack-level progression and successful validation remain open work.
 
-[[#November 24, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 26, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 26, 2026: incremental update
+
+Review date: November 26. Events are from November 24–26. Source-reported tests, releases and meeting plans were not independently repeated. The reporting-document version is identified separately.
+
+**Live PSU blocker.** The November 26 handoff says rack 2621 remains Pending Part(s), with CHSSW-214 named for a confirmed Otter issue. Scott's access renewal is pending and David has the work order open, ready for a coordinated start. Himanshu is coordinating. No stable In Progress transition, completed procedure or successful downstream validation is shown; do not interpret access renewal as a code fix.
+
+**Reporting API request.** Darsh created CHSSW-947 for creation/finish date filters and a dedicated finish timestamp. The current reporting document uses distinct WorkOrders currently assigned to AI2CO, createdAt for Created, and Finished plus stateUpdatedAt for Resolved. It plans finishedAt once available and a review after API delivery. These are interim reporting definitions, not guaranteed historical team attribution or a verified finish-time contract. The document has separate Predev and Production guides, which were linked but not read in this update.
+
+**Comments and workflow modeling.** The stakeholder summary targets repair comments in Otter UI for early next week, without confirmed rollout. The rack-level progression construct spanning trays, switches and cable cartridges is still a design discussion. Ashish is investigating the failed-part RMA/on-site procedure. Existing ORCA deployment progress does not close these separate workflow issues, and no new passing second-Tango-engagement test is supplied.
+
+**Sources:** [November 26, 9:27 a.m. PST: E6, PSU and Vera handoff](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795714039278329>); [November 26: RoT links up; burn-in still pending](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795685982603029>); [November 24: GoBig reporting page and CHSSW-947 created](<https://oracle.enterprise.slack.com/archives/C0C2LFM81RQ/p1795592420694679>); [GoBig Delivery Reporting, version 14, read November 26](<https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22766458861>); [November 24 Repair V2 stakeholder review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh4AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 24, 2026: incremental update
 

@@ -3,9 +3,9 @@ title: "Repair V2 C&C - FRMS"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-24"
-source_review_date: "2026-11-24"
-research_checkpoint: "KB-2026-11-24-01"
+modified: "2026-11-26"
+source_review_date: "2026-11-26"
+research_checkpoint: "KB-2026-11-26-01"
 source_html: "03-repair-v2-cnc.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "03-repair-v2-cnc.html"
 # Repair V2 C&C / FRMS: repair lifecycle orchestration
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 24, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 26, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 24, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 26, 2026. Feature descriptions do not imply Production readiness.
 
 ### Identity and responsibility
 
@@ -76,13 +76,29 @@ The November 19 C&C clarification confirms `PRE_REPAIR_DIAGNOSTICS` in the revie
 
 ### Current project context
 
-**Reviewed November 24, 2026:** ORCA's Otter access PR 266 is reported deployed to Production. Two FRMS SJC repairs progressed after Inventory connectivity recovery, while further egress/monitoring changes are still approval requests. GDY network readiness and rack classification exposed separate cross-service gates. SCU procedure/runbook onboarding and IDC access remain incomplete.
+**Reviewed November 26, 2026:** Network Generic Link Repair order creation now has a successful reported case, while final validation and closure remain open. Missing preproduction Inventory data blocks rack-frame/cable-cartridge tests. A new unfiltered repair-list response defect affects Testlab-ZHE. Otter PSU blocking and reporting timestamps are separate dependencies; FRMS 0.0.271 is only an approval request in reviewed evidence.
 
-[[#November 24, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 26, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 26, 2026: incremental update
+
+Review date: November 26. Events are from November 24–26. Source-reported tests, releases and meeting plans were not independently repeated. The reporting-document version is identified separately.
+
+**Order creation progressed, full testing did not close.** On November 25 Shivam reports an NGLR repair order created, with Jacob attributing progress to an Inventory workaround. The stakeholder summary still requires successful validation devices, Kafka consumer-group access and remaining C&C tests. A proposed fabricated-success validation is not recorded as acceptance; neither it nor creation alone proves a live closed repair chain.
+
+**Inventory and scope gaps.** Rack-frame and cable-cartridge order creation in preproduction is blocked by missing Inventory fixtures/data; Himanish is coordinating with Inventory. The group is also investigating a rack-level construct for progression across tray, switch and cable-cartridge repairs, currently tracked with parent/sub OTS work manually. No final replacement data model is agreed. CLI creation APIs are described as available, but NCS/Ai2ND permissions still need validation.
+
+**New UI/API collection issue.** Arush reports the Testlab-ZHE preproduction portal shows six repair orders when serial-filtered, but the unfiltered list fails with an unexpected collection-response error. Root cause and fix are unconfirmed. This is a list-path defect, not proof repairs are absent.
+
+**Otter and diagnostics dependencies.** The latest E6 PSU handoff names a confirmed Otter bug and expired operator access; Repair says it needs no further action from its side for that blocker. Repair comments in Otter UI are planned for early next week. Warminator NVSwitch end-to-end support and rack-frame/cable-cartridge validation remain under development. First GDY work-order type labels also need review: the summary says Generic Link Repair was tagged Network Device Repair.
+
+**Planning and release evidence.** The November 24 summary retains a December 3 GA target, with follow-up requested from Priya; this is not an accepted launch outcome. CHANGE-5296705 requests FRMS 0.0.271 in SJC/ORD excluding SJC interim. The email proves a peer-review request only. CHSSW-947 separately asks for reporting date filters/finish timestamps, not a completed C&C event contract.
+
+**Sources:** [November 25: Generic Link Repair order creation succeeds](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795652969985089>); [November 24 Repair V2 stakeholder review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh4AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 25: unfiltered Testlab-ZHE repair list fails](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795673076888889>); [November 26, 9:27 a.m. PST: E6, PSU and Vera handoff](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795714039278329>); [November 25 FRMS 0.0.271 peer-approval request](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAQRv5SAACZCp%2B%2F6PoRSrFAokgvnKi1AAAXuyCAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 24: GoBig reporting page and CHSSW-947 created](<https://oracle.enterprise.slack.com/archives/C0C2LFM81RQ/p1795592420694679>); [GoBig Delivery Reporting, version 14, read November 26](<https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22766458861>).
 
 ### November 24, 2026: incremental update
 

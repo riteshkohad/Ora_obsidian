@@ -3,15 +3,15 @@ title: "Knowledge Base"
 type: "index"
 tags: ["knowledge-base"]
 created: "2026-11-18"
-modified: "2026-11-24"
-source_review_date: "2026-11-24"
-research_checkpoint: "KB-2026-11-24-01"
+modified: "2026-11-26"
+source_review_date: "2026-11-26"
+research_checkpoint: "KB-2026-11-26-01"
 ---
 
 # Project Knowledge Base
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 24, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 26, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## How the articles are organized
 
@@ -40,25 +40,24 @@ People are labeled as contributors, contacts or confirmed task owners. Formal se
 15. [[Knowledge Base/Beacon Telemetry Collection Engine/Beacon Telemetry Collection Engine|Beacon: Telemetry Collection Engine]]
 16. [[Knowledge Base/Exec Services API/Exec Services API|Exec Services API]]
 
-## Latest research: November 24, 2026
+## Latest research: November 26, 2026
 
-Updated 13 existing articles and added separate [[Knowledge Base/Beacon Telemetry Collection Engine/Beacon Telemetry Collection Engine|Beacon]] and [[Knowledge Base/Exec Services API/Exec Services API|Exec Services API]] pages. Warminator remains unchanged without new service-specific evidence. Project overviews remain first; history stays newest first.
+Updated 13 existing articles. Beacon, Exec Services API and Multi-node Repair Automation remain unchanged without new service-specific evidence. Overviews stay first and incremental history remains newest first.
 
-- GPU ingestion is now scheduled to begin December 3. Three tracked GDY1 E6 racks completed bootstrap but still await network readiness/BURNINATOR start; a separate Ring1 classification defect was corrected.
-- TANGO-813 has a reported successful retest after routing configuration correction. A null-BMC inventory block, mock-verifier mismatch, manual-job ingestion policy bug and unfinished handback/reboot fixes remain separate gaps.
-- LSE stop is reported live. Invalid post-handover hall lookups continue through fallback. TANGO-688 still has no passing hold-release retest.
-- ORCA access PR 266 is reported deployed to Otter Production, with requester validation still missing. SCU/IDC onboarding and end-to-end repair checks remain open.
-- ROMA backend deployments reset local Redis and can temporarily distort dashboard phases. A display recovered, but lifecycle refresh and a CP ticket-count jump still need reconciliation.
-- Pareto V2 label/query compatibility is reported fixed; MTM and QUANTA CDU dependencies remain. Manufacturing Production polling is reported enabled, with handoff acceptance pending.
-- Beacon and Exec Services API have independent build/release targets in the same codebase. The MADC automation leadership announcement is recorded without inferring project service ownership.
+- All three tracked E6 racks still lack burn-in results. Vera SPDM inventory backfill is reported complete, but bootstrap is held for a firmware decision; the latest handoff shows 10/14 management-ready and zero bootstrap completions.
+- The mock-tool renaming workaround is reported deployed. The platform verifier fix is merged for the next release, with rollout/retest unconfirmed. Project-access, missing-BMC and regional-connectivity issues remain separate blockers.
+- GoBig Delivery Reporting v14 now documents manual Otter WorkOrder counts using current AI2CO assignment. CHSSW-947 requests date filters/finishedAt before validated cron automation. These units differ from earlier repair-count discussions.
+- The E6 PSU work order has a confirmed Otter issue plus access renewal pending. NGLR order creation succeeded, while final validation, preproduction Inventory fixtures, UI list responses and broader repair modeling remain open.
+- Cache preservation, four-service/cache separation and operational alarms are described as work/plans. Manufacturing CDU changes are reported complete, but handover acceptance and cron cadence still need confirmation.
+- ROMA dev/preproduction setup progressed; Production/Platform migration completion and PHX feature dates remain unconfirmed.
 
 ## Coverage and update checkpoint
 
-**Checkpoint KB-2026-11-24-01.** Research marker: November 24, 2026, 15:20:00 UTC / 7:20 a.m. PST. Seven targeted Slack channels were searched after November 20 and before November 25, with all pages reviewed. The new daily-handoff channel was included. Three full tracked threads were reread. Six email queries reached the end and eleven full messages were reviewed: five Zoom summaries, an organization announcement, a portfolio excerpt and four FRMS change-request notices.
+**Checkpoint KB-2026-11-26-01.** Research marker: November 26, 2026, 17:40:53 UTC / 9:40:53 a.m. PST. Seven targeted Slack channels were searched after November 23 and before November 27, all pages reviewed. Three full tracked threads were reread. Six email searches reached the end. Seven full emails were read: four Zoom summaries, a temporary-contact reply and two change requests. Three summaries supplied project evidence; one was scheduling only. Two 1:1 summaries were excluded from project research.
 
-Three Zoom summaries supplied project evidence. One only coordinated a war room; personnel/career material in a 1:1 was excluded from project notes. Direct recordings, linked design pages and independent project-system checks remain unreviewed. Modern Zoom Search/Ask tools were unavailable, so summaries were read through email. Complete historical/workspace coverage and watermarks remain unset.
+Directly reviewed [GoBig Delivery Reporting v14](<https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22766458861>). Its environment-specific API guides remain linked but unread. Modern Zoom Search/Ask tools were unavailable; summaries were read through email. No direct recordings or independent project/deployment tests were reviewed. Historical/workspace coverage remains incomplete and complete watermarks stay unset.
 
-Use [[Knowledge Base/knowledge-base-checkpoint.json|the checkpoint]] for sources, tracked issues and next checks. Obsidian remains the primary destination; OneNote and historical HTML files are not updated.
+Use [[Knowledge Base/knowledge-base-checkpoint.json|the checkpoint]] for exact evidence and next checks. Obsidian remains the primary destination; HTML backups and OneNote are unchanged.
 
 ## Rules for future updates
 

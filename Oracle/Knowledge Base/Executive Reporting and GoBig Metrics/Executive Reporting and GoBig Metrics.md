@@ -3,9 +3,9 @@ title: "Executive Reporting and GoBig Metrics"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-24"
-source_review_date: "2026-11-24"
-research_checkpoint: "KB-2026-11-24-01"
+modified: "2026-11-26"
+source_review_date: "2026-11-26"
+research_checkpoint: "KB-2026-11-26-01"
 source_html: "13-executive-reporting.html"
 ---
 
@@ -14,22 +14,23 @@ source_html: "13-executive-reporting.html"
 # Executive Reporting and GoBig Metrics
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 24, 2026 | Sources: Zoom AI summaries, project emails and Slack. Direct recording and authoritative interface specifications remain unreviewed.
+> Working knowledge base | Source review: November 26, 2026 | Sources: Zoom AI summaries, project emails, Slack and GoBig Delivery Reporting v14. Direct recording and authoritative interface specifications remain unreviewed.
 
 ## Project overview
 
-Based on Zoom AI summaries, project emails and Slack reviewed through November 24. The reporting design is under review following the November 18 cancellation. Recordings, API specifications and implementation were not reviewed.
+Based on Zoom AI summaries, project emails, Slack and direct review of GoBig Delivery Reporting version 14 through November 26. The interim method is documented; manager approvals and API enhancements remain pending. Recordings, environment-specific API guides and implementation were not reviewed.
 
 ### Purpose and scope
 
-Add GoBig delivery and repair views to the executive reporting system used for ROMA and Commercial. The project measures repair outcomes and automation effectiveness from Repair V2/C&C data rather than assuming the old OTS reporting model transfers unchanged.
+Add GoBig delivery and repair views to the executive reporting system used for ROMA and Commercial. The project measures repair outcomes and automation effectiveness from repair and work-order lifecycle data. The current interim method uses Otter WorkOrders; the old OTS reporting model does not transfer unchanged.
 
 ### Features and scope
 
-- Delivery and repair tabs, repair/work-order volumes, reopenings, AI2CO involvement and time-to-resolution metrics.
-- Earlier Phase 1 proposal, now under review: time-bounded repair and event APIs feeding extraction, transformation and metric calculation.
-- Earlier Phase 2 proposal, now under review: event-based collection using repair.events after an agreed schema and publication path exist.
-- Runbook effectiveness measures rather than equating every Tango-routed repair with successful AI resolution.
+- Interim Created/Resolved WorkOrder counts from current Otter APIs, calculated manually.
+- Planned cron automation after date-filter/finish-timestamp delivery and validation under CHSSW-947.
+- Pending definitions for GPU count, Tango coverage/runbooks, TTR and Created vs Resolved Ratio.
+- Current working table excludes Ticket Wizard assisted percentage/runbook counts; manager confirmation of GoBig applicability remains required.
+- Earlier repair/event API and repair.events proposals remain historical context, not proof of a deployed pipeline.
 
 ### People and responsibilities
 
@@ -44,9 +45,9 @@ Add GoBig delivery and repair views to the executive reporting system used for R
 
 ### Architecture and integrations
 
-**Prior proposed architecture, under review:** Repair V2/C&C repair and lifecycle-event data → bounded API collection → reporting transformations → metric calculation → executive delivery/repair views. The proposed later stream was repair.events. It is distinct from the operational repair.timeline integration and must not be assumed available simply because timeline events exist.
+**Current documented interim flow:** existing Otter APIs → manual WorkOrder collection/counting → current AI2CO assignment and reporting-period rules → draft leadership report input. Created uses createdAt; Resolved temporarily uses current Finished state and stateUpdatedAt. CHSSW-947 is needed for creation/finish filtering and a dedicated finishedAt timestamp. Scheduled cron automation is planned only after delivery and validation.
 
-A repair can contain multiple work orders. The metric model must retain repair IDs, work-order identity, state/timestamps, reopening events and AI2CO involvement. The November 18 summary clarifies distinct repair IDs for created counts; exact work-order/cycle/reopen mapping and reporting-window semantics remain open.
+This WorkOrder count model differs from earlier repair-ID/cycle discussions. Keep both units explicit. Historical repair.events plans are separate from operational repair.timeline; no event pipeline deployment is established by the reporting page. Environment-specific guides exist, but endpoints/authentication/pagination were not independently reviewed here.
 
 ### ROMA and GoBig role
 
@@ -54,11 +55,31 @@ ROMA/Commercial provide the reporting pattern, but their OTS labels/component hi
 
 ### Current project context
 
-**Reviewed November 24, 2026:** The CP created-ticket jump and lifecycle-refresh ages remain under investigation. ROMA deployment resets local Redis and can temporarily distort rack-stage data. The portfolio Done status is not a substitute for rack-specific readiness or accepted metrics. Exec Services API independent release does not establish this reporting data contract.
+**Reviewed November 26, 2026:** GoBig Delivery Reporting v14 now documents an interim manual Otter WorkOrder method and future scheduled automation after CHSSW-947. Counts use current AI2CO assignment; stateUpdatedAt temporarily stands in for finish time. Manager approval, week boundaries, reopened/team-history treatment and other formulas remain pending. No GoBig Delivery tab is reported in the source document.
 
-[[#November 24, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 26, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
+
+### November 26, 2026: incremental update
+
+Review date: November 26. Events are from November 24–26. Source-reported tests, releases and meeting plans were not independently repeated. The reporting-document version is identified separately.
+
+**Direct document review supersedes the unresolved-input snapshot.** GoBig Delivery Reporting version 14, authored by Darsh and read November 26, defines a current short-term manual calculation with existing Otter APIs. Long term is a scheduled cron job after updated APIs are delivered and validated; the ETA is blank. The page copies ten field names from the saved November 16–22 ROMA report and says no GoBig tab exists there. It is a working reference needing manager confirmation, not an approved program metric specification.
+
+| Working measure | Current documented population/time rule | Remaining limitation |
+| --- | --- | --- |
+| Created | Distinct WorkOrders currently assigned to AI2CO; createdAt in the reporting period, any current state. | Current assignment is not team-at-creation history. |
+| Resolved | Distinct WorkOrders currently assigned to AI2CO, currently Finished; stateUpdatedAt in the period. | State update is an interim proxy, not guaranteed actual finish time. |
+| Future finish reporting | Revisit after CHSSW-947; use finishedAt when delivered. | Date filters, timestamp semantics, delivery and validation remain pending. |
+
+**Count units changed from earlier discussions.** These interim fields count WorkOrders, while earlier meeting summaries discussed distinct repair IDs and cycles. Do not blend those units or silently present this as the same finalized Created metric. A repair can contain several work orders. Whether GoBig Resolved means Otter Finished, and how reopened work orders and historical team changes are treated, still needs a decision.
+
+**Field scope and approvals.** The document marks AI Assisted (Ticket Wizard) % and Ticket Wizard Runbooks as not needed for GoBig/ROMA in this working table. GPU count, AI Agent (Tango) %, Tango runbooks, mean/median TTR and Created vs Resolved Ratio still need definitions. Confirm timezone/week boundaries, trailing-four-week averaging, inclusion rules, denominators and TTR clocks. No metric values were inferred, and no accepted CP ticket-count reconciliation or GoBig report delivery is established.
+
+**Integration references.** CHSSW-947 requests Otter creation/finish filters and dedicated finish time. The page links separate [Predev instructions](<https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22765868175>) and [Production instructions](<https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22765868188>) covering authentication, raw requests, pagination and local date filtering. Their contents were not fetched in this update. The prior repair.events design remains historical proposal, distinct from repair.timeline and the current documented Otter interim method.
+
+**Sources:** [GoBig Delivery Reporting, version 14, read November 26](<https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22766458861>); [November 24: GoBig reporting page and CHSSW-947 created](<https://oracle.enterprise.slack.com/archives/C0C2LFM81RQ/p1795592420694679>); [November 24 Asgard/GoBig standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh3AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 24, 2026: incremental update
 

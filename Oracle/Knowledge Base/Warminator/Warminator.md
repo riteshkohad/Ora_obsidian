@@ -3,9 +3,9 @@ title: "Warminator"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-20"
-source_review_date: "2026-11-20"
-research_checkpoint: "KB-2026-11-20-01"
+modified: "2026-11-26"
+source_review_date: "2026-11-26"
+research_checkpoint: "KB-2026-11-26-01"
 source_html: "08-warminator.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "08-warminator.html"
 # Warminator: post-handover diagnostics integration
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 20, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 26, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 20, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 26, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and scope
 
@@ -67,13 +67,25 @@ In the reviewed C&C/BM test, the confirmed pre-repair job is `PRE_REPAIR_DIAGNOS
 
 ### Current project context
 
-**Reviewed November 20, 2026:** C&C clarified the reviewed pre-repair job as PRE_REPAIR_DIAGNOSTICS, with the BM test mapping it to RMA_DIAGNOSTICS. The Ticket Wizard walkthrough associates post-handover grouping with Warminator error signatures. Downstream Otter validation still lacks a successful live trace.
+**Reviewed November 26, 2026:** The stakeholder review reports work still needed for NVSwitch end-to-end validation in preproduction. Rack-frame and cable-cartridge validation timelines require follow-up with Yan. Successful validation devices and remaining C&C tests are still needed; no completed universal repair-validation chain is established.
 
-[[#November 20, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 26, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 26, 2026: incremental update
+
+Review date: November 26. Events are from November 24–26. Source-reported tests, releases and meeting plans were not independently repeated. The reporting-document version is identified separately.
+
+**NVSwitch validation remains in progress.** Suman's November 24 update describes a dependency and planned changes to enable end-to-end NVSwitch flow testing in preproduction by the following day. The summary transcribes the service name inconsistently, but the Warminator validation context is explicit elsewhere. No completed deployment or passing validation trace is supplied.
+
+**Broader repair support needs separate dates.** Cable-cartridge changes are described as simpler while rack-frame support requires more work and a timeline from Yan. Missing Inventory test data separately blocks repair creation for those types. Those are distinct service/test dependencies and do not imply Warminator itself owns the Inventory blocker.
+
+**Acceptance evidence is still limited.** The meeting asks for a device producing a successful validation result and discusses constructing a successful test case. No fabricated or mock success is counted as a real repaired-device validation. Keep PRE_REPAIR_DIAGNOSTICS separate from post-repair validation, with no new API contract inferred.
+
+**Sources:** [November 24 Repair V2 stakeholder review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh4AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 20, 2026: incremental update
 

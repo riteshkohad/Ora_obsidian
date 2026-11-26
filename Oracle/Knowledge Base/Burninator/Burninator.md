@@ -3,9 +3,9 @@ title: "Burninator"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-24"
-source_review_date: "2026-11-24"
-research_checkpoint: "KB-2026-11-24-01"
+modified: "2026-11-26"
+source_review_date: "2026-11-26"
+research_checkpoint: "KB-2026-11-26-01"
 source_html: "07-burninator.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "07-burninator.html"
 # Burninator: delivery testing and validation integration
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 24, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 26, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 24, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 26, 2026. Feature descriptions do not imply Production readiness.
 
 ### Evidence-limited integration overview
 
@@ -56,13 +56,25 @@ The November 19 walkthrough associates pre-handover Ticket Wizard grouping with 
 
 ### Current project context
 
-**Reviewed November 24, 2026:** Three tracked GDY1 E6 racks completed bootstrap but still await network readiness before BURNINATOR start. Cabling/fiber/device-record issues remain. The Ring1 classification fix restored a lifecycle substate for one rack. GPU ingestion is scheduled for December 3; these stages must remain separate.
+**Reviewed November 26, 2026:** All three tracked E6 racks still have no burn-in results despite corrected switch settings and reported RoT links up. SPDM inventory was backfilled for ten Vera racks, but bootstrap remains held for firmware selection. Management readiness and inventory correction must not be counted as successful bootstrap or burn-in.
 
-[[#November 24, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 26, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 26, 2026: incremental update
+
+Review date: November 26. Events are from November 24–26. Source-reported tests, releases and meeting plans were not independently repeated. The reporting-document version is identified separately.
+
+**E6 still waits at the burn-in boundary.** The November 26 handoff reports the three tracked E6 racks bootstrap-complete and MANAGEMENT_READY, with no burn-in results. Utility-switch corrections are deployed and CHS says RoT links are up, but successful readiness validation and BURNINATOR start remain unconfirmed under NMC-6770. A separate PSU/Otter blocker still affects rack 2621.
+
+**Vera bootstrap has sequential gates.** Missing SPDM identities blocked ten racks because they were ingested before persistence support, and existing records were not automatically backfilled. Dhiraj reports a verified identity backfill and Muze confirms visibility. Burninator then holds bootstrap pending the firmware provisioning decision, 0.8 versus 1.0.0 RC. No new AI2CO action was requested by Muze at that point; Hajar is still asking who supplies the signal and its ETA.
+
+**Latest cohort evidence.** The handoff reports 10 of 14 Vera racks management-ready with zero bootstrap completions. This is not an exception authorizing firmware changes or proof that scheduled GPU ingestion is completed. Exact signal ownership and the accepted firmware decision remain open.
+
+**Sources:** [November 26, 9:27 a.m. PST: E6, PSU and Vera handoff](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795714039278329>); [November 26: RoT links up; burn-in still pending](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795685982603029>); [November 25: SPDM inventory backfill verified by source team](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795647184536309>); [November 25: bootstrap held for firmware decision](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795653766514939>).
 
 ### November 24, 2026: incremental update
 

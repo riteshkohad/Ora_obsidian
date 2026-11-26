@@ -3,9 +3,9 @@ title: "Operations Hub and Dashboards"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-24"
-source_review_date: "2026-11-24"
-research_checkpoint: "KB-2026-11-24-01"
+modified: "2026-11-26"
+source_review_date: "2026-11-26"
+research_checkpoint: "KB-2026-11-26-01"
 source_html: "05-operations-dashboard.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "05-operations-dashboard.html"
 # Operations Hub and dashboards: delivery visibility
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 24, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 26, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 24, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 26, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and boundaries
 
@@ -54,17 +54,31 @@ ROMA delivery, post-handover, and network queues were present in dashboard compa
 
 ### Current data and separation boundaries
 
-For ROMA, Redis is reported inside the backend pod; deployment resets the local cache and can temporarily corrupt the apparent rack-phase/repair distribution. A recovered display does not prove lifecycle refresh or CP counts reconciled. Beacon and Exec Services API have independent release targets in the same codebase. This build/release split is separate from the proposed backend-tenancy/data migration.
+Cache preservation outside the backend lifecycle is assigned work, not verified delivered. The discussed four-pod split and December handover/removal timing are proposals with unclear final scope. Interim reporting now uses current Otter WorkOrder APIs; full automation depends on CHSSW-947. The independent Beacon/Exec Services API release split remains separate from tenancy/cache migration.
 
 ### Current project context
 
-**Reviewed November 24, 2026:** ROMA deployments reset Redis running inside the backend pod, temporarily distorting rack phases and repair views while caches rebuild. A sample dashboard recovered, but lifecycle refresh and CP counts still need validation. Beacon and Exec Services API now have independent build/release targets. LSE API scope produces continue-fallback responses for post-handover halls.
+**Reviewed November 26, 2026:** Cache preservation is being worked on for ROMA and requested for GoBig, with 5–10 minute deployment refresh gaps reported. Four service/cache pods and a December transition are discussed but unverified. Reporting v14 documents manual Otter counts; production pod/queue alarms and command-center TPM coverage remain planned.
 
-[[#November 24, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 26, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 26, 2026: incremental update
+
+Review date: November 26. Events are from November 24–26. Source-reported tests, releases and meeting plans were not independently repeated. The reporting-document version is identified separately.
+
+**Cache fix is still work in progress.** Sreeram describes 5–10 minute refresh interruptions after deployments and is assigned cache preservation outside the backend lifecycle; Darsh requests the same for GoBig. The standup discusses separate Ticket Wizard backend, dashboard backend, Redis and common logging/authentication pods. No implementation/retest confirms that topology is live. Avoid turning an architecture discussion into a verified deployed layout.
+
+**Transition dates are tentative.** The AI summary mentions removing/replacing a dashboard after a December 18/19 handover while retaining Ticket Wizard, and warns a larger redesign could push completion past Christmas. Exact application scope, approved plan, retention settings and cutover date are unclear. Do not schedule or declare decommissioning from this summary.
+
+**Monitoring requirements now have specifics.** Sai describes a proposed alarm for two consecutive pod restarts within ten minutes, plus a queue/data-source alarm for failed/partial refresh or inaccessibility over thirty minutes. The same discussion uses different descriptions of the queue trigger, so exact evaluation logic and acceptance need review. These are task requirements, not deployed alerts. No destructive alarm testing was performed.
+
+**Reporting and build boundaries.** GoBig Delivery Reporting now has a documented manual Otter method and CHSSW-947 dependency, but no accepted new dashboard values. Nikhil reports commits on GoBig backend PR 3 not triggering CI; Pavan reports another case where a new commit triggered a build. Root cause is unconfirmed, and his OCI explanation is speculation. The repository link shows development work, not a successful release.
+
+**Sources:** [November 24 Asgard/GoBig standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh3AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [GoBig Delivery Reporting, version 14, read November 26](<https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22766458861>); [November 24: GoBig reporting page and CHSSW-947 created](<https://oracle.enterprise.slack.com/archives/C0C2LFM81RQ/p1795592420694679>); [November 24: GoBig backend commits not triggering CI](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795539719113709>); [November 24: new commit triggered a build in another case](<https://oracle.enterprise.slack.com/archives/C0BED5H6WL8/p1795540405571119>).
 
 ### November 24, 2026: incremental update
 

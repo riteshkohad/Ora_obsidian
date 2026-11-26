@@ -3,9 +3,9 @@ title: "Tango"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-24"
-source_review_date: "2026-11-24"
-research_checkpoint: "KB-2026-11-24-01"
+modified: "2026-11-26"
+source_review_date: "2026-11-26"
+research_checkpoint: "KB-2026-11-26-01"
 source_html: "01-tango.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "01-tango.html"
 # Tango: automated assessment and runbooks
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 24, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 26, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 24, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 26, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and scope
 
@@ -68,17 +68,33 @@ ROMA runbooks provide an existing automation base. Porting to GoBig requires new
 
 ### Current controls and routing dependencies
 
-LSE stop is reported live in Abilene. Its OpsHub enrichment runs on post-handover tickets too, where invalid-hall responses use a continue fallback; full stop/unblock acceptance remains unverified. TANGO-688 still lacks a passing operator retest. TANGO-1040 shows a development tool profile does not suppress every inherited ingestion side effect. Service-team Jira waiting and Otter second engagement remain separate integration points.
+LSE stop remains source-reported live, with conditional payload enrichment tracked in TANGO-1042 and no confirmed scope fix. TANGO-688 still has no passing operator retest and PHX deployment status is being requested. Mock renaming is deployed as a workaround; the platform verifier fix is merged but awaits confirmed release/validation. Attachment IPs do not replace the tool's Inventory-derived allowlist.
 
 ### Current project context
 
-**Reviewed November 24, 2026:** TANGO-813 has a reported successful retest after ZHE routing configuration was corrected. LSE stop is reported live, but invalid-hall lookups continue through fallback. New gaps include null BMC inventory, mock-log verification, inherited manual-job policies, incomplete handback and an NVSwitch target-contract mismatch. TANGO-688 still has no passing retest.
+**Reviewed November 26, 2026:** The mock-name workaround is reported deployed; the platform verifier fix is merged for a future release. Attachment IPs do not authorize BMC connectivity when the Inventory-derived allowlist lacks the endpoint. Intermittent project admission blocks NVSwitch testing. PHX hold-release/matching dates and migration completion remain requested, with no passing acceptance update.
 
-[[#November 24, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 26, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 26, 2026: incremental update
+
+Review date: November 26. Events are from November 24–26. Source-reported tests, releases and meeting plans were not independently repeated. The reporting-document version is identified separately.
+
+**Verifier fix and workaround have different status.** The human-authored thread tracks the similar-tool-name evidence defect in TANGO-1041 and says both RMC and Platform versions are affected. Arush reports the temporary GoBigProd PR 94 deployed after renaming 11 mock tools across ten runbooks. Milos reports merging the platform fix for the next deployment on November 26. No deployed platform fix or passing targeted timeout simulation is established. A prior bot message references TANGO-855/857, but ticket equivalence is not independently verified; use the human engineering thread for current status.
+
+**BMC contract clarified, cause still disputed.** Vitaliy explains that `nvswitch_inspect` resolves device network information itself and builds an allowed endpoint list. BMC/host IPs appearing in Repair V2 attachments do not by themselves authorize that connection. QS succeeds while PS lacks a returned BMC address. Source data, resolver behavior and endpoint reachability are possible causes; no root cause is confirmed. TANGO-1081 is linked for investigation. No IP values or credential locations are copied here.
+
+**Admission and regional coverage.** Arush reports intermittent project-access verification failures despite earlier access; Retry only temporarily loads jobs. The issue blocks VR NVSwitch testing. An automated reply links TANGO-854 as potentially related without confirming the same cause, and no engineer explanation of recovery is shown. Hajar also requests current TANGO-527 connectivity status for SYD4.5/TP5 before wider energization.
+
+**Migration and controls remain environment-specific.** Hajar requests PHX deployment dates for TANGO-688 and context-aware matching and asks what remains in TANGO-508 after a reported roughly 90% traffic snapshot on November 25. No answer establishes completion. The reread TANGO-688 thread still has the earlier failed Abilene operator test. Conditional enrichment now has TANGO-1042, but it is a request rather than an implemented fix for post-handover LSE lookups.
+
+**Runbooks and access capability.** The stakeholder summary says Jira access changes and a network-device runbook PR are merged while backend work continues. The ROMA summary reports HCA/NVMe updates, ILOM-before-SSHFS checks in implementation and RMCS-40117 investigation into signatures changing after CT replacement. No approved general signature rewrite or accepted new bounce-rate formula is established.
+
+**Sources:** [November 24: TANGO-1041 verifier defect](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795539147881549>); [November 25: PR 94 mock renaming workaround deployed](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795665489286549>); [November 26: platform verifier fix merged, next deployment pending](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795701655205239>); [November 24: Inventory allowlist differs from attachment data](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795540718461109>); [November 25: missing-BMC investigation linked to TANGO-1081](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795609927089919>); [November 25: intermittent Tango project-access failure](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795672830158129>); [November 26: TANGO-527 regional connectivity status requested](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795694943313909>); [November 26: PHX deployment and migration completion status requested](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795699331140969>); [November 24: TANGO-1042 conditional enrichment requested](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795539244562309>); [November 24 Repair V2 stakeholder review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh4AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 24 ROMA standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh1AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 24, 2026: incremental update
 

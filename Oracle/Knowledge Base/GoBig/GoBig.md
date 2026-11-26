@@ -3,9 +3,9 @@ title: "GoBig"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-24"
-source_review_date: "2026-11-24"
-research_checkpoint: "KB-2026-11-24-01"
+modified: "2026-11-26"
+source_review_date: "2026-11-26"
+research_checkpoint: "KB-2026-11-26-01"
 source_html: "10-gobig.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "10-gobig.html"
 # GoBig: delivery architecture and readiness dependencies
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 24, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 26, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 24, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 26, 2026. Feature descriptions do not imply Production readiness.
 
 ### Delivery objective
 
@@ -64,13 +64,29 @@ These are people identified in the reviewed sources. Contributor or contact stat
 
 ### Current project context
 
-**Reviewed November 24, 2026:** GPU rack ingestion is now scheduled to begin December 3. Three GDY1 E6 racks completed bootstrap but still fail network readiness, with burn-in start unconfirmed. ORCA access and TANGO-813 each have source-reported progress, while inventory, validation, access and reporting gaps remain. Daily operations now use the dedicated handoff channel.
+**Reviewed November 26, 2026:** All three tracked E6 racks still lack burn-in results. Ten Vera racks have corrected SPDM inventory, but bootstrap is held for a firmware decision; the handoff reports 10/14 management-ready and zero bootstrap completions. Reporting now has a documented interim Otter count method and CHSSW-947. PSU/Otter, access, validation and regional-connectivity gaps remain.
 
-[[#November 24, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 26, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 26, 2026: incremental update
+
+Review date: November 26. Events are from November 24–26. Source-reported tests, releases and meeting plans were not independently repeated. The reporting-document version is identified separately.
+
+**Current rack stages, as of November 26 at 9:27 a.m. PST.** E6 racks 2521, 2621 and 2627 completed bootstrap but remain MANAGEMENT_READY with no burn-in results. The handoff reports LVV validation at 2/16, 2/16 and 3/12. Corrected utility-switch configuration is deployed and CHS reports RoT links up, but successful readiness validation, NETWORK_READY and BURNINATOR start are still not confirmed under NMC-6770. Rack 2621's PSU work is separately blocked by a confirmed Otter issue and operator access renewal; no completed repair is shown.
+
+**Vera data gap fixed, next gate remains.** RMCS-40275 affected ten Vera racks/180 compute trays ingested before SPDM persistence support reached GDY; existing records had not been backfilled. Dhiraj reports backfilling 4,680 factory identities across 1,260 component records with API/database checks, and Muze confirms visibility. Burninator then explicitly holds bootstrap pending the firmware signal, 0.8 versus 1.0.0 RC. The latest handoff reports 10 of 14 management-ready and zero bootstrap completions. This is preparation-stage evidence, not proof the December 3 ingestion schedule has been completed or replaced.
+
+**Reporting moved from discussion to a working document.** Darsh created GoBig Delivery Reporting and CHSSW-947 for Otter creation/finish filters and a dedicated finish timestamp. Version 14 documents manual WorkOrder counts now and cron automation after API changes are delivered and validated. Its Created/Resolved definitions use current AI2CO team assignment, unlike earlier repair-level counting discussions. Other definitions and manager approval remain open; see the reporting article for precise field/metric boundaries.
+
+**Tango testing has a deployed workaround, not final acceptance.** Arush reports PR 94 merged/deployed, renaming 11 mock tools across ten runbooks to avoid evidence-name collisions. Milos says the platform fix is merged for the next deployment. No platform rollout or successful simulated-timeout retest is shown. Missing PS BMC endpoint resolution, intermittent project access and TANGO-527 regional connectivity are still tracked. Hajar is seeking PHX dates for hold release/context-aware matching and completion details for TANGO-508; the quoted roughly 90% traffic figure is not a verified migration-complete metric.
+
+**Delivery readiness is still layered.** Network Generic Link Repair order creation succeeded after an Inventory workaround on November 25, but final validation/closure is not shown. The November 24 stakeholder summary still targets Repair V2 GA for December 3 while raising validation/data/access gaps. Keep that GA target distinct from the GPU ingestion schedule on the same date. The standup also proposes cache preservation, pod/queue alarms and command-center TPM coverage, with no delivered end-to-end acceptance.
+
+**Sources:** [November 26, 9:27 a.m. PST: E6, PSU and Vera handoff](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795714039278329>); [November 26: RoT links up; burn-in still pending](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795685982603029>); [November 25: SPDM inventory backfill verified by source team](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795647184536309>); [November 25: bootstrap held for firmware decision](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795653766514939>); [November 24: GoBig reporting page and CHSSW-947 created](<https://oracle.enterprise.slack.com/archives/C0C2LFM81RQ/p1795592420694679>); [GoBig Delivery Reporting, version 14, read November 26](<https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22766458861>); [November 25: PR 94 mock renaming workaround deployed](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795665489286549>); [November 26: platform verifier fix merged, next deployment pending](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795701655205239>); [November 26: PHX deployment and migration completion status requested](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795699331140969>); [November 25: intermittent Tango project-access failure](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795672830158129>); [November 26: TANGO-527 regional connectivity status requested](<https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1795694943313909>); [November 25: Generic Link Repair order creation succeeds](<https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1795652969985089>); [November 24 Repair V2 stakeholder review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh4AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 24 Asgard/GoBig standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh3AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 24, 2026: incremental update
 

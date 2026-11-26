@@ -3,9 +3,9 @@ title: "Bootstrap Manager and L1 Rule Engine"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-24"
-source_review_date: "2026-11-24"
-research_checkpoint: "KB-2026-11-24-01"
+modified: "2026-11-26"
+source_review_date: "2026-11-26"
+research_checkpoint: "KB-2026-11-26-01"
 source_html: "12-bootstrap-l1.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "12-bootstrap-l1.html"
 # Bootstrap Manager and L1 rule engine
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 24, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 26, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 24, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 26, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose
 
@@ -60,13 +60,23 @@ L1 handles bounded recurring failures before more costly triage. Tango adds runb
 
 ### Current project context
 
-**Reviewed November 24, 2026:** The tracked E6 set completed bootstrap but remains gated on network readiness. A DCMS/L1 rack-classification mismatch was corrected for one Ring1 rack. This infrastructure-layout boundary is distinct from the L1 remediation-rule tier and does not define new global action limits.
+**Reviewed November 26, 2026:** The Vera case shows that management readiness does not guarantee bootstrap completion: SPDM inventory backfill was needed, followed by an unresolved firmware gate. E6 bootstrap is complete for three tracked racks, but network readiness/burn-in remains pending. No new global L1 rule/action limit is established.
 
-[[#November 24, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 26, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 26, 2026: incremental update
+
+Review date: November 26. Events are from November 24–26. Source-reported tests, releases and meeting plans were not independently repeated. The reporting-document version is identified separately.
+
+**Inventory rollout must include old records.** RMCS-40275 reports Vera racks ingested before SPDM persistence support; adding the support did not backfill existing records. The source team reports completing the identity backfill with API/database checks. This documents a prerequisite-data migration gap, not a new L1 remediation rule.
+
+**Firmware is a separate gate.** Burninator explicitly holds bootstrap until a firmware-version signal is agreed. The latest cohort is 10/14 management-ready and zero bootstrap-complete. E6's three bootstrap-complete racks separately await readiness/burn-in. Keep those cohorts and phases distinct; do not infer a universal state machine or authorization to change firmware from the handoff.
+
+**Sources:** [November 25: SPDM inventory backfill verified by source team](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795647184536309>); [November 25: bootstrap held for firmware decision](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795653766514939>); [November 26, 9:27 a.m. PST: E6, PSU and Vera handoff](<https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795714039278329>).
 
 ### November 24, 2026: incremental update
 

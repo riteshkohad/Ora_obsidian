@@ -3,9 +3,9 @@ title: "Ticket Wizard"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-24"
-source_review_date: "2026-11-24"
-research_checkpoint: "KB-2026-11-24-01"
+modified: "2026-11-26"
+source_review_date: "2026-11-26"
+research_checkpoint: "KB-2026-11-26-01"
 source_html: "02-ticket-wizard.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "02-ticket-wizard.html"
 # Ticket Wizard: operator workflow and cloud integration
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 24, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 26, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 24, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 26, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and scope
 
@@ -60,13 +60,25 @@ The November 19 walkthrough describes pre-handover grouping by test name with Bu
 
 ### Current project context
 
-**Reviewed November 24, 2026:** Manufacturing Pareto views failed after V2 labels changed while the frontend still queried old labels; Pavan reports tickets showing after a fix. A separate MTM backend outage remains unclosed. ROMA backend cache resets can distort views during deployment; pairing and agent reliability still need their own acceptance.
+**Reviewed November 26, 2026:** The Hub standup proposes separate Ticket Wizard backend/cache responsibilities and a December transition, but scope and deployment are unverified. Repair comments in Otter and GoBig reporting timestamp/filter delivery remain dependencies. No new direct Ticket Wizard reliability acceptance was found.
 
-[[#November 24, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 26, 2026: incremental update|Read the latest changes and source links below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 26, 2026: incremental update
+
+Review date: November 26. Events are from November 24–26. Source-reported tests, releases and meeting plans were not independently repeated. The reporting-document version is identified separately.
+
+**Migration scope needs confirmation.** The November 24 discussion proposes a dedicated Ticket Wizard backend among four service/cache pods and says Ticket Wizard remains after a dashboard handover/removal. The December 18/19 dates, exact application scope and retention policy are meeting-summary statements, not approved cutover instructions or confirmed deployment.
+
+**Do not confuse reporting exclusion with product removal.** GoBig Delivery Reporting v14 marks Ticket Wizard assisted percentage and runbook count as not needed in that current GoBig/ROMA leadership table. This does not remove Ticket Wizard investigations, factory Pareto views, local-agent integration or operator workflows. Other metric definitions and reporting applicability still require approval.
+
+**No new reliability closure.** The targeted Ticket Wizard channel has no new matching messages in the reviewed period. Prior MTM, pairing and keepalive gaps therefore remain unclosed. The new Otter report/date-filter and repair-comment work is separate from a passing Ticket Wizard functional test.
+
+**Sources:** [November 24 Asgard/GoBig standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh3AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [GoBig Delivery Reporting, version 14, read November 26](<https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22766458861>); [November 24 Repair V2 stakeholder review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh4AAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 24, 2026: incremental update
 
