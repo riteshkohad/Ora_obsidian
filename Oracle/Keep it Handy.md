@@ -70,3 +70,5 @@ burninatorOps --env AGA10 \
   --failure_error_code SCU_INITIAL_AUX_RESET_START_FAILED
 ```
 
+## Jet brains license 
+https://jetbrains.oraclecorp.com/
