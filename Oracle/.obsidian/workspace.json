@@ -50,8 +50,7 @@
               "title": "Keep it Handy"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -256,8 +255,10 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "abdbaad22d11039b",
+  "active": "36fc4bb07d990a68",
   "lastOpenFiles": [
+    "Daily Notes/2026-11-27.md",
+    "Keep it Handy.md",
     "Daily Notes/2026-11-26.md",
     "Daily Notes/2026-11-25.md",
     "TaskNotes/Views/calendar-default.base",
@@ -269,7 +270,6 @@
     "TaskNotes/Tasks/2026/11/Iris to document on call process.md",
     "TaskNotes/Tasks/2026/11/Add IC1 and IC2 expectation page 📅.md",
     "TaskNotes/Tasks/2026/11/Asked Sreeram to followup on Tango Platform migration while Pratima is OOO.md",
-    "Keep it Handy.md",
     "TaskNotes/Tasks/2026/11/Align team goals and Darsh on-call coverage.md",
     "TaskNotes/Tasks/2026/11/Review Roma bounce-rate dashboard with Meryem.md",
     "Daily Notes/2026-11-24.md",
@@ -288,7 +288,6 @@
     "Knowledge Base/Exec Services API",
     "Knowledge Base/Beacon Telemetry Collection Engine/Beacon Telemetry Collection Engine.md",
     "Knowledge Base/Beacon Telemetry Collection Engine",
-    "TaskNotes/Tasks/2026/11/Confirm approved Codex access to reporting data with Pratima.md",
     "Daily Notes/Attachments/file-20261123173159515.png",
     "Attachments/file-20261123151819764.png",
     "Attachments/file-20261123151814375.png",
