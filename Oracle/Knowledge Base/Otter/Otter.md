@@ -3,9 +3,9 @@ title: "Otter"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-26"
-source_review_date: "2026-11-26"
-research_checkpoint: "KB-2026-11-26-01"
+modified: "2026-11-28"
+source_review_date: "2026-11-28"
+research_checkpoint: "KB-2026-11-28-01"
 source_html: "04-otter.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "04-otter.html"
 # Otter: procedures, work orders, and human repair
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 26, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 28, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 26, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 28, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose
 
@@ -72,13 +72,25 @@ Ocean paging integration is reported tested with Otter, with routing/setup instr
 
 ### Current project context
 
-**Reviewed November 26, 2026:** The E6 PSU work order is blocked by a confirmed Otter issue plus operator access renewal. CHSSW-947 requests creation/finish filters and finishedAt for reporting. Current manual counts use stateUpdatedAt and current team assignment. Repair comments, rack-level progression and successful validation remain open work.
+**Reviewed November 28, 2026:** Rack 2621 PSU hardware is reported healthy after cable reseating; CHSSW-214 software/procedure closure remains unconfirmed. The Predev reporting guide now supplies list pagination, local date filtering and exact team/site matching rules.
 
-[[#November 26, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 28, 2026: incremental update|Read the latest changes and sources below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 28, 2026: incremental update
+
+Review date: November 28. Operational events: November 26–28. Reporting guide: November 25, version 5. Source-reported checks were not independently repeated.
+
+**Rack 2621 PSU recovery has a narrower scope than Otter closure.** The November 27 handoff reports power-cable reseating cleared the PSU fault and ILOM checks showed the host healthy. This supersedes the prior hardware-fault status. It does not establish a CHSSW-214 code fix, operator-access restoration, accepted Otter procedure completion, or completed C&C repair validation. [November 27: PSU recovery and outstanding cabling](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795800468821559).
+
+**Documented Predev integration, read November 28.** The November 25 version 5 guide describes read-only GET /20180828/workOrders on the Predev Otter API in us-ashburn-1, using the operator's authorized OCI security-token session. API region is independent of WorkOrder site. Response records are in data.items; follow the opc-next-page header as the next request's page parameter, retaining other filters. The guide uses limit=1000 and sortBy=timeCreated, sortOrder=DESC. No report query or authentication was executed in this update.
+
+**Count rules and safeguards.** Created omits isActiveOnly so finished/canceled orders remain eligible, counts distinct workOrderId, and filters createdAt locally. Finished uses state=Finished, not status, then filters stateUpdatedAt locally. The documented list contract has no server-side date-range or aggregate count. Team/site API filters are substring matches, so consumers enforce exact assignedTeam/siteRef matches. Apply inclusive start and exclusive end in the agreed timezone; America/Chicago in the October example is not an approved universal reporting timezone.
+
+**Limits on interpretation.** Current assignment and current Finished state exclude historical team attribution and later-reopened orders. Pagination is not an atomic snapshot. Missing dates make coverage incomplete; API errors must stop reporting rather than become zero counts. The guide reports November 25 Predev verification at 73 created and nine currently Finished for October across all locations, with zero missing dates. These are historical source-reported results, not fresh counts or tests run here. CHSSW-947 date filters/finishedAt and reporting approval remain unconfirmed. The Production guide retrieval failed, so no Production endpoint or current count is inferred. [Predev Created and Resolved WorkOrder Counts, version 5](https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22765868175).
 
 ### November 26, 2026: incremental update
 

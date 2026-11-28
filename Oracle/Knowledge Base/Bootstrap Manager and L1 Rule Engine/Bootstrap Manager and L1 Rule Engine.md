@@ -3,9 +3,9 @@ title: "Bootstrap Manager and L1 Rule Engine"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-26"
-source_review_date: "2026-11-26"
-research_checkpoint: "KB-2026-11-26-01"
+modified: "2026-11-28"
+source_review_date: "2026-11-28"
+research_checkpoint: "KB-2026-11-28-01"
 source_html: "12-bootstrap-l1.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "12-bootstrap-l1.html"
 # Bootstrap Manager and L1 rule engine
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 26, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 28, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 26, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 28, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose
 
@@ -60,13 +60,25 @@ L1 handles bounded recurring failures before more costly triage. Tango adds runb
 
 ### Current project context
 
-**Reviewed November 26, 2026:** The Vera case shows that management readiness does not guarantee bootstrap completion: SPDM inventory backfill was needed, followed by an unresolved firmware gate. E6 bootstrap is complete for three tracked racks, but network readiness/burn-in remains pending. No new global L1 rule/action limit is established.
+**Reviewed November 28, 2026:** Firmware validation signaled Bootstrap release for Vera, but attestation clearing led to SPDM failures rather than demonstrated success. Inventory presence, job preparation, test acquisition and signature verification are separate integration checks.
 
-[[#November 26, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 28, 2026: incremental update|Read the latest changes and sources below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 28, 2026: incremental update
+
+Review date: November 28. Operational events: November 26–28. Reporting guide: November 25, version 5. Source-reported checks were not independently repeated.
+
+**Vera moved past the firmware hold into failing Bootstrap tests.** Deepak reports 1.0.0 RC firmware validation complete late November 26 and tells the team to clear the Bootstrap block. Arindam reports clearing failed workflow attestations on November 27. This supersedes the earlier waiting-for-signal status, but does not prove the firmware installed on every tray or Bootstrap passed. [November 26: firmware validation signal](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795764351674209); [November 27: failed Bootstrap attestations cleared](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795775698786899).
+
+**Two data/test boundaries must stay separate.** Four additional racks, outside the earlier ten-rack backfill, failed job preparation because Inventory had no SPDM identities. Dhiraj reports all 72 trays now have 26 identities each, verified through Production Inventory API and database, under RMCS-40357. Iris later reports clearing four-rack attestations. Source verification of Inventory is not a successful Burninator rerun. [November 27: four-rack Inventory backfill](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795808463826549).
+
+**Current SPDM failure.** The latest handoff reports 179+ affected trays across 14 racks under RMCS-40397; an earlier handoff says 179 across ten. Treat the latest figure as source-reported scope requiring reconciliation. Rohith's sampled investigation, drafted with Codex assistance, reports 26 expected Inventory identities versus 11 advertised by OLOM, with 15 CPU/GPU/BlueField/CX identities missing and sampled HTTP 404 responses. A separate ERoT measurement signature failed despite matching nonce, identity and certificate-chain checks. Firmware versus verifier compatibility is not isolated. The source's possible known firmware defect is a hypothesis, not an accepted root cause. Muze/Jaya are asked to engage firmware/SPDM owners; accountable owner, correction and ETA remain unconfirmed. [November 27: source-reported SPDM investigation](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795851519701719); [November 28, 9:30 a.m. PST handoff](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795887054657209).
+
+**Architecture implication (inference).** Check Inventory identity availability before job preparation, firmware-exposed identities during acquisition, then nonce/identity/chain/signature validation. The observed failures belong to different boundaries. This is a diagnostic model for these cases, not a newly approved global state machine or L1 rule. E6 still awaits network readiness after its earlier completed bootstrap.
 
 ### November 26, 2026: incremental update
 

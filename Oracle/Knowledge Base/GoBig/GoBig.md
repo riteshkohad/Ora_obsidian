@@ -3,9 +3,9 @@ title: "GoBig"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-26"
-source_review_date: "2026-11-26"
-research_checkpoint: "KB-2026-11-26-01"
+modified: "2026-11-28"
+source_review_date: "2026-11-28"
+research_checkpoint: "KB-2026-11-28-01"
 source_html: "10-gobig.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "10-gobig.html"
 # GoBig: delivery architecture and readiness dependencies
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 26, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 28, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 26, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 28, 2026. Feature descriptions do not imply Production readiness.
 
 ### Delivery objective
 
@@ -64,13 +64,31 @@ These are people identified in the reviewed sources. Contributor or contact stat
 
 ### Current project context
 
-**Reviewed November 26, 2026:** All three tracked E6 racks still lack burn-in results. Ten Vera racks have corrected SPDM inventory, but bootstrap is held for a firmware decision; the handoff reports 10/14 management-ready and zero bootstrap completions. Reporting now has a documented interim Otter count method and CHSSW-947. PSU/Otter, access, validation and regional-connectivity gaps remain.
+**Reviewed November 28, 2026:** Vera Bootstrap is now failing SPDM checks after firmware validation and attestation clearing. Four more racks have source-verified Inventory backfill. E6 still awaits network readiness; rack 2621 PSU hardware is reported healthy. Reporting has a documented Predev API method, with Production details unverified.
 
-[[#November 26, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 28, 2026: incremental update|Read the latest changes and sources below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 28, 2026: incremental update
+
+Review date: November 28. Operational events: November 26–28. Reporting guide: November 25, version 5. Source-reported checks were not independently repeated.
+
+**Vera moved past the firmware hold into failing Bootstrap tests.** Deepak reports 1.0.0 RC firmware validation complete late November 26 and tells the team to clear the Bootstrap block. Arindam reports clearing failed workflow attestations on November 27. This supersedes the earlier waiting-for-signal status, but does not prove the firmware installed on every tray or Bootstrap passed. [November 26: firmware validation signal](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795764351674209); [November 27: failed Bootstrap attestations cleared](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795775698786899).
+
+**Two data/test boundaries must stay separate.** Four additional racks, outside the earlier ten-rack backfill, failed job preparation because Inventory had no SPDM identities. Dhiraj reports all 72 trays now have 26 identities each, verified through Production Inventory API and database, under RMCS-40357. Iris later reports clearing four-rack attestations. Source verification of Inventory is not a successful Burninator rerun. [November 27: four-rack Inventory backfill](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795808463826549).
+
+**Current SPDM failure.** The latest handoff reports 179+ affected trays across 14 racks under RMCS-40397; an earlier handoff says 179 across ten. Treat the latest figure as source-reported scope requiring reconciliation. Rohith's sampled investigation, drafted with Codex assistance, reports 26 expected Inventory identities versus 11 advertised by OLOM, with 15 CPU/GPU/BlueField/CX identities missing and sampled HTTP 404 responses. A separate ERoT measurement signature failed despite matching nonce, identity and certificate-chain checks. Firmware versus verifier compatibility is not isolated. The source's possible known firmware defect is a hypothesis, not an accepted root cause. Muze/Jaya are asked to engage firmware/SPDM owners; accountable owner, correction and ETA remain unconfirmed. [November 27: source-reported SPDM investigation](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795851519701719); [November 28, 9:30 a.m. PST handoff](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795887054657209).
+
+**E6 remains blocked at network readiness.** Racks 2521, 2621 and 2627 still await NETWORK_READY and BURNINATOR. The November 27 handoff reports eight reseated DAC connections with issues persisting and four inter-rack connections still missing. The November 28 handoff says direct Ring1 compute-to-MTOR connections are intentional and match DCMS; updated cutsheets are under IDNA-10312. CHS/LVV must confirm cabling/optics remediation, then NMC must confirm readiness and burn-in start. No passing readiness or burn-in result is shown. [November 27: PSU recovery and outstanding cabling](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795800468821559); [November 28, 9:30 a.m. PST handoff](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795887054657209).
+
+**Rack 2621 PSU recovery has a narrower scope than Otter closure.** The November 27 handoff reports power-cable reseating cleared the PSU fault and ILOM checks showed the host healthy. This supersedes the prior hardware-fault status. It does not establish a CHSSW-214 code fix, operator-access restoration, accepted Otter procedure completion, or completed C&C repair validation. [November 27: PSU recovery and outstanding cabling](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795800468821559).
+
+**Delivery impact.** Inventory recovery alone does not release the Vera cohort. Firmware/SPDM investigation and passing Bootstrap remain gates. E6 cabling/readiness is a separate gate. The reviewed evidence does not establish either December 3 delivery milestone complete. IDC handover contacts are confirmed, with the remaining-year coverage schedule maintained in Confluence rather than the Hub calendar. [November 26: IDC coverage reference](https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1795749857101759).
+
+**Reporting:** [Predev Created and Resolved WorkOrder Counts, version 5](https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22765868175) documents the Predev list/count method; see [[Knowledge Base/Executive Reporting and GoBig Metrics/Executive Reporting and GoBig Metrics|reporting details]].
 
 ### November 26, 2026: incremental update
 

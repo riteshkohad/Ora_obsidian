@@ -3,9 +3,9 @@ title: "Executive Reporting and GoBig Metrics"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-26"
-source_review_date: "2026-11-26"
-research_checkpoint: "KB-2026-11-26-01"
+modified: "2026-11-28"
+source_review_date: "2026-11-28"
+research_checkpoint: "KB-2026-11-28-01"
 source_html: "13-executive-reporting.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "13-executive-reporting.html"
 # Executive Reporting and GoBig Metrics
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 26, 2026 | Sources: Zoom AI summaries, project emails, Slack and GoBig Delivery Reporting v14. Direct recording and authoritative interface specifications remain unreviewed.
+> Working knowledge base | Source review: November 28, 2026 | Sources: Zoom AI summaries, project emails, Slack and GoBig Delivery Reporting v14. Direct recording and authoritative interface specifications remain unreviewed.
 
 ## Project overview
 
-Based on Zoom AI summaries, project emails, Slack and direct review of GoBig Delivery Reporting version 14 through November 26. The interim method is documented; manager approvals and API enhancements remain pending. Recordings, environment-specific API guides and implementation were not reviewed.
+Based on Zoom AI summaries, project emails, Slack, GoBig Delivery Reporting version 14 read November 26, and the Predev reporting guide version 5 read November 28. The interim method is documented; manager approvals and API enhancements remain pending. The Production guide could not be retrieved. No recordings or live API execution were reviewed in this update.
 
 ### Purpose and scope
 
@@ -47,7 +47,7 @@ Add GoBig delivery and repair views to the executive reporting system used for R
 
 **Current documented interim flow:** existing Otter APIs → manual WorkOrder collection/counting → current AI2CO assignment and reporting-period rules → draft leadership report input. Created uses createdAt; Resolved temporarily uses current Finished state and stateUpdatedAt. CHSSW-947 is needed for creation/finish filtering and a dedicated finishedAt timestamp. Scheduled cron automation is planned only after delivery and validation.
 
-This WorkOrder count model differs from earlier repair-ID/cycle discussions. Keep both units explicit. Historical repair.events plans are separate from operational repair.timeline; no event pipeline deployment is established by the reporting page. Environment-specific guides exist, but endpoints/authentication/pagination were not independently reviewed here.
+This WorkOrder count model differs from earlier repair-ID/cycle discussions. Keep both units explicit. Historical repair.events plans are separate from operational repair.timeline; no event pipeline deployment is established by the reporting page. The Predev guide documents GET /20180828/workOrders, authorized OCI request signing, opc-next-page pagination and local date filtering. The list contract lacks server-side date-range or aggregate-count parameters. Exact team/site scope must be checked by the consumer. These are documented rules, not a live API validation performed here; Production guide retrieval failed.
 
 ### ROMA and GoBig role
 
@@ -55,11 +55,21 @@ ROMA/Commercial provide the reporting pattern, but their OTS labels/component hi
 
 ### Current project context
 
-**Reviewed November 26, 2026:** GoBig Delivery Reporting v14 now documents an interim manual Otter WorkOrder method and future scheduled automation after CHSSW-947. Counts use current AI2CO assignment; stateUpdatedAt temporarily stands in for finish time. Manager approval, week boundaries, reopened/team-history treatment and other formulas remain pending. No GoBig Delivery tab is reported in the source document.
+**Reviewed November 28, 2026:** The Predev guide specifies paginated WorkOrder collection, local date filtering and exact current-team/site matching. Historical sample counts are not fresh delivery metrics. Production guide retrieval failed; CHSSW-947 and final metric approval remain unconfirmed.
 
-[[#November 26, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 28, 2026: incremental update|Read the latest changes and sources below.]]
 
 ## Changes, newest first
+
+### November 28, 2026: incremental update
+
+Review date: November 28. Operational events: November 26–28. Reporting guide: November 25, version 5. Source-reported checks were not independently repeated.
+
+**Documented Predev integration, read November 28.** The November 25 version 5 guide describes read-only GET /20180828/workOrders on the Predev Otter API in us-ashburn-1, using the operator's authorized OCI security-token session. API region is independent of WorkOrder site. Response records are in data.items; follow the opc-next-page header as the next request's page parameter, retaining other filters. The guide uses limit=1000 and sortBy=timeCreated, sortOrder=DESC. No report query or authentication was executed in this update.
+
+**Count rules and safeguards.** Created omits isActiveOnly so finished/canceled orders remain eligible, counts distinct workOrderId, and filters createdAt locally. Finished uses state=Finished, not status, then filters stateUpdatedAt locally. The documented list contract has no server-side date-range or aggregate count. Team/site API filters are substring matches, so consumers enforce exact assignedTeam/siteRef matches. Apply inclusive start and exclusive end in the agreed timezone; America/Chicago in the October example is not an approved universal reporting timezone.
+
+**Limits on interpretation.** Current assignment and current Finished state exclude historical team attribution and later-reopened orders. Pagination is not an atomic snapshot. Missing dates make coverage incomplete; API errors must stop reporting rather than become zero counts. The guide reports November 25 Predev verification at 73 created and nine currently Finished for October across all locations, with zero missing dates. These are historical source-reported results, not fresh counts or tests run here. CHSSW-947 date filters/finishedAt and reporting approval remain unconfirmed. The Production guide retrieval failed, so no Production endpoint or current count is inferred. [Predev Created and Resolved WorkOrder Counts, version 5](https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22765868175).
 
 ### November 26, 2026: incremental update
 

@@ -3,9 +3,9 @@ title: "Repair V2 C&C - FRMS"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-26"
-source_review_date: "2026-11-26"
-research_checkpoint: "KB-2026-11-26-01"
+modified: "2026-11-28"
+source_review_date: "2026-11-28"
+research_checkpoint: "KB-2026-11-28-01"
 source_html: "03-repair-v2-cnc.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "03-repair-v2-cnc.html"
 # Repair V2 C&C / FRMS: repair lifecycle orchestration
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 26, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 28, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 26, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 28, 2026. Feature descriptions do not imply Production readiness.
 
 ### Identity and responsibility
 
@@ -76,13 +76,21 @@ The November 19 C&C clarification confirms `PRE_REPAIR_DIAGNOSTICS` in the revie
 
 ### Current project context
 
-**Reviewed November 26, 2026:** Network Generic Link Repair order creation now has a successful reported case, while final validation and closure remain open. Missing preproduction Inventory data blocks rack-frame/cable-cartridge tests. A new unfiltered repair-list response defect affects Testlab-ZHE. Otter PSU blocking and reporting timestamps are separate dependencies; FRMS 0.0.271 is only an approval request in reviewed evidence.
+**Reviewed November 28, 2026:** Rack 2621 PSU hardware recovery is reported, without proof of Otter software or repair-chain closure. Vera SPDM failures now have repair evidence, distinct from earlier Inventory job-preparation failures that produced no test-generated repair. Existing validation and UI-list gaps remain unclosed.
 
-[[#November 26, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 28, 2026: incremental update|Read the latest changes and sources below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 28, 2026: incremental update
+
+Review date: November 28. Operational events: November 26–28. Reporting guide: November 25, version 5. Source-reported checks were not independently repeated.
+
+**Rack 2621 PSU recovery has a narrower scope than Otter closure.** The November 27 handoff reports power-cable reseating cleared the PSU fault and ILOM checks showed the host healthy. This supersedes the prior hardware-fault status. It does not establish a CHSSW-214 code fix, operator-access restoration, accepted Otter procedure completion, or completed C&C repair validation. [November 27: PSU recovery and outstanding cabling](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795800468821559).
+
+**Failure-to-repair boundary.** Four Vera racks initially failed Bootstrap job preparation before the SPDM test, so the source reports no test result or test-generated repair at that stage. Inventory backfill is reported complete. Later test_spdm_identities failures have repair comments under RMCS-40397. Do not count missing prerequisites and actual failed diagnostic repairs as the same event, or infer a completed validation chain. [November 27: job preparation failed before test/repair](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795786047886489); [November 27: four-rack Inventory backfill](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795808463826549); [November 27: test failures and repair comments](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795783914421109).
 
 ### November 26, 2026: incremental update
 
