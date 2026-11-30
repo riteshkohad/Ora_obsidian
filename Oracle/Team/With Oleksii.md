@@ -7,4 +7,5 @@
 	- How often do we go for lunches (Weekly / biWeekly)
 	- Any birthday celebrations like cake or lunchs
 	- Any big holiday celebration like Chrismas and Thanks giving 
-	- 
+- [[There are more people added in Asgard Team standup Not sure what was the purpose]]
+- 
