@@ -15,7 +15,7 @@ projects:
 id: e2b600f9-a4ca-4103-a60f-6698a2f00c5f
 createdBy: ChatGPT
 sourceMeetingDate: 2026-11-18
-sourceDailyNote: "[[Daily Notes/2026-11-18]]"
+sourceDailyNote: "[[2026-11-18]]"
 ---
 
 - Arrange a short discussion with Thomas to confirm post-handover migration scope, remaining tool compatibility/testing, fallback, and who owns a go/no-go decision.
@@ -24,7 +24,7 @@ sourceDailyNote: "[[Daily Notes/2026-11-18]]"
 - Ownership: Ritesh Kohad. Explicit personal action in the source summary.
 - Scheduled November19 is a suggested review date; no firm due date is supplied.
 - Source: [November 18 Zoom summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpcAAA%3D&exvsurl=1&viewmodel=ReadMessageItem).
-- [[Daily Notes/2026-11-18]]
+- [[2026-11-18]]
 
 <!-- chatgpt-review-2026-11-20 -->
 - November 19 walkthrough: Pratima owns asking Thomas for availability and connecting him with Ritesh. Reported migration progress remains about 90%, not verified completion. Confirm scope, remaining tests, fallback and go/no-go ownership through this existing task; avoid duplicate scheduling. Preserve the user-set normal priority and November 19 review date.

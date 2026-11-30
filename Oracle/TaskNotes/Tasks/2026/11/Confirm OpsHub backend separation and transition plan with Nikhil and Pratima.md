@@ -1,5 +1,5 @@
 ---
-title: "Confirm OpsHub backend separation and transition plan with Nikhil and Pratima"
+title: Confirm OpsHub backend separation and transition plan with Nikhil and Pratima
 status: open
 priority: by-chatgpt
 scheduled: 2026-11-20
@@ -15,7 +15,7 @@ projects:
 id: 11a79f24-179a-4c2a-bb87-62a74a4af71c
 createdBy: ChatGPT
 sourceMeetingDate: 2026-11-19
-sourceDailyNote: "[[Daily Notes/2026-11-19]]"
+sourceDailyNote: "[[2026-11-19]]"
 ---
 
 - Ritesh requested a review of the high-level OpsHub backend separation and transition plan with Nikhil and Pratima.
@@ -25,7 +25,7 @@ sourceDailyNote: "[[Daily Notes/2026-11-19]]"
 - Suggested review November 20. No source delivery deadline was specified; no due date invented.
 - No meeting, permissions, application, or operational change has been performed by this workflow.
 - Source: [November 19 Roma stand-up](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpdAAA%3D&exvsurl=1&viewmodel=ReadMessageItem).
-- [[Daily Notes/2026-11-19]]
+- [[2026-11-19]]
 
 <!-- chatgpt-review-2026-11-22 -->
 - November 20: Nikhil and Pratima own dev/pre-prod setup, database migration planning and a milestone tracker. Ingestion was unconfirmed. Himanshu separately described tenancy/code separation in Asgard; reconcile the designs and architecture-review outcome rather than assume approval.

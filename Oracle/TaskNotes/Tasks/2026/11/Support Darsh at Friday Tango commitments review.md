@@ -16,7 +16,7 @@ projects:
 id: 57a49bf5-a296-4eae-b02b-3df1c89266a6
 createdBy: ChatGPT
 sourceMeetingDate: 2026-11-18
-sourceDailyNote: "[[Daily Notes/2026-11-18]]"
+sourceDailyNote: "[[2026-11-18]]"
 ---
 
 - Support Darsh in the Friday November20 first-half stakeholder review. Darsh owns arranging and leading it; confirm attendees and that the design/recap reaches the agreed stakeholders before creating any duplicate meeting.
@@ -26,7 +26,7 @@ sourceDailyNote: "[[Daily Notes/2026-11-18]]"
 - Due November20 comes from the source Friday review; exact time requires confirmation.
 - Source: [November 18 Zoom summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpbAAA%3D&exvsurl=1&viewmodel=ReadMessageItem).
 - Additional source: [Stakeholder integration review](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpaAAA%3D&exvsurl=1&viewmodel=ReadMessageItem).
-- [[Daily Notes/2026-11-18]]
+- [[2026-11-18]]
 
 <!-- chatgpt-review-2026-11-22 -->
 - November 20 NMC/Burninator discussion: Darsh owns Jira create/monitor runbook behavior, timeout and fallback to AI2CO. Confirm owners/ETA and whether the Friday review happened. Two days was an example timeout, not an agreed personal deadline. Tool/runbook ownership review is tracked separately.

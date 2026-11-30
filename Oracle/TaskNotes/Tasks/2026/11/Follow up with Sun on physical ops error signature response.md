@@ -15,7 +15,7 @@ projects:
 id: 312d7fc1-8413-4225-8e3e-bd40e2ef29ba
 createdBy: ChatGPT
 sourceMeetingDate: 2026-11-20
-sourceDailyNote: "[[Daily Notes/2026-11-20]]"
+sourceDailyNote: "[[2026-11-20]]"
 sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwOAAA%3D&exvsurl=1&viewmodel=ReadMessageItem
 completedDate: 2026-11-23
 ---
@@ -27,4 +27,4 @@ completedDate: 2026-11-23
 - Saif owns the investigation and impact analysis. Pratima assigned him other backlog work while waiting. The detailed summary says to keep the low-volume bounce issue in backlog and monitor; do not infer a production emergency from its inconsistent recap percentage.
 - No message has been sent by this workflow.
 - Source: [November 20 Zoom summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwOAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
-- [[Daily Notes/2026-11-20]]
+- [[2026-11-20]]

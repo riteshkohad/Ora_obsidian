@@ -15,7 +15,7 @@ projects:
 id: fa4993b9-af2b-41cc-9d65-7135c2ecdf50
 createdBy: ChatGPT
 sourceMeetingDate: 2026-11-20
-sourceDailyNote: "[[Daily Notes/2026-11-20]]"
+sourceDailyNote: "[[2026-11-20]]"
 sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwOAAA%3D&exvsurl=1&viewmodel=ReadMessageItem
 completedDate: 2026-11-24
 ---
@@ -30,4 +30,4 @@ completedDate: 2026-11-24
 - No message or operational change has been performed.
 - Additional source: [Hajar ingestion workflow sync](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwPAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
 - Source: [November 20 Zoom summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwOAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
-- [[Daily Notes/2026-11-20]]
+- [[2026-11-20]]

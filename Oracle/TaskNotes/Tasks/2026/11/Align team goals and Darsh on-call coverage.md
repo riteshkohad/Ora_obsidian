@@ -8,7 +8,7 @@ dateModified: 2026-11-25T13:52:51.066-08:00
 id: 87ede498-9aad-415f-9b23-3071daae5c74
 createdBy: ChatGPT
 sourceMeetingDate: 2026-11-24
-sourceDailyNote: "[[Daily Notes/2026-11-24]]"
+sourceDailyNote: "[[2026-11-24]]"
 sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh2AAA%3D&exvsurl=1&viewmodel=ReadMessageItem
 tags:
   - task
@@ -25,4 +25,4 @@ due: 2026-11-30
 - No firm deadline for Ritesh was given. Plan before the absence; the absence dates are a dependency, not an invented due date.
 - No meeting invite or message has been sent.
 - Source: [November 24 Zoom summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh2AAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
-- [[Daily Notes/2026-11-24]]
+- [[2026-11-24]]

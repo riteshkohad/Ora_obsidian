@@ -15,7 +15,7 @@ projects:
 id: d9902708-4b68-4c32-8c3b-42e6a5fc541a
 createdBy: ChatGPT
 sourceMeetingDate: 2026-11-18
-sourceDailyNote: "[[Daily Notes/2026-11-18]]"
+sourceDailyNote: "[[2026-11-18]]"
 completedDate: 2026-11-19
 ---
 
@@ -25,4 +25,4 @@ completedDate: 2026-11-19
 - Ownership: Ritesh Kohad. Explicit personal action in the source summary.
 - Scheduled November19 is a suggested review date; no firm due date is supplied.
 - Source: [November 18 Zoom summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAQSDpWAAA%3D&exvsurl=1&viewmodel=ReadMessageItem).
-- [[Daily Notes/2026-11-18]]
+- [[2026-11-18]]

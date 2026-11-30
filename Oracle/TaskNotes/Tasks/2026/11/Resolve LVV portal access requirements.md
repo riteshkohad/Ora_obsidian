@@ -15,7 +15,7 @@ projects:
 id: 6ad2d01b-4ae8-4d9a-82ef-627119d74863
 createdBy: ChatGPT
 sourceMeetingDate: 2026-11-20
-sourceDailyNote: "[[Daily Notes/2026-11-20]]"
+sourceDailyNote: "[[2026-11-20]]"
 sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwPAAA%3D&exvsurl=1&viewmodel=ReadMessageItem
 completedDate: 2026-11-23
 ---
@@ -26,4 +26,4 @@ completedDate: 2026-11-23
 - Record the LVV access error and identify the required entitlement and approved access path. The meeting suggests a screenshot, but this workflow has not captured or uploaded one or requested access.
 - This is a distinct LVV portal issue reported on November 20. The earlier DevOps and trend portal access task is already complete and stays complete.
 - Source: [November 20 Zoom summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwPAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
-- [[Daily Notes/2026-11-20]]
+- [[2026-11-20]]

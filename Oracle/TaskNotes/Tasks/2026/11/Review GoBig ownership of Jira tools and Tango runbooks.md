@@ -15,7 +15,7 @@ projects:
 id: a99633fd-4cc0-4fd0-aa83-dd29b18920b8
 createdBy: ChatGPT
 sourceMeetingDate: 2026-11-20
-sourceDailyNote: "[[Daily Notes/2026-11-20]]"
+sourceDailyNote: "[[2026-11-20]]"
 sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwSAAA%3D&exvsurl=1&viewmodel=ReadMessageItem
 completedDate: 2026-11-23
 ---
@@ -28,4 +28,4 @@ completedDate: 2026-11-23
 - Confirm accountable owners and transition conditions. The source-reported arrangement is not independently verified policy.
 - No message or tool/runbook change has been performed.
 - Source: [November 20 Zoom summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAT2hwSAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
-- [[Daily Notes/2026-11-20]]
+- [[2026-11-20]]

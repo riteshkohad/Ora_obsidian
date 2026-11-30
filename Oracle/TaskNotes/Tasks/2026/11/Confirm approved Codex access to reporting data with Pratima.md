@@ -15,7 +15,7 @@ projects:
 id: 5da1add9-b450-486a-a92a-619e5644996a
 createdBy: ChatGPT
 sourceMeetingDate: 2026-11-23
-sourceDailyNote: "[[Daily Notes/2026-11-23]]"
+sourceDailyNote: "[[2026-11-23]]"
 sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh0AAA%3D&exvsurl=1&viewmodel=ReadMessageItem
 completedDate: 2026-11-25
 ---
@@ -28,4 +28,4 @@ completedDate: 2026-11-25
 - The user has already completed the LVV and prior DevOps access tasks and the Roma dashboard source-fix task. This is the distinct Codex reporting connection action from November 23; those completed tasks stay complete.
 - No connector configuration, service enablement, permissions, data upload or operational change has been performed.
 - Source: [November 23 Zoom summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh0AAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
-- [[Daily Notes/2026-11-23]]
+- [[2026-11-23]]
