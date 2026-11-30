@@ -3,4 +3,3 @@
 - [[Do we need to be on call for Roma]]
 - [[On call for GoBig]]
 - [[Add GoBig Numbers on Portal]]
-- 
