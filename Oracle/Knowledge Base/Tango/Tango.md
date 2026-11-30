@@ -3,9 +3,9 @@ title: "Tango"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-26"
-source_review_date: "2026-11-26"
-research_checkpoint: "KB-2026-11-26-01"
+modified: "2026-11-30"
+source_review_date: "2026-11-30"
+research_checkpoint: "KB-2026-11-30-01"
 source_html: "01-tango.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "01-tango.html"
 # Tango: automated assessment and runbooks
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 26, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 30, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 26, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 30, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and scope
 
@@ -68,17 +68,29 @@ ROMA runbooks provide an existing automation base. Porting to GoBig requires new
 
 ### Current controls and routing dependencies
 
-LSE stop remains source-reported live, with conditional payload enrichment tracked in TANGO-1042 and no confirmed scope fix. TANGO-688 still has no passing operator retest and PHX deployment status is being requested. Mock renaming is deployed as a workaround; the platform verifier fix is merged but awaits confirmed release/validation. Attachment IPs do not replace the tool's Inventory-derived allowlist.
+Project access has recovered for the reported November 29–30 cases, while TANGO-854 remains active and proactive alerting is requested. The platform verifier fix remains merged with rollout/retest unconfirmed in new evidence. Attachment IPs still do not replace Inventory-derived allowlists. RMCS-40417 exposes separate Tango completion-artifact and Repair failed-response validation work. PHX hold release/context-aware matching and migration acceptance remain unconfirmed.
 
 ### Current project context
 
-**Reviewed November 26, 2026:** The mock-name workaround is reported deployed; the platform verifier fix is merged for a future release. Attachment IPs do not authorize BMC connectivity when the Inventory-derived allowlist lacks the endpoint. Intermittent project admission blocks NVSwitch testing. PHX hold-release/matching dates and migration completion remain requested, with no passing acceptance update.
+**Reviewed November 30, 2026:** Project access is operator-confirmed restored for the reported cases, while TANGO-854 remains active and proactive alerts are requested. RMCS-40417 separates ambiguous completion evidence selection from Repair rejecting a FAILED payload. No deployed completion fix or recovered repair is shown.
 
-[[#November 26, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 30, 2026: incremental update|Read the latest changes and sources below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 30, 2026: incremental update
+
+Review date: November 30. New operational discussions: November 28–30; the failed completion event is dated November 27. Older thread evidence is labeled as a reread. Source-reported checks were not independently repeated.
+
+**RMCS-40417 is a two-service failure, not an absent Tango response.** Later engineering evidence corrects the initial handoff description that no completion was visible. Pavel shares a Codex-assisted investigation reporting ambiguous manual_triage_completion artifact selection during completion-payload generation. Tango did emit JobCompleted: FAILED at November 27, 10:22:04 UTC. Neha identifies the exact Repair DLQ rejection on repair.job.from.tango as `IllegalArgumentException: recommendation is required`. Repair's validator required a recommendation even for FAILED. Missing externalExecutionId was not the rejection reason; Neha says the current consumer allows it to be absent. These are engineering-reported findings, not a repository review or independently reproduced test here. [November 28: Tango investigation shared with Codex assistance](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795917867861009); [November 28: Repair engineer identifies failed-completion validation error](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795924484946689).
+
+**Contract and recovery remain open work.** Tango needs unambiguous completion-artifact selection; Repair needs an agreed failed-assessment contract and status-aware recommendation validation. A fabricated recommendation is not a valid repair for the contract. The last verified repair state in the thread is NEEDS_ATTENTION v3, with the previous Tango child timed out and the DLQ message still open. The engineers report no retry or mutation. They require a current-state recheck, coordinated DLQ handling and a fresh attempt after addressing the issue; replaying the old response alone will not revive the closed child. No deployed fix or recovered repair is shown. [November 28: Repair engineer identifies failed-completion validation error](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795924484946689).
+
+**Project access recovered, long-term reliability remains open.** Arush reports the recurring project-access verification failure blocking VR NVSwitch testing on November 29, then confirms access restored later that evening. Krishna identifies TANGO-854 as the active long-term project-admission recovery work. Pratikshya requests proactive alerting; no deployed alert is confirmed. Separately, Apparao confirms the AI2 Manufacturing Ops project access error is gone on November 30. These are operator-confirmed recoveries for the reported cases, not proof that all access paths or the lasting fix are complete. [November 29: operator confirms Tango project access restored](https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1796016963373519); [November 29: TANGO-854 long-term fix remains active](https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1796017030488049); [November 29: proactive alerting requested](https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1796017346138219); [November 30: Manufacturing Ops project access working](https://oracle.enterprise.slack.com/archives/C0C309HSL2W/p1796026908530049).
+
+**Named follow-up contacts, not completed commitments.** Darsh asks for tracker ETAs, latest notes and blockers from Vitaliy for TANGO-815, Pavel for TANGO-813, Mayank for TANGO-527/981, Weihan for TANGO-836, Jitu for TANGO-840 and William for TANGO-676. This establishes requested follow-up contacts; it does not supply committed dates, change their full ownership scope or prove rollout. Prior PHX hold-release/context-aware matching, migration completion, verifier rollout/retest and missing-BMC questions remain unclosed by the new evidence. [November 30: named contacts asked for story ETAs](https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1796027973282139).
 
 ### November 26, 2026: incremental update
 

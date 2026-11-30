@@ -3,9 +3,9 @@ title: "Ticket Wizard"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-26"
-source_review_date: "2026-11-26"
-research_checkpoint: "KB-2026-11-26-01"
+modified: "2026-11-30"
+source_review_date: "2026-11-30"
+research_checkpoint: "KB-2026-11-30-01"
 source_html: "02-ticket-wizard.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "02-ticket-wizard.html"
 # Ticket Wizard: operator workflow and cloud integration
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 26, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 30, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 26, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 30, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and scope
 
@@ -60,13 +60,21 @@ The November 19 walkthrough describes pre-handover grouping by test name with Bu
 
 ### Current project context
 
-**Reviewed November 26, 2026:** The Hub standup proposes separate Ticket Wizard backend/cache responsibilities and a December transition, but scope and deployment are unverified. Repair comments in Otter and GoBig reporting timestamp/filter delivery remain dependencies. No new direct Ticket Wizard reliability acceptance was found.
+**Reviewed November 30, 2026:** The AI2 Manufacturing Ops project in Tango is reported accessible again. This is a downstream access recovery, not Ticket Wizard reliability acceptance. Existing MTM, pairing, keepalive and migration questions remain unclosed.
 
-[[#November 26, 2026: incremental update|Read the latest changes and source links below.]]
+[[#November 30, 2026: incremental update|Read the latest changes and sources below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 30, 2026: incremental update
+
+Review date: November 30. New operational discussions: November 28–30; the failed completion event is dated November 27. Older thread evidence is labeled as a reread. Source-reported checks were not independently repeated.
+
+**Project access recovered, long-term reliability remains open.** Arush reports the recurring project-access verification failure blocking VR NVSwitch testing on November 29, then confirms access restored later that evening. Krishna identifies TANGO-854 as the active long-term project-admission recovery work. Pratikshya requests proactive alerting; no deployed alert is confirmed. Separately, Apparao confirms the AI2 Manufacturing Ops project access error is gone on November 30. These are operator-confirmed recoveries for the reported cases, not proof that all access paths or the lasting fix are complete. [November 29: operator confirms Tango project access restored](https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1796016963373519); [November 29: TANGO-854 long-term fix remains active](https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1796017030488049); [November 29: proactive alerting requested](https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1796017346138219); [November 30: Manufacturing Ops project access working](https://oracle.enterprise.slack.com/archives/C0C309HSL2W/p1796026908530049).
+
+**Product boundary.** The report was posted in the Ticket Wizard user channel but names Tango project admission. It does not verify a Ticket Wizard code change, local-agent recovery, factory dashboard acceptance or the proposed December transition.
 
 ### November 26, 2026: incremental update
 

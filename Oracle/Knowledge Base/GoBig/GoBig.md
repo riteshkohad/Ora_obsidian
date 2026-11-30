@@ -3,9 +3,9 @@ title: "GoBig"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-28"
-source_review_date: "2026-11-28"
-research_checkpoint: "KB-2026-11-28-01"
+modified: "2026-11-30"
+source_review_date: "2026-11-30"
+research_checkpoint: "KB-2026-11-30-01"
 source_html: "10-gobig.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "10-gobig.html"
 # GoBig: delivery architecture and readiness dependencies
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 28, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 30, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 28, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 30, 2026. Feature descriptions do not imply Production readiness.
 
 ### Delivery objective
 
@@ -64,13 +64,41 @@ These are people identified in the reviewed sources. Contributor or contact stat
 
 ### Current project context
 
-**Reviewed November 28, 2026:** Vera Bootstrap is now failing SPDM checks after firmware validation and attestation clearing. Four more racks have source-verified Inventory backfill. E6 still awaits network readiness; rack 2621 PSU hardware is reported healthy. Reporting has a documented Predev API method, with Production details unverified.
+**Reviewed November 30, 2026:** Otter operators confirm 251 Vera work orders Ready, while Vera Bootstrap still waits on SPDM fixes and E6 readiness remains unconfirmed. Redfish 404s are linked to host power state; ERoT signature verification remains separate. Tango access recovered, but the lasting admission fix and a two-service completion failure remain open.
 
-[[#November 28, 2026: incremental update|Read the latest changes and sources below.]]
+[[#November 30, 2026: incremental update|Read the latest changes and sources below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 30, 2026: incremental update
+
+Review date: November 30. New operational discussions: November 28–30; the failed completion event is dated November 27. Older thread evidence is labeled as a reread. Source-reported checks were not independently repeated.
+
+**Vera SPDM now has a more specific diagnosis.** Muze reports that the 15 Redfish HTTP 404 component responses occur while the host is powered off and disappear when it is powered on. This updates the earlier unresolved missing-identity observation for the investigated case; it is separate from the already reported Inventory backfills. The test-bundle fix is PR 918. The November 29 handoff reports its build passing, but approvals, merge and deployment remain pending in the reviewed evidence. [November 28: Burninator separates host-power 404s from signature failure](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795897753153969); [November 29: PR 918 build passes, approval/deployment pending](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796001300306439).
+
+**Signature verification is still blocking.** ERoT_BMC_0 signature verification remains a separate failure. Burninator uses the HoPS-developed redfish-cli tool to attest component identity; Touchstone collects factory identities and uses the same tool. Muze is seeking HoPS/Touchstone help. BMP-1095555 is the HoPS support request, and its automatic closure is not evidence of a fix. The reread HoPS thread has requests to Vidul Verma, Luxing Shen and Ilham Obili, without an accepted investigation owner, fix or ETA. Do not attribute the fault to a confirmed firmware defect. [November 28: redfish-cli and factory-attestation dependencies](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795925809754419); [HoPS investigation request, reread November 30](https://oracle.enterprise.slack.com/archives/C7GH95CGN/p1795913354721539); [November 30: BMP auto-closure did not resolve signature failure](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796032187629829).
+
+**Tracking and units.** RMCS-40415 now tracks both SPDM categories; Darsh asked that RMCS-40397 be closed as a duplicate, but closure was not independently verified. A November 28 snapshot reports 252 repair orders across 14 racks: 250 IN_PROGRESS with SPDM failures, one NEEDS_ATTENTION after Tango assessment handling, and one IN_PROGRESS with OLOM connectivity failure before SPDM ran. These are repair-order counts, not a reconciliation of the earlier 179+ tray count or successful Bootstrap completions. [November 28: consolidate SPDM tracking under RMCS-40415](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795910427505709); [November 28: 252-repair snapshot across 14 Vera racks](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795894397816139).
+
+**E6 physical work progressed, readiness did not close.** CHS reports that the 19 missing optics were provided to LVV. All four previously missing runs on 2627 now show LLDP neighbors, and a November 29 handoff reports switch checks passing. Later CHS checks still show some MTOR12 links down, and one faulty DAC remains on rack 2521, FTOR1 Ethernet20/1 to compute9 enp33s0f0, with no onsite spare reported. Do not interpret the earlier missing-run correction as every physical link passing. [E6 coordination thread, reread November 30](https://oracle.enterprise.slack.com/archives/C0C5H94G725/p1795547788659529).
+
+**Compute validation and ownership remain open.** CHS reports ubuntu hostnames on computes, with ens340np1 instead of expected enp33s0f0 on 2521/2621. CHS suspects image/firmware provisioning; this is not an established root cause. Rohith says Burninator does not modify hostnames or NIC names and does not identify the correct owning team. NMC's Prakhar reports rack 2627 Network_Readiness IN_PROGRESS with 3/12 devices validated and asks NHI to identify exact host-interface rule failures. This narrows the remaining issue beyond cabling while leaving the provisioning/model/validation split unresolved. NETWORK_READY and BURNINATOR start for all three racks are still unconfirmed. [E6 coordination thread, reread November 30](https://oracle.enterprise.slack.com/archives/C0C5H94G725/p1795547788659529); [November 30, 1:35 a.m. PST handoff](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796031342823929).
+
+**251 work orders are source-confirmed Ready.** CHSSW-225 tracks Generic Manual Triage orders unexpectedly Blocked / Pending Part(s), while RMC execution eligibility was READY and no replacement requirement had been identified. Javier describes changing the parts-check behavior so AI2CO orders are not blocked on parts. On November 29 he reports the orders Ready, and Darsh independently confirms all 251 from the operator side. This is evidence that the affected cohort was unblocked, not verification of a universal rule for every team or confirmation that physical spares exist. [November 29: AI2CO parts-block change described](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795972907062229); [November 29: 251 work orders confirmed Ready](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795984617899849).
+
+**Ready means executable work, not repaired hardware.** Darsh explicitly clarifies that Ready is an Otter task status. AI2CO can execute the assigned procedure, take required action or complete with the appropriate team-handoff outcome. It does not mean trays/GPUs are bootstrapped or ready to bootstrap. Nikunj says Generic Manual Triage can engage CHS after the work order reaches Ready; actual completion of the OLOM connectivity handoff is not shown. [November 29: Ready is Otter task status](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795984829009689); [November 28: Generic Manual Triage can engage CHS](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795904127757859).
+
+**Unanswered workflow questions remain questions.** Darsh asks whether an order with no required manual action should be Finished, and whether cancellation triggers the same Burninator validation path as normal completion. The reviewed thread does not settle either question. Do not turn the question into an instruction to finish without remediation or to cancel as a substitute for validation. [November 28: no-action completion and cancellation questions remain open](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795905185850929).
+
+**RMCS-40417 is a two-service failure, not an absent Tango response.** Later engineering evidence corrects the initial handoff description that no completion was visible. Pavel shares a Codex-assisted investigation reporting ambiguous manual_triage_completion artifact selection during completion-payload generation. Tango did emit JobCompleted: FAILED at November 27, 10:22:04 UTC. Neha identifies the exact Repair DLQ rejection on repair.job.from.tango as `IllegalArgumentException: recommendation is required`. Repair's validator required a recommendation even for FAILED. Missing externalExecutionId was not the rejection reason; Neha says the current consumer allows it to be absent. These are engineering-reported findings, not a repository review or independently reproduced test here. [November 28: Tango investigation shared with Codex assistance](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795917867861009); [November 28: Repair engineer identifies failed-completion validation error](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795924484946689).
+
+**Contract and recovery remain open work.** Tango needs unambiguous completion-artifact selection; Repair needs an agreed failed-assessment contract and status-aware recommendation validation. A fabricated recommendation is not a valid repair for the contract. The last verified repair state in the thread is NEEDS_ATTENTION v3, with the previous Tango child timed out and the DLQ message still open. The engineers report no retry or mutation. They require a current-state recheck, coordinated DLQ handling and a fresh attempt after addressing the issue; replaying the old response alone will not revive the closed child. No deployed fix or recovered repair is shown. [November 28: Repair engineer identifies failed-completion validation error](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795924484946689).
+
+**Project access recovered, long-term reliability remains open.** Arush reports the recurring project-access verification failure blocking VR NVSwitch testing on November 29, then confirms access restored later that evening. Krishna identifies TANGO-854 as the active long-term project-admission recovery work. Pratikshya requests proactive alerting; no deployed alert is confirmed. Separately, Apparao confirms the AI2 Manufacturing Ops project access error is gone on November 30. These are operator-confirmed recoveries for the reported cases, not proof that all access paths or the lasting fix are complete. [November 29: operator confirms Tango project access restored](https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1796016963373519); [November 29: TANGO-854 long-term fix remains active](https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1796017030488049); [November 29: proactive alerting requested](https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1796017346138219); [November 30: Manufacturing Ops project access working](https://oracle.enterprise.slack.com/archives/C0C309HSL2W/p1796026908530049).
+
+**Delivery and coverage.** These changes remove one execution block without establishing a completed December 3 milestone. The handoff thread also records a missed IDC war-room join and later acknowledgement; a coverage schedule alone does not prove an accepted handover. [November 29: missed handover join reported](https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1796023630625739); [November 29: acknowledgement and ongoing issue monitoring](https://oracle.enterprise.slack.com/archives/C0CFSD8Q4BZ/p1796023912937119).
 
 ### November 28, 2026: incremental update
 

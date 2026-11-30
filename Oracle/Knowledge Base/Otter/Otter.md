@@ -3,9 +3,9 @@ title: "Otter"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-28"
-source_review_date: "2026-11-28"
-research_checkpoint: "KB-2026-11-28-01"
+modified: "2026-11-30"
+source_review_date: "2026-11-30"
+research_checkpoint: "KB-2026-11-30-01"
 source_html: "04-otter.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "04-otter.html"
 # Otter: procedures, work orders, and human repair
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 28, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 30, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 28, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 30, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose
 
@@ -72,13 +72,25 @@ Ocean paging integration is reported tested with Otter, with routing/setup instr
 
 ### Current project context
 
-**Reviewed November 28, 2026:** Rack 2621 PSU hardware is reported healthy after cable reseating; CHSSW-214 software/procedure closure remains unconfirmed. The Predev reporting guide now supplies list pagination, local date filtering and exact team/site matching rules.
+**Reviewed November 30, 2026:** All 251 affected Vera work orders are source-confirmed Ready after parts-block work under CHSSW-225. Operators can execute procedures or use the team-handoff path. This is distinct from Bootstrap success. No-action completion and cancellation-to-validation semantics remain unanswered.
 
-[[#November 28, 2026: incremental update|Read the latest changes and sources below.]]
+[[#November 30, 2026: incremental update|Read the latest changes and sources below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 30, 2026: incremental update
+
+Review date: November 30. New operational discussions: November 28–30; the failed completion event is dated November 27. Older thread evidence is labeled as a reread. Source-reported checks were not independently repeated.
+
+**251 work orders are source-confirmed Ready.** CHSSW-225 tracks Generic Manual Triage orders unexpectedly Blocked / Pending Part(s), while RMC execution eligibility was READY and no replacement requirement had been identified. Javier describes changing the parts-check behavior so AI2CO orders are not blocked on parts. On November 29 he reports the orders Ready, and Darsh independently confirms all 251 from the operator side. This is evidence that the affected cohort was unblocked, not verification of a universal rule for every team or confirmation that physical spares exist. [November 29: AI2CO parts-block change described](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795972907062229); [November 29: 251 work orders confirmed Ready](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795984617899849).
+
+**Ready means executable work, not repaired hardware.** Darsh explicitly clarifies that Ready is an Otter task status. AI2CO can execute the assigned procedure, take required action or complete with the appropriate team-handoff outcome. It does not mean trays/GPUs are bootstrapped or ready to bootstrap. Nikunj says Generic Manual Triage can engage CHS after the work order reaches Ready; actual completion of the OLOM connectivity handoff is not shown. [November 29: Ready is Otter task status](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795984829009689); [November 28: Generic Manual Triage can engage CHS](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795904127757859).
+
+**Unanswered workflow questions remain questions.** Darsh asks whether an order with no required manual action should be Finished, and whether cancellation triggers the same Burninator validation path as normal completion. The reviewed thread does not settle either question. Do not turn the question into an instruction to finish without remediation or to cancel as a substitute for validation. [November 28: no-action completion and cancellation questions remain open](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795905185850929).
+
+**Earlier PSU case clarified by the reread thread.** Scott and David report coordinating the CHSSW-214 work-order unblock; Greg reports reseating the PSU cable, completing the Otter workflow and seeing the ILOM fault clear. This adds source-reported procedure completion to the prior hardware-recovery evidence. It does not confirm a general software fix or downstream C&C validation/closure. [E6 coordination thread, reread November 30](https://oracle.enterprise.slack.com/archives/C0C5H94G725/p1795547788659529).
 
 ### November 28, 2026: incremental update
 

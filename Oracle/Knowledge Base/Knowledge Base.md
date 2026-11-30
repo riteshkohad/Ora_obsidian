@@ -3,15 +3,15 @@ title: "Knowledge Base"
 type: "index"
 tags: ["knowledge-base"]
 created: "2026-11-18"
-modified: "2026-11-28"
-source_review_date: "2026-11-28"
-research_checkpoint: "KB-2026-11-28-01"
+modified: "2026-11-30"
+source_review_date: "2026-11-30"
+research_checkpoint: "KB-2026-11-30-01"
 ---
 
 # Project Knowledge Base
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 28, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 30, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## How the articles are organized
 
@@ -40,24 +40,26 @@ People are labeled as contributors, contacts or confirmed task owners. Formal se
 15. [[Knowledge Base/Beacon Telemetry Collection Engine/Beacon Telemetry Collection Engine|Beacon: Telemetry Collection Engine]]
 16. [[Knowledge Base/Exec Services API/Exec Services API|Exec Services API]]
 
-## Latest research: November 28, 2026
+## Latest research: November 30, 2026
 
-Updated six articles: GoBig, Burninator, Bootstrap Manager and L1 Rule Engine, Otter, Repair V2 C&C / FRMS, and Executive Reporting and GoBig Metrics. Other project articles retain their last evidence-backed update.
+Updated eight articles: GoBig, Burninator, Bootstrap Manager and L1 Rule Engine, Otter, Repair V2 C&C / FRMS, Tango, Ticket Wizard, and Executive Reporting and GoBig Metrics. Other articles retain their last evidence-backed update. Project overviews stay first and changes remain newest first.
 
-- Vera firmware validation signaled release of the Bootstrap hold. After attestation clearing, SPDM test failures now block the cohort. Missing Redfish identities and ERoT signature verification remain separate findings, with root cause unconfirmed.
-- Four additional racks / 72 trays have source-verified Inventory identity backfill. This is not proof of successful Bootstrap. Latest handoff reports 179+ failing trays across 14 racks; earlier ten-rack scope needs reconciliation.
-- E6 racks 2521, 2621 and 2627 still await NETWORK_READY and BURNINATOR. Cabling/optics remediation and readiness validation remain open. Rack 2621 PSU fault is reported cleared by cable reseating, without evidence that CHSSW-214 software/procedure work is closed.
-- The Predev Otter reporting guide now explains pagination, local date filtering, exact current team/site matching and incomplete-result handling. No live report was run. Production guide retrieval failed.
+- Operators confirm all 251 affected Vera Otter work orders Ready. This enables procedures or team handoff; it does not prove Bootstrap or repair completion.
+- Burninator attributes investigated Redfish 404s to host power state. Test-bundle PR 918 passes its build but awaits release. Separate ERoT signature verification remains blocking; automatic HoPS ticket closure did not fix it.
+- E6 optics and missing-run work progressed. Compute-interface/hostname validation, a faulty DAC and exact ownership remain unresolved. NETWORK_READY and burn-in start remain unconfirmed.
+- RMCS-40417 now separates Tango completion-artifact selection failure from Repair rejecting FAILED without a recommendation. Recovery requires coordinated current-state review; no deployed fix or successful retry is shown.
+- Reported Tango access recovered; TANGO-854 remains active, and proactive alerts are requested. New tracker ETA requests name follow-up contacts but do not establish dates.
+- WorkOrder, repair-order, tray and delivery counts remain separate. Production reporting guide retrieval failed again; no new live report was run.
 
 ## Coverage and update checkpoint
 
-**Checkpoint KB-2026-11-28-01.** Research marker: November 28, 2026, 18:48:43 UTC / 10:48:43 a.m. PST. Seven targeted Slack channels were searched after November 25 and before November 29. All 40 results across eight pages were reviewed. Six project-email searches since November 26 reached the end. Both matching Zoom summary bodies were reviewed; neither supplied substantive project decisions. No new project correspondence established further delivery closure.
+**Checkpoint KB-2026-11-30-01.** Research marker: November 30, 2026, 14:31:46 UTC / 6:31:46 a.m. PST. Seven targeted Slack channels were searched after November 27 and before December 1. All 95 search results across ten pages were reviewed. Four tracked threads were retrieved, including three pages of the E6 thread. Eight email searches since November 28 reached the end: no matching Zoom summaries, one unrelated RADIUS change-approval notice and no new project correspondence. No new Zoom decisions were inferred.
 
-Directly reviewed [Predev Created and Resolved WorkOrder Counts, version 5](https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22765868175). Production guide retrieval returned an internal error. Modern Zoom Search/Ask tools remain unavailable; recent summaries were read through email. Direct recordings/transcripts and independent project-system tests were not reviewed. Historical/workspace coverage remains incomplete; complete watermarks stay unset.
+Production reporting guide retrieval returned an internal error. Direct recordings/transcripts remain unreviewed; modern Zoom Search/Ask tools are not exposed. No independent project-system, deployment or API tests were run. Historical/workspace coverage is incomplete; complete watermarks stay unset.
 
-Use [[Knowledge Base/knowledge-base-checkpoint.json|the checkpoint]] for next checks. Project overviews remain first, with dated changes newest first. Obsidian is the primary destination.
+Use [[Knowledge Base/knowledge-base-checkpoint.json|the checkpoint]] for sources and next checks. Obsidian remains the primary destination.
 
-Previously reviewed: [Reporting source](<https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22766458861>).
+Previously reviewed reporting sources: [Source](<https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22765868175).>); [Source](<https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22766458861>).
 
 ## Rules for future updates
 

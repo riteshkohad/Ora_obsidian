@@ -3,9 +3,9 @@ title: "Repair V2 C&C - FRMS"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-28"
-source_review_date: "2026-11-28"
-research_checkpoint: "KB-2026-11-28-01"
+modified: "2026-11-30"
+source_review_date: "2026-11-30"
+research_checkpoint: "KB-2026-11-30-01"
 source_html: "03-repair-v2-cnc.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "03-repair-v2-cnc.html"
 # Repair V2 C&C / FRMS: repair lifecycle orchestration
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 28, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 30, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 28, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 30, 2026. Feature descriptions do not imply Production readiness.
 
 ### Identity and responsibility
 
@@ -76,13 +76,29 @@ The November 19 C&C clarification confirms `PRE_REPAIR_DIAGNOSTICS` in the revie
 
 ### Current project context
 
-**Reviewed November 28, 2026:** Rack 2621 PSU hardware recovery is reported, without proof of Otter software or repair-chain closure. Vera SPDM failures now have repair evidence, distinct from earlier Inventory job-preparation failures that produced no test-generated repair. Existing validation and UI-list gaps remain unclosed.
+**Reviewed November 30, 2026:** RMCS-40417 now has a specific failed-completion contract error: Repair rejected FAILED because recommendation was absent; externalExecutionId was not the rejection cause. The old child timed out and coordinated recovery is pending. Otter reports 251 work orders Ready, without closed-repair evidence.
 
-[[#November 28, 2026: incremental update|Read the latest changes and sources below.]]
+[[#November 30, 2026: incremental update|Read the latest changes and sources below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 30, 2026: incremental update
+
+Review date: November 30. New operational discussions: November 28–30; the failed completion event is dated November 27. Older thread evidence is labeled as a reread. Source-reported checks were not independently repeated.
+
+**RMCS-40417 is a two-service failure, not an absent Tango response.** Later engineering evidence corrects the initial handoff description that no completion was visible. Pavel shares a Codex-assisted investigation reporting ambiguous manual_triage_completion artifact selection during completion-payload generation. Tango did emit JobCompleted: FAILED at November 27, 10:22:04 UTC. Neha identifies the exact Repair DLQ rejection on repair.job.from.tango as `IllegalArgumentException: recommendation is required`. Repair's validator required a recommendation even for FAILED. Missing externalExecutionId was not the rejection reason; Neha says the current consumer allows it to be absent. These are engineering-reported findings, not a repository review or independently reproduced test here. [November 28: Tango investigation shared with Codex assistance](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795917867861009); [November 28: Repair engineer identifies failed-completion validation error](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795924484946689).
+
+**Contract and recovery remain open work.** Tango needs unambiguous completion-artifact selection; Repair needs an agreed failed-assessment contract and status-aware recommendation validation. A fabricated recommendation is not a valid repair for the contract. The last verified repair state in the thread is NEEDS_ATTENTION v3, with the previous Tango child timed out and the DLQ message still open. The engineers report no retry or mutation. They require a current-state recheck, coordinated DLQ handling and a fresh attempt after addressing the issue; replaying the old response alone will not revive the closed child. No deployed fix or recovered repair is shown. [November 28: Repair engineer identifies failed-completion validation error](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795924484946689).
+
+**251 work orders are source-confirmed Ready.** CHSSW-225 tracks Generic Manual Triage orders unexpectedly Blocked / Pending Part(s), while RMC execution eligibility was READY and no replacement requirement had been identified. Javier describes changing the parts-check behavior so AI2CO orders are not blocked on parts. On November 29 he reports the orders Ready, and Darsh independently confirms all 251 from the operator side. This is evidence that the affected cohort was unblocked, not verification of a universal rule for every team or confirmation that physical spares exist. [November 29: AI2CO parts-block change described](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795972907062229); [November 29: 251 work orders confirmed Ready](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795984617899849).
+
+**Ready means executable work, not repaired hardware.** Darsh explicitly clarifies that Ready is an Otter task status. AI2CO can execute the assigned procedure, take required action or complete with the appropriate team-handoff outcome. It does not mean trays/GPUs are bootstrapped or ready to bootstrap. Nikunj says Generic Manual Triage can engage CHS after the work order reaches Ready; actual completion of the OLOM connectivity handoff is not shown. [November 29: Ready is Otter task status](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795984829009689); [November 28: Generic Manual Triage can engage CHS](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795904127757859).
+
+**Unanswered workflow questions remain questions.** Darsh asks whether an order with no required manual action should be Finished, and whether cancellation triggers the same Burninator validation path as normal completion. The reviewed thread does not settle either question. Do not turn the question into an instruction to finish without remediation or to cancel as a substitute for validation. [November 28: no-action completion and cancellation questions remain open](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795905185850929).
+
+**Observed Otter message metadata.** One reviewed RMC_CNC work-order payload names completionTopic repair.job.from.otter, repairTimelineTopic repair.timeline, executionEligibility READY and Kafka source routing. These fields are a single-case observation, not a newly versioned universal schema. Repair eligibility and Otter partsAvailability had diverged in the affected cohort. [November 28: sample RMC_CNC work-order metadata](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795906000431099).
 
 ### November 28, 2026: incremental update
 

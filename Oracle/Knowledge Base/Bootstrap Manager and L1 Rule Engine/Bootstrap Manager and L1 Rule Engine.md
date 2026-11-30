@@ -3,9 +3,9 @@ title: "Bootstrap Manager and L1 Rule Engine"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-28"
-source_review_date: "2026-11-28"
-research_checkpoint: "KB-2026-11-28-01"
+modified: "2026-11-30"
+source_review_date: "2026-11-30"
+research_checkpoint: "KB-2026-11-30-01"
 source_html: "12-bootstrap-l1.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "12-bootstrap-l1.html"
 # Bootstrap Manager and L1 rule engine
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 28, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: November 30, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 28, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 30, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose
 
@@ -60,13 +60,29 @@ L1 handles bounded recurring failures before more costly triage. Tango adds runb
 
 ### Current project context
 
-**Reviewed November 28, 2026:** Firmware validation signaled Bootstrap release for Vera, but attestation clearing led to SPDM failures rather than demonstrated success. Inventory presence, job preparation, test acquisition and signature verification are separate integration checks.
+**Reviewed November 30, 2026:** The investigated Vera acquisition error depends on host power state; signature verification remains a separate Bootstrap blocker. Work-order Ready status is not Bootstrap readiness. E6 compute-interface validation remains unresolved despite physical work.
 
-[[#November 28, 2026: incremental update|Read the latest changes and sources below.]]
+[[#November 30, 2026: incremental update|Read the latest changes and sources below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### November 30, 2026: incremental update
+
+Review date: November 30. New operational discussions: November 28–30; the failed completion event is dated November 27. Older thread evidence is labeled as a reread. Source-reported checks were not independently repeated.
+
+**Vera SPDM now has a more specific diagnosis.** Muze reports that the 15 Redfish HTTP 404 component responses occur while the host is powered off and disappear when it is powered on. This updates the earlier unresolved missing-identity observation for the investigated case; it is separate from the already reported Inventory backfills. The test-bundle fix is PR 918. The November 29 handoff reports its build passing, but approvals, merge and deployment remain pending in the reviewed evidence. [November 28: Burninator separates host-power 404s from signature failure](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795897753153969); [November 29: PR 918 build passes, approval/deployment pending](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796001300306439).
+
+**Signature verification is still blocking.** ERoT_BMC_0 signature verification remains a separate failure. Burninator uses the HoPS-developed redfish-cli tool to attest component identity; Touchstone collects factory identities and uses the same tool. Muze is seeking HoPS/Touchstone help. BMP-1095555 is the HoPS support request, and its automatic closure is not evidence of a fix. The reread HoPS thread has requests to Vidul Verma, Luxing Shen and Ilham Obili, without an accepted investigation owner, fix or ETA. Do not attribute the fault to a confirmed firmware defect. [November 28: redfish-cli and factory-attestation dependencies](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795925809754419); [HoPS investigation request, reread November 30](https://oracle.enterprise.slack.com/archives/C7GH95CGN/p1795913354721539); [November 30: BMP auto-closure did not resolve signature failure](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796032187629829).
+
+**Tracking and units.** RMCS-40415 now tracks both SPDM categories; Darsh asked that RMCS-40397 be closed as a duplicate, but closure was not independently verified. A November 28 snapshot reports 252 repair orders across 14 racks: 250 IN_PROGRESS with SPDM failures, one NEEDS_ATTENTION after Tango assessment handling, and one IN_PROGRESS with OLOM connectivity failure before SPDM ran. These are repair-order counts, not a reconciliation of the earlier 179+ tray count or successful Bootstrap completions. [November 28: consolidate SPDM tracking under RMCS-40415](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795910427505709); [November 28: 252-repair snapshot across 14 Vera racks](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795894397816139).
+
+**Integration interpretation (inference).** Expected identities in Inventory, host power state, Redfish acquisition and cryptographic validation are separate checks. Fixing test preparation or acquisition does not prove attestation success. Otter Ready is a task state, not an input proving Bootstrap can complete. No new global L1 rule or threshold is established. [November 29: Ready is Otter task status](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795984829009689).
+
+**E6 physical work progressed, readiness did not close.** CHS reports that the 19 missing optics were provided to LVV. All four previously missing runs on 2627 now show LLDP neighbors, and a November 29 handoff reports switch checks passing. Later CHS checks still show some MTOR12 links down, and one faulty DAC remains on rack 2521, FTOR1 Ethernet20/1 to compute9 enp33s0f0, with no onsite spare reported. Do not interpret the earlier missing-run correction as every physical link passing. [E6 coordination thread, reread November 30](https://oracle.enterprise.slack.com/archives/C0C5H94G725/p1795547788659529).
+
+**Compute validation and ownership remain open.** CHS reports ubuntu hostnames on computes, with ens340np1 instead of expected enp33s0f0 on 2521/2621. CHS suspects image/firmware provisioning; this is not an established root cause. Rohith says Burninator does not modify hostnames or NIC names and does not identify the correct owning team. NMC's Prakhar reports rack 2627 Network_Readiness IN_PROGRESS with 3/12 devices validated and asks NHI to identify exact host-interface rule failures. This narrows the remaining issue beyond cabling while leaving the provisioning/model/validation split unresolved. NETWORK_READY and BURNINATOR start for all three racks are still unconfirmed. [E6 coordination thread, reread November 30](https://oracle.enterprise.slack.com/archives/C0C5H94G725/p1795547788659529); [November 30, 1:35 a.m. PST handoff](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796031342823929).
 
 ### November 28, 2026: incremental update
 

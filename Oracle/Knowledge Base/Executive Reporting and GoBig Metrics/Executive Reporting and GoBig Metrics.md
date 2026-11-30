@@ -3,9 +3,9 @@ title: "Executive Reporting and GoBig Metrics"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-28"
-source_review_date: "2026-11-28"
-research_checkpoint: "KB-2026-11-28-01"
+modified: "2026-11-30"
+source_review_date: "2026-11-30"
+research_checkpoint: "KB-2026-11-30-01"
 source_html: "13-executive-reporting.html"
 ---
 
@@ -14,7 +14,7 @@ source_html: "13-executive-reporting.html"
 # Executive Reporting and GoBig Metrics
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 28, 2026 | Sources: Zoom AI summaries, project emails, Slack and GoBig Delivery Reporting v14. Direct recording and authoritative interface specifications remain unreviewed.
+> Working knowledge base | Source review: November 30, 2026 | Sources: Zoom AI summaries, project emails, Slack and GoBig Delivery Reporting v14. Direct recording and authoritative interface specifications remain unreviewed.
 
 ## Project overview
 
@@ -55,11 +55,19 @@ ROMA/Commercial provide the reporting pattern, but their OTS labels/component hi
 
 ### Current project context
 
-**Reviewed November 28, 2026:** The Predev guide specifies paginated WorkOrder collection, local date filtering and exact current-team/site matching. Historical sample counts are not fresh delivery metrics. Production guide retrieval failed; CHSSW-947 and final metric approval remain unconfirmed.
+**Reviewed November 30, 2026:** The 251 Ready work orders are an execution-status cohort, not Finished counts or delivered/bootstrapped GPUs. Repair-order and tray counts remain distinct. Production reporting guide retrieval failed again; no new live report or CHSSW-947 acceptance is established.
 
-[[#November 28, 2026: incremental update|Read the latest changes and sources below.]]
+[[#November 30, 2026: incremental update|Read the latest changes and sources below.]]
 
 ## Changes, newest first
+
+### November 30, 2026: incremental update
+
+Review date: November 30. New operational discussions: November 28–30; the failed completion event is dated November 27. Older thread evidence is labeled as a reread. Source-reported checks were not independently repeated.
+
+**Keep current operational counts separate from delivery metrics.** Darsh confirms 251 Otter work orders Ready and clarifies that this enables procedure execution or team handoff. These cannot enter a Finished/Resolved numerator simply because the block cleared. Separately, the November 28 report counts 252 repair orders across 14 Vera racks; it does not reconcile the earlier 179+ compute-tray scope. Keep work orders, repair orders, trays, racks and GPUs labeled. [November 29: 251 work orders confirmed Ready](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795984617899849); [November 29: Ready is Otter task status](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795984829009689); [November 28: 252-repair snapshot across 14 Vera racks](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1795894397816139).
+
+**Reporting integration gap remains explicit.** The Production reporting guide, page 22765868188, was retried November 30 and returned an internal error. The Predev v5 guide remains documented from the November 28 review. No API request, fresh counts, confirmed finishedAt delivery or approved metric changes were obtained in this update.
 
 ### November 28, 2026: incremental update
 
