@@ -3,3 +3,8 @@
 - [[Do we need to be on call for Roma]]
 - [[On call for GoBig]]
 - [[Add GoBig Numbers on Portal]]
+- [[Team building (Birthday's lunches )]]
+	- How often do we go for lunches (Weekly / biWeekly)
+	- Any birthday celebrations like cake or lunchs
+	- Any big holiday celebration like Chrismas and Thanks giving 
+	- 
