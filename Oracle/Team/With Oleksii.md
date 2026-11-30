@@ -1,0 +1,4 @@
+- [[What is an agreement with Mexico team]]
+- [[What is my team's responsibility from Roma side]]
+- [[Do we need to be on call for Roma]]
+- 
