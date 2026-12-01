@@ -5,8 +5,8 @@
 - [[Add GoBig Numbers on Portal]]
 - [[Team building (Birthday's lunches )]]
 	- How often do we go for lunches (Weekly / biWeekly)
-	- Any birthday celebrations like cake or lunchs
-	- Any big holiday celebration like Chrismas and Thanks giving 
+	- Any birthday celebrations like cake or lunches
+	- Any big holiday celebration like Christmas and Thanks giving 
 - [[There are more people added in Asgard Team standup Not sure what was the purpose]]
 - Shadow for interview
 - Darsh is good asset
