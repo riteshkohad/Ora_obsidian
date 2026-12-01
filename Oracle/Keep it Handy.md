@@ -72,3 +72,19 @@ burninatorOps --env AGA10 \
 
 ## Jet brains license 
 https://jetbrains.oraclecorp.com/
+
+# GoBig Process for Delivery
+
+![[file-20261201094349019.png]]
+
+![[file-20261201094538698.png]]
+
+![[file-20261201094606146.png]]
+
+- NvSwitch Validate: NMC (Network team) mainly, but we also have some responsibility to fix the failure like (Restart the host)
+	- Anything that is physical is CHS team
+- Backend Network Ready: LVV team (Vendor team) they do it. This is the entry gate for Burninator phase. without this we can not start. We should be able to see it in the Attestation in the dashboard.
+	- 3, 4, 5, and 6 all part of Burninator phase 
+- Power test: it is really electricity like (50%, 60% etc) how our rack is behaving. We do it
+- Pre-Hand over: We do this
+- Customer handover readiness: we do it. 
