@@ -4,7 +4,7 @@ status: open
 priority: normal
 scheduled: 2026-11-25
 dateCreated: 2026-11-25T15:07:27.105699+00:00
-dateModified: 2026-11-25T13:52:51.066-08:00
+dateModified: 2026-12-01T12:37:53.390-08:00
 id: 87ede498-9aad-415f-9b23-3071daae5c74
 createdBy: ChatGPT
 sourceMeetingDate: 2026-11-24
@@ -15,7 +15,7 @@ tags:
   - chatgpt
 contexts:
   - GoBig
-due: 2026-11-30
+due: 2026-12-05
 ---
 
 - Owner: Ritesh Kohad

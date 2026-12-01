@@ -1,21 +1,22 @@
 ---
-title: "Confirm Oleg received Roma repair operations update"
-status: "open"
-priority: "by-chatgpt"
-scheduled: "2026-12-01"
-due: "2026-11-30"
-dateCreated: "2026-12-01T15:02:17.913367+00:00"
-dateModified: "2026-12-01T15:02:17.913367+00:00"
-id: "1591c123-dd6b-4adf-99cb-019dbdb0a282"
-createdBy: "ChatGPT"
-sourceMeetingDate: "2026-11-30"
+title: Confirm Oleg received Roma repair operations update
+status: done
+priority: normal
+scheduled: 2026-12-01
+due: 2026-11-30
+dateCreated: 2026-12-01T15:02:17.913367+00:00
+dateModified: 2026-12-01T12:38:58.149-08:00
+id: 1591c123-dd6b-4adf-99cb-019dbdb0a282
+createdBy: ChatGPT
+sourceMeetingDate: 2026-11-30
 sourceDailyNote: "[[Daily Notes/2026/11-November/2026-11-30]]"
-sourceLink: "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAaiyCCAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAaiyCCAAA%3D&exvsurl=1&viewmodel=ReadMessageItem
 tags:
   - task
   - chatgpt
 contexts:
   - ROMA
+completedDate: 2026-12-01
 ---
 
 - Owner: Ritesh Kohad. Explicit source action to draft and send the update within 30 minutes of the November 30 discussion. Exact meeting start/timezone unavailable; November 30 is the missed source deadline, December 1 a suggested review.

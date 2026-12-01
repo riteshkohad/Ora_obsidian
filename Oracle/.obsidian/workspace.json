@@ -64,8 +64,7 @@
               "title": "Keep it Handy"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -270,8 +269,9 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "0753ec5a3635d36c",
+  "active": "36fc4bb07d990a68",
   "lastOpenFiles": [
+    "Daily Notes/2026/12-December/2026-12-01.md",
     "TaskNotes/Tasks/2026/12/Who is working on what item, go over each Jira ticket and understand.md",
     "TaskNotes/Tasks/2026/12/Identify why Error signatures came without any information, Hossam supposed to answer it.md",
     "TaskNotes/Tasks/2026/12/Identify why Bounce Rate dashboard is not refreshing.md",
@@ -281,7 +281,6 @@
     "Attachments/file-20261201094606146.png",
     "Attachments/file-20261201094538698.png",
     "Attachments/file-20261201094349019.png",
-    "Daily Notes/2026/12-December/2026-12-01.md",
     "TaskNotes/Tasks/2026/12/Hossam to schedule a demo.md",
     "Team/1 On 1s/Nikhil/Nikhil Mollay.md",
     "TaskNotes/Views/calendar-default.base",

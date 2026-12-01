@@ -1,10 +1,10 @@
 ---
 title: Review Roma bounce-rate dashboard with Meryem
-status: open
+status: done
 priority: normal
 scheduled: 2026-11-25
 dateCreated: 2026-11-25T15:07:27.105699+00:00
-dateModified: 2026-11-25T13:53:33.857-08:00
+dateModified: 2026-12-01T12:38:33.966-08:00
 id: 102d2fed-3a13-407a-b80f-b86dc8f14592
 createdBy: ChatGPT
 sourceMeetingDate: 2026-11-24
@@ -16,6 +16,7 @@ tags:
 contexts:
   - GoBig
 due: 2026-11-30
+completedDate: 2026-12-01
 ---
 
 - Owner: Ritesh Kohad
