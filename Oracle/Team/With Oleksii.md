@@ -8,4 +8,36 @@
 	- Any birthday celebrations like cake or lunchs
 	- Any big holiday celebration like Chrismas and Thanks giving 
 - [[There are more people added in Asgard Team standup Not sure what was the purpose]]
-- 
+- Shadow for interview
+- Darsh is good asset
+- Nikhil 
+	- can drop a ball
+	- more overview 
+	- keep him committed 
+	- otherwise good resource 
+	- have skills 
+	- must go on call (Repair)
+	- must do hands on
+- Candini
+	- keep her bit low
+	- 
+- Shree
+	- IC2
+	- bit lack of experience
+	- give him scope and resposibility
+	- he can be quickly promoted 
+
+- Iris
+	- she is good resource
+	- make her dev
+	- reduce her on call
+- Sai
+	- depeending on me
+
+
+- 40 ofs 60 dev %
+- get marcilino's team train 
+	- give ops to marcilino's team
+
+- my own Road map, he wanted me to work on it, this sesssion was more for team, next will be for roadmap.
+- Increse adoption of ticket wizard 
