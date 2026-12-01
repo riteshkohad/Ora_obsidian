@@ -25,3 +25,7 @@ due: 2026-11-30
 - The prior production-trend review is complete. This is the distinct November 24 bounce-dashboard assignment; do not reopen the completed task.
 - Source: [November 24 Zoom summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh1AAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
 - [[2026-11-24]]
+
+<!-- chatgpt-review-2026-12-01 -->
+- November 30: Ritesh asked for details of the HCA/transceiver and GPU-count runbook enhancements from Meryem. Include rationale, evidence and measured impact in this existing bounce review; do not infer improvement solely from deployment.
+- Source: [November 30 Zoom summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAaiyCCAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
