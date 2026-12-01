@@ -65,7 +65,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -270,8 +270,13 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "7ce6b881a5a0add3",
+  "active": "0753ec5a3635d36c",
   "lastOpenFiles": [
+    "TaskNotes/Tasks/2026/12/Who is working on what item, go over each Jira ticket and understand.md",
+    "TaskNotes/Tasks/2026/12/Identify why Error signatures came without any information, Hossam supposed to answer it.md",
+    "TaskNotes/Tasks/2026/12/Identify why Bounce Rate dashboard is not refreshing.md",
+    "TaskNotes/Tasks/2026/12/Review Nikhil's Job summary.md",
+    "Keep it Handy.md",
     "Attachments/file-20261201100502642.png",
     "Attachments/file-20261201094606146.png",
     "Attachments/file-20261201094538698.png",
@@ -282,7 +287,6 @@
     "TaskNotes/Views/calendar-default.base",
     "TaskNotes/Tasks/2026/12/Confirm Oleg received Roma repair operations update.md",
     "TaskNotes/Tasks/2026/12",
-    "Keep it Handy.md",
     "Daily Notes/2026/11-November/2026-11-30.md",
     "Daily Notes/2026/12-December",
     "Team/With Oleksii.md",
@@ -307,16 +311,12 @@
     "Daily Notes/2026/11-November/2026-11-25.md",
     "TaskNotes/Tasks/2026/11/Ask Darsh to create features and tasks and give it to the MDAC team.md",
     "TaskNotes/Tasks/2026/11/Saif to add Confluence page to the story.md",
-    "TaskNotes/Tasks/2026/11/Let Nikhil split Features in tasks so that it can be given to the MDAC team-2.md",
-    "TaskNotes/Tasks/2026/11/Let Nikhil split Features in tasks so that it can be given to the MDAC team.md",
-    "TaskNotes/Tasks/2026/11/Nikhil to add Epic and related stories in the Kanban board.md",
     "Team/1 On 1s/Nikhil",
     "Team/1 On 1s/Darsh",
     "Knowledge Base/Exec Services API",
     "Daily Notes/Attachments/file-20261123173159515.png",
     "Attachments/file-20261123151819764.png",
     "Attachments/file-20261123151814375.png",
-    "Attachments/file-20261123151642497.png",
-    "Attachments/file-20261121112925855.png"
+    "Attachments/file-20261123151642497.png"
   ]
 }
