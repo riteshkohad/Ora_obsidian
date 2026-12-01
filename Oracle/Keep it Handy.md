@@ -73,6 +73,7 @@ burninatorOps --env AGA10 \
 ## Jet brains license 
 https://jetbrains.oraclecorp.com/
 
+![[file-20261201100502642.png]]
 # GoBig Process for Delivery
 
 ![[file-20261201094349019.png]]
