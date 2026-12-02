@@ -65,7 +65,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -270,8 +270,10 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "3a79f5eac804dc86",
+  "active": "4dbe8f4aa87eeef1",
   "lastOpenFiles": [
+    "TaskNotes/Tasks/2026/12/understand end to end flow of redirecting all tickets to Tango.md",
+    "Keep it Handy.md",
     "Attachments/file-20261202095832338.png",
     "TaskNotes/Views/calendar-default.base",
     "Daily Notes/2026/12-December/2026-12-02.md",
@@ -281,7 +283,6 @@
     "TaskNotes/Tasks/2026/12/Identify why Error signatures came without any information, Hossam supposed to answer it.md",
     "TaskNotes/Tasks/2026/12/Identify why Bounce Rate dashboard is not refreshing.md",
     "TaskNotes/Tasks/2026/12/Review Nikhil's Job summary.md",
-    "Keep it Handy.md",
     "Attachments/file-20261201100502642.png",
     "Attachments/file-20261201094606146.png",
     "Attachments/file-20261201094538698.png",
@@ -316,7 +317,6 @@
     "Knowledge Base/Exec Services API",
     "Daily Notes/Attachments/file-20261123173159515.png",
     "Attachments/file-20261123151819764.png",
-    "Attachments/file-20261123151814375.png",
-    "Attachments/file-20261123151642497.png"
+    "Attachments/file-20261123151814375.png"
   ]
 }
