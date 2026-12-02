@@ -1,20 +1,21 @@
 ---
-title: "Explain Roma AI coverage drop to Oleksii"
-status: "open"
-priority: "by-chatgpt"
-scheduled: "2026-12-02"
-dateCreated: "2026-12-02T14:59:53.922405+00:00"
-dateModified: "2026-12-02T14:59:53.922405+00:00"
-id: "01ef81db-0a68-413b-ad82-db659aed5c82"
-createdBy: "ChatGPT"
-sourceMeetingDate: "2026-12-01"
+title: Explain Roma AI coverage drop to Oleksii
+status: done
+priority: normal
+scheduled: 2026-12-02
+dateCreated: 2026-12-02T14:59:53.922405+00:00
+dateModified: 2026-12-02T09:11:17.705-08:00
+id: 01ef81db-0a68-413b-ad82-db659aed5c82
+createdBy: ChatGPT
+sourceMeetingDate: 2026-12-01
 sourceDailyNote: "[[Daily Notes/2026/12-December/2026-12-01]]"
-sourceLink: "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAaiyCEAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAaiyCEAAA%3D&exvsurl=1&viewmodel=ReadMessageItem
 tags:
   - task
   - chatgpt
 contexts:
   - ROMA
+completedDate: 2026-12-02
 ---
 
 - Owner: Ritesh Kohad. Explicit action: provide Oleksii a clear written explanation before the next call of the source-reported coverage drop from 90 percent to 50 percent and why AI could not handle half the workload. The next call time is unspecified, so no calendar due date is invented. December 2 is a suggested review.

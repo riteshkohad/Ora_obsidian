@@ -37,31 +37,17 @@
             }
           },
           {
-            "id": "0753ec5a3635d36c",
+            "id": "4dbe8f4aa87eeef1",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Daily Notes/2026/12-December/2026-12-01.md",
+                "file": "Daily Notes/2026/12-December/2026-12-02.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-01"
-            }
-          },
-          {
-            "id": "7ce6b881a5a0add3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Keep it Handy.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Keep it Handy"
+              "title": "2026-12-02"
             }
           }
         ]
@@ -271,6 +257,8 @@
   },
   "active": "36fc4bb07d990a68",
   "lastOpenFiles": [
+    "Daily Notes/2026/12-December/2026-12-02.md",
+    "TaskNotes/Views/calendar-default.base",
     "TaskNotes/Tasks/2026/12/Explain Roma AI coverage drop to Oleksii.md",
     "Daily Notes/2026/12-December/2026-12-01.md",
     "TaskNotes/Tasks/2026/12/Who is working on what item, go over each Jira ticket and understand.md",
@@ -284,7 +272,6 @@
     "Attachments/file-20261201094349019.png",
     "TaskNotes/Tasks/2026/12/Hossam to schedule a demo.md",
     "Team/1 On 1s/Nikhil/Nikhil Mollay.md",
-    "TaskNotes/Views/calendar-default.base",
     "TaskNotes/Tasks/2026/12/Confirm Oleg received Roma repair operations update.md",
     "TaskNotes/Tasks/2026/12",
     "Daily Notes/2026/11-November/2026-11-30.md",
@@ -308,8 +295,6 @@
     "TaskNotes/Tasks/2026/11/Identify pages to take stories, workwith Darsh 📅.md",
     "Daily Notes/2026/11-November/2026-11-27.md",
     "Daily Notes/2026/11-November/2026-11-26.md",
-    "Daily Notes/2026/11-November/2026-11-25.md",
-    "TaskNotes/Tasks/2026/11/Ask Darsh to create features and tasks and give it to the MDAC team.md",
     "Team/1 On 1s/Nikhil",
     "Team/1 On 1s/Darsh",
     "Knowledge Base/Exec Services API",
