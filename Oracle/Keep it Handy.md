@@ -1,5 +1,6 @@
 # Tango Platform:
 - Signin - 
+	- It need JIT Access
 	- Tenancy: bmc_operator_access
 	- ![[file-20261202095832338.png]]
 - Project
@@ -7,7 +8,14 @@
 	- **GoBig**: 
 
 # Script to get JIT permissions
+- ```
+cd \~/workspace/permissions\_tool
+python3 jit\_permissions.py
+  ```
+Select: 1, 12
 
+- Codex also has been configured:
+	- Just ask it to get JIT permissions 
 
 :welcome2:** Welcome North America New Hires!**  The #newhires-us channel is resource for **US** and **Canada** new hires to gain assistance while onboarding here at Oracle. Please take a moment to **review the **:pushpin:**pinned items** and :open_file_folder: **folders** in this channel, where you'll find direct links to resources that are most helpful to new hires.
 
