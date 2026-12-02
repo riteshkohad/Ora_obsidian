@@ -1,3 +1,11 @@
+# Tango Platform:
+- Signin - 
+	- Tenancy: bmc_operator_access
+	- ![[file-20261202095832338.png]]
+- Project
+	- **Roma Post-Handover**: Roma V3
+	- **GoBig**: 
+
 # Script to get JIT permissions
 
 
