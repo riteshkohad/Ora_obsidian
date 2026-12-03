@@ -1,16 +1,16 @@
 ---
-title: "Coordinate Tango runbook-selection investigation with Mohamed and Hissam"
-status: "open"
-priority: "by-chatgpt"
-scheduled: "2026-12-03"
-dateCreated: "2026-12-03T15:03:43.810485+00:00"
-dateModified: "2026-12-03T15:03:43.810485+00:00"
-id: "e3ae27a3-5a20-4639-967a-f804c2324ac6"
-createdBy: "ChatGPT"
-sourceMeetingDate: "2026-12-02"
+title: Coordinate Tango runbook-selection investigation with Mohamed and Hissam
+status: open
+priority: normal
+scheduled: 2026-12-03
+dateCreated: 2026-12-03T15:03:43.810485+00:00
+dateModified: 2026-12-03T08:34:50.862-08:00
+id: e3ae27a3-5a20-4639-967a-f804c2324ac6
+createdBy: ChatGPT
+sourceMeetingDate: 2026-12-02
 sourceDailyNote: "[[Daily Notes/2026/12-December/2026-12-02]]"
-sourceLink: "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGHexAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
-due: "2026-12-03"
+sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGHexAAA%3D&exvsurl=1&viewmodel=ReadMessageItem
+due: 2026-12-03
 tags:
   - task
   - chatgpt

@@ -1,15 +1,15 @@
 ---
-title: "Clarify Asgard scope and Telos Zenith meeting attendance"
-status: "open"
-priority: "by-chatgpt"
-scheduled: "2026-12-03"
-dateCreated: "2026-12-03T15:03:43.810485+00:00"
-dateModified: "2026-12-03T15:03:43.810485+00:00"
-id: "8ac60ee7-8928-468b-8777-ab1824a383c0"
-createdBy: "ChatGPT"
-sourceMeetingDate: "2026-12-02"
+title: Clarify Asgard scope and Telos Zenith meeting attendance
+status: open
+priority: normal
+scheduled: 2026-12-03
+dateCreated: 2026-12-03T15:03:43.810485+00:00
+dateModified: 2026-12-03T08:34:35.104-08:00
+id: 8ac60ee7-8928-468b-8777-ab1824a383c0
+createdBy: ChatGPT
+sourceMeetingDate: 2026-12-02
 sourceDailyNote: "[[Daily Notes/2026/12-December/2026-12-02]]"
-sourceLink: "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGHesAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGHesAAA%3D&exvsurl=1&viewmodel=ReadMessageItem
 tags:
   - task
   - chatgpt
