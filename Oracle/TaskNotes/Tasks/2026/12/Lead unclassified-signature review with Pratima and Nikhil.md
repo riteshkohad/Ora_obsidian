@@ -4,13 +4,13 @@ status: open
 priority: normal
 scheduled: 2026-12-03
 dateCreated: 2026-12-03T15:03:43.810485+00:00
-dateModified: 2026-12-03T08:34:58.165-08:00
+dateModified: 2026-12-03T15:16:45.594-08:00
 id: 6c23227b-3515-4aea-8d6d-fc4aa6895f80
 createdBy: ChatGPT
 sourceMeetingDate: 2026-12-03
 sourceDailyNote: "[[Daily Notes/2026/12-December/2026-12-03]]"
 sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcnzABAAA%3D&exvsurl=1&viewmodel=ReadMessageItem
-due: 2026-12-03
+due: 2026-12-04
 tags:
   - task
   - chatgpt

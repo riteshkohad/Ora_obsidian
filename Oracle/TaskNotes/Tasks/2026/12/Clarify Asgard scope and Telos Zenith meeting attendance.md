@@ -1,10 +1,10 @@
 ---
 title: Clarify Asgard scope and Telos Zenith meeting attendance
-status: open
+status: done
 priority: normal
 scheduled: 2026-12-03
 dateCreated: 2026-12-03T15:03:43.810485+00:00
-dateModified: 2026-12-03T08:34:35.104-08:00
+dateModified: 2026-12-03T15:16:29.812-08:00
 id: 8ac60ee7-8928-468b-8777-ab1824a383c0
 createdBy: ChatGPT
 sourceMeetingDate: 2026-12-02
@@ -15,6 +15,7 @@ tags:
   - chatgpt
 contexts:
   - ROMA
+completedDate: 2026-12-03
 ---
 
 - Owner: Ritesh Kohad. Explicit source action. December 3 is a suggested review date unless a source deadline is stated below. Meeting date inferred from Central email delivery; independent start unavailable.

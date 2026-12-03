@@ -41,3 +41,7 @@
 
 - my own Road map, he wanted me to work on it, this sesssion was more for team, next will be for roadmap.
 - Increse adoption of ticket wizard 
+- [[Where can I get IC1 and IC2 Expectations]]
+
+# 1-1 On Dec 4th 2026
+

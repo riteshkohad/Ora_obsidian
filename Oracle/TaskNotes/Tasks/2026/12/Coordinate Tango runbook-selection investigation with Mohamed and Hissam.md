@@ -1,10 +1,10 @@
 ---
 title: Coordinate Tango runbook-selection investigation with Mohamed and Hissam
-status: open
+status: done
 priority: normal
 scheduled: 2026-12-03
 dateCreated: 2026-12-03T15:03:43.810485+00:00
-dateModified: 2026-12-03T08:34:50.862-08:00
+dateModified: 2026-12-03T15:16:38.812-08:00
 id: e3ae27a3-5a20-4639-967a-f804c2324ac6
 createdBy: ChatGPT
 sourceMeetingDate: 2026-12-02
@@ -16,6 +16,7 @@ tags:
   - chatgpt
 contexts:
   - ROMA
+completedDate: 2026-12-03
 ---
 
 - Owner: Ritesh Kohad. Explicit source action. December 3 is a suggested review date unless a source deadline is stated below. Meeting date inferred from Central email delivery; independent start unavailable.
