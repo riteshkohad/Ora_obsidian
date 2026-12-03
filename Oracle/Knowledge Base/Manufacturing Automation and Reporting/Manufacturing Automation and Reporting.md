@@ -3,9 +3,9 @@ title: "Manufacturing Automation and Reporting"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-26"
-source_review_date: "2026-11-26"
-research_checkpoint: "KB-2026-11-26-01"
+modified: "2026-12-03"
+source_review_date: "2026-12-03"
+research_checkpoint: "KB-2026-12-03-01"
 source_html: "11-manufacturing.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "11-manufacturing.html"
 # Manufacturing automation and reporting
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 26, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: December 3, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 26, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through December 3, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and scope
 
@@ -62,15 +62,43 @@ Nine Touchstone runbooks reportedly received Jira-creation changes. Oracle Corp 
 
 [[#Changes, newest first|See dated changes and their source links below.]]
 
+### Current architecture and integration details
+
+**Existing architecture, based on a directly read design/source review.** Factory API → scheduled VM collector/exporter → completed Object Storage publication → separately scheduled Kubernetes importer → ADB → Manufacturing API → shared attempt-history UI. The document says this current-flow explanation comes from checked-out source/configuration, not live deployment inspection. Collection and import are separate jobs. The checked-out Abilene import schedule is five minutes; an older README says ten, while the VM main collection interval is unverified. Neither is a runtime freshness guarantee. [Manufacturing Data Flow and GoBig L10/L11 History Architecture, v7](https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22824808725).
+
+**Evidence and storage boundaries.** Publications include manifest/checksum/site/source identity and required parent references. The importer validates them and commits atomically, retaining prior reports if required input is missing or corrupt. ADB objects include TOUCHSTONE_IMPORTS (publication metadata), TOUCHSTONE_RUNS (observed run versions), TOUCHSTONE_RESPONSES (source evidence), TOUCHSTONE_REPORTS (normalized reports), and SOURCE_HEADS replay progress where enabled. Distinct run IDs preserve failed and later passed attempts. Retained observations do not prove complete lifetime history. The browser reads the backend and never calls the factory directly. [Manufacturing Data Flow and GoBig L10/L11 History Architecture, v7](https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22824808725).
+
+**Existing APIs have limits.** GET /api/gobig/manufacturing/L10/attempts serves tray/device serials; L11/attempts serves rack serials. Requests include exact serial/site/level context and Manufacturing authorization. date/end are validated and echoed, but the documented reader returns all retained observed runs rather than filtering attempt rows by those dates. Omitting site currently defaults to Texas; it does not discover the factory. Quanta documentation supports L10 only; do not promise Quanta L11. Cache, import, source-observation and run-update timestamps are different clocks. [Manufacturing Data Flow and GoBig L10/L11 History Architecture, v7](https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22824808725).
+
+**Planned GoBig L10/L11 integration.** AI2CO-2165 adds rack L11 history and AI2CO-2156 adds tray L10 history inside the current GoBig context. Extend the existing endpoints with an explicit automatic-site mode, joining TOUCHSTONE_RUNS to TOUCHSTONE_IMPORTS on IMPORT_ID within permitted source/site pairs. One site reuses the scoped reader, several sites return authorized choices, and no observation stays distinct from permission/source failure. Keep explicit-site callers compatible. UI must validate serial/level/resolved site, ignore late responses, preserve rack/phase context and reuse the shared history component. Manufacturing access remains required even for GoBig users. Backend extension precedes UI rollout. [Manufacturing Data Flow and GoBig L10/L11 History Architecture, v7](https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22824808725).
+
+**What has and has not been verified.** The v7 document reports December 3 read-only Production lookup/explicit-site API checks on one rack (19 attempts) and one tray (two), both Ingrasys-TX; Quanta had no observed attempts for those samples. Those source-reported checks validate two examples. The automatic-site API and GoBig entry points remain unimplemented in the document. We ran no database/API checks in this KB update. The document's earlier broad no-live-inspection statement needs to be read with its later, narrowly scoped sample-verification section. [Manufacturing Data Flow and GoBig L10/L11 History Architecture, v7](https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22824808725).
+
 ### Current project context
 
-**Reviewed November 26, 2026:** Yamini has a handoff call planned and reports CDU changes complete after receiving data, with no accepted handover or validated output shown. Cron cadence descriptions conflict between hourly execution and ten-minute file freshness. Current API/workflow readiness and monitoring ownership still need confirmation.
+**Reviewed December 3, 2026:** The directly reviewed v7 architecture explains factory collection, Object Storage publication, scheduled ADB import and attempts APIs. GoBig L10/L11 automatic-site history remains proposed, with two sample source-reported lookups verified. Runtime collector cadence and deployment are unverified.
 
-[[#November 26, 2026: incremental update|Read the latest changes and source links below.]]
+[[#December 3, 2026: incremental update|Read the latest changes and sources below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### December 3, 2026: incremental update
+
+Review date: December 3. New source events: November 30–December 3. Earlier events are labeled. Meeting summaries can misname services or compress state transitions; source-reported tests were not repeated here.
+
+**Existing architecture, based on a directly read design/source review.** Factory API → scheduled VM collector/exporter → completed Object Storage publication → separately scheduled Kubernetes importer → ADB → Manufacturing API → shared attempt-history UI. The document says this current-flow explanation comes from checked-out source/configuration, not live deployment inspection. Collection and import are separate jobs. The checked-out Abilene import schedule is five minutes; an older README says ten, while the VM main collection interval is unverified. Neither is a runtime freshness guarantee. [Manufacturing Data Flow and GoBig L10/L11 History Architecture, v7](https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22824808725).
+
+**Evidence and storage boundaries.** Publications include manifest/checksum/site/source identity and required parent references. The importer validates them and commits atomically, retaining prior reports if required input is missing or corrupt. ADB objects include TOUCHSTONE_IMPORTS (publication metadata), TOUCHSTONE_RUNS (observed run versions), TOUCHSTONE_RESPONSES (source evidence), TOUCHSTONE_REPORTS (normalized reports), and SOURCE_HEADS replay progress where enabled. Distinct run IDs preserve failed and later passed attempts. Retained observations do not prove complete lifetime history. The browser reads the backend and never calls the factory directly. [Manufacturing Data Flow and GoBig L10/L11 History Architecture, v7](https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22824808725).
+
+**Existing APIs have limits.** GET /api/gobig/manufacturing/L10/attempts serves tray/device serials; L11/attempts serves rack serials. Requests include exact serial/site/level context and Manufacturing authorization. date/end are validated and echoed, but the documented reader returns all retained observed runs rather than filtering attempt rows by those dates. Omitting site currently defaults to Texas; it does not discover the factory. Quanta documentation supports L10 only; do not promise Quanta L11. Cache, import, source-observation and run-update timestamps are different clocks. [Manufacturing Data Flow and GoBig L10/L11 History Architecture, v7](https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22824808725).
+
+**Planned GoBig L10/L11 integration.** AI2CO-2165 adds rack L11 history and AI2CO-2156 adds tray L10 history inside the current GoBig context. Extend the existing endpoints with an explicit automatic-site mode, joining TOUCHSTONE_RUNS to TOUCHSTONE_IMPORTS on IMPORT_ID within permitted source/site pairs. One site reuses the scoped reader, several sites return authorized choices, and no observation stays distinct from permission/source failure. Keep explicit-site callers compatible. UI must validate serial/level/resolved site, ignore late responses, preserve rack/phase context and reuse the shared history component. Manufacturing access remains required even for GoBig users. Backend extension precedes UI rollout. [Manufacturing Data Flow and GoBig L10/L11 History Architecture, v7](https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22824808725).
+
+**What has and has not been verified.** The v7 document reports December 3 read-only Production lookup/explicit-site API checks on one rack (19 attempts) and one tray (two), both Ingrasys-TX; Quanta had no observed attempts for those samples. Those source-reported checks validate two examples. The automatic-site API and GoBig entry points remain unimplemented in the document. We ran no database/API checks in this KB update. The document's earlier broad no-live-inspection statement needs to be read with its later, narrowly scoped sample-verification section. [Manufacturing Data Flow and GoBig L10/L11 History Architecture, v7](https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22824808725).
+
+**Other manufacturing work.** Yamini reports the handoff call completed on November 30, but receiving-team acceptance is not recorded. Feedback 1188 covers elapsed time from L10 failure to CDU pickup and requires reworking its PR for new OpsHub data; 1185 remains draft/in progress. Do not treat the completed call as accepted report correctness or all feedback delivered. [November 30 Asgard standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAaiyCBAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [December 1 Asgard standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAaiyCFAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 26, 2026: incremental update
 

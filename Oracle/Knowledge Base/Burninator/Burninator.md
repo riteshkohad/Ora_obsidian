@@ -3,9 +3,9 @@ title: "Burninator"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-30"
-source_review_date: "2026-11-30"
-research_checkpoint: "KB-2026-11-30-01"
+modified: "2026-12-03"
+source_review_date: "2026-12-03"
+research_checkpoint: "KB-2026-12-03-01"
 source_html: "07-burninator.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "07-burninator.html"
 # Burninator: delivery testing and validation integration
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 30, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: December 3, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 30, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through December 3, 2026. Feature descriptions do not imply Production readiness.
 
 ### Evidence-limited integration overview
 
@@ -56,13 +56,33 @@ The November 19 walkthrough associates pre-handover Ticket Wizard grouping with 
 
 ### Current project context
 
-**Reviewed November 30, 2026:** Redfish 404s are source-attributed to host power state, with PR 918 build passing but release pending. ERoT signature verification still blocks Vera Bootstrap. E6 compute validation and physical-link issues remain; Burninator says it does not change host or NIC names.
+**Reviewed December 3, 2026:** Yan reports burn-in completed for E6 2521/2621; 2627 needs physical and validation recovery. A later 2621 compute5 timeout still requires investigation. SCU owns Vera ERoT upgrades; Burninator owns sequencing and the separate Redfish fix.
 
-[[#November 30, 2026: incremental update|Read the latest changes and sources below.]]
+[[#December 3, 2026: incremental update|Read the latest changes and sources below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### December 3, 2026: incremental update
+
+Review date: December 3. New source events: November 30–December 3. Earlier events are labeled. Meeting summaries can misname services or compress state transitions; source-reported tests were not repeated here.
+
+**E6 progressed beyond the earlier network gate for two racks.** NMC's John reports all attestations succeeded for 2521 and 2621. Yan reports Bootstrap and burn-in completed on both on December 2, with compute handover readiness still pending at that point. The December 3 handoff later reports them moved to rack handoff. These dated reports supersede the older claim that all three racks await burn-in, but do not prove final delivery acceptance. [December 2: NMC attestation results](https://oracle.enterprise.slack.com/archives/C0C5H94G725/p1796260609650269); [December 2, 6:40 p.m. PST: Yan confirms burn-in completion](https://oracle.enterprise.slack.com/archives/C0C5H94G725/p1796265633784439); [December 3 handoff](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796290448810349).
+
+**2627 still has separate hardware and validation issues.** Defective LC cables on compute2/compute6 were replaced. CHS then isolated compute6's remaining physical fault to its PCIe3 card and requested the replacement process. CHS says compute2 should be clear, but the latest operator LVV view still reports one cabling and two optics findings on compute2, one cabling finding on compute6, and two optics findings each on compute1/3/4/5; compute7–9 pass. NHI's Ring1 optics-validation investigation means those findings must not all be labeled physical faults. Reconcile the operator view with CHS and NHI before clearing the rack. [December 2: CHS PCIe3 diagnosis](https://oracle.enterprise.slack.com/archives/C0C5H94G725/p1796282732302659); [December 2: latest detailed LVV discrepancy](https://oracle.enterprise.slack.com/archives/C0C5H94G725/p1796284094307149).
+
+**LLDP and pickup boundaries.** Earlier updates identify E5 LLDP configuration on E6 and a proposed image mapping port 1 to np0. NHI says extending compute serial lookup needs Inventory/NMC/NHI validation. The reviewed evidence does not prove that image or lookup change is complete on every rack. The handoff's operating guidance is to allow 20–30 minutes after remediation, then route a missing attestation to NMC and an existing attestation with no workflow pickup to Burninator. This is source-team guidance, not a measured service guarantee. [December 1: LLDP mapping investigation](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796175076927619); [December 2: image and serial-lookup dependencies](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796204121092389); [December 3: pickup guidance](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796290448810349).
+
+**Later exception prevents a blanket green status.** A December 3 report for rack 2621 compute5 in BOOTSTRAP_BURNIN says Tango accepted assessment at 00:12:28 UTC, but C&C moved the repair to NEEDS_ATTENTION at 06:12:27 UTC without visible completion; Otter has no active work order. This is a later device-level exception requiring recovery and a new Burninator job ID. Its relationship to the earlier rack-level burn-in report is not reconciled. [December 3: new compute5 assessment timeout](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796308414440939).
+
+**Vera signature recovery now has named responsibilities.** Muze relays OHD's diagnosis of a known ERoT version 1287 issue and recommendation to upgrade to 1333 or newer. Muze confirms SCU owns firmware upgrades, including ERoT; Burninator is changing firmware/SPDM-attestation sequencing. The December 2 handoff says no further HoPS follow-up is currently needed because OHD is the correct coordination path. The December 3 handoff still reports 14 racks blocked. This is a source-reported diagnosis and work plan, not proof that the fleet was upgraded or passed attestation. [November 30: OHD firmware diagnosis relayed by Muze](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796077803638449); [December 1: SCU ownership and sequencing](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796148126914539); [December 2: coordination route](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796204121092389); [December 3: still blocked](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796290448810349).
+
+**PR 918 remains a separate acquisition fix.** The Redfish 404 issue was linked to powered-off hosts. Burninator plans deployment after signature verification is resolved, followed by Bootstrap rerun. The latest reviewed handoff still says PR 918 is open. Do not use a successful build, firmware recommendation or an automatically closed support ticket as passing Bootstrap evidence. [December 2: separate PR 918 deployment gate](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796262240488359).
+
+**Engage Tango: agreed approach, implementation still pending.** The December 2 notes say existing contracts stay unchanged: Otter passes a summary and optional Object Storage location to C&C for reassessment. Tango/Penguin hydration should use current context and job history. CHS selects AI2CO in the procedure, while the internal engagement returns to Tango. Direct AI2CO work orders suggested by Tango must stay distinct from an engagement initiated from a non-AI2CO order, so the route does not loop indefinitely. Abdullah must rebase/merge/deploy the C&C PR and verify Object Storage propagation; Nikunj owns Otter trigger/loop handling tracked as ticket 884 in the notes, and Vitaliy owns hydration work. The ticket prefix is not explicit in these notes. No coordinated deployed acceptance is shown. [December 2 Engage Tango meeting notes, emailed by a participant](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGHeyAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+**Validation is still the proof of repair.** The walkthrough uses a link fault with a GNMI dependency: Tango/CHS actions may fix the dependency while the original test still fails. C&C then repeats triage using the same repair ID with a new version and may create another work order. Burninator must rerun the original test and report through lifecycle APIs before a passing outcome is established. The AI notes use state names loosely; they do not define a new authoritative transition table or Kafka schema. Free-text CHS summaries also remain an input-quality limit. [December 2 Engage Tango meeting notes, emailed by a participant](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGHeyAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [December 2 GoBig functionality walkthrough: project portions of Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGHewAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 30, 2026: incremental update
 

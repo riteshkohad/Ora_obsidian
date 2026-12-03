@@ -3,9 +3,9 @@ title: "Executive Reporting and GoBig Metrics"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-30"
-source_review_date: "2026-11-30"
-research_checkpoint: "KB-2026-11-30-01"
+modified: "2026-12-03"
+source_review_date: "2026-12-03"
+research_checkpoint: "KB-2026-12-03-01"
 source_html: "13-executive-reporting.html"
 ---
 
@@ -14,7 +14,7 @@ source_html: "13-executive-reporting.html"
 # Executive Reporting and GoBig Metrics
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 30, 2026 | Sources: Zoom AI summaries, project emails, Slack and GoBig Delivery Reporting v14. Direct recording and authoritative interface specifications remain unreviewed.
+> Working knowledge base | Source review: December 3, 2026 | Sources: Zoom AI summaries, project emails, Slack and GoBig Delivery Reporting v14. Direct recording and authoritative interface specifications remain unreviewed.
 
 ## Project overview
 
@@ -55,11 +55,25 @@ ROMA/Commercial provide the reporting pattern, but their OTS labels/component hi
 
 ### Current project context
 
-**Reviewed November 30, 2026:** The 251 Ready work orders are an execution-status cohort, not Finished counts or delivered/bootstrapped GPUs. Repair-order and tray counts remain distinct. Production reporting guide retrieval failed again; no new live report or CHSSW-947 acceptance is established.
+**Reviewed December 3, 2026:** The latest bounce report is 173 returns / 412 handoffs (42%), affecting 161 unique tickets. Coverage and weekly assisted counts differ by 65 tickets and need reconciliation. Dashboard freshness/count semantics remain unresolved; no fresh Otter API report or CHSSW-947 delivery was verified.
 
-[[#November 30, 2026: incremental update|Read the latest changes and sources below.]]
+[[#December 3, 2026: incremental update|Read the latest changes and sources below.]]
 
 ## Changes, newest first
+
+### December 3, 2026: incremental update
+
+Review date: December 3. New source events: November 30–December 3. Earlier events are labeled. Meeting summaries can misname services or compress state transitions; source-reported tests were not repeated here.
+
+**Week-to-date bounce is an event ratio.** The December 2 email reports 161 unique bounced tickets, 173 returns and 412 AI handoffs: 173/412 = 42.0%. Do not divide the unique-ticket count by the handoff count and call it the same metric. Highest-volume examples include ps_run_pwr_fault_other (18 unique, 18/32 returns/handoffs), network_boot_failure (10 unique, 14/35), backend_hca_repeated_link_flap (10 unique, 12/37) and unclassified (8 unique, 10/10). The email asks for owners/corrective actions and a 20% target; the December 3 summary says that timing is unlikely. No achieved improvement is established. [December 2 week-to-date bounce-rate email](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEJAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGEQ%2FAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [December 3 ROMA daily sync: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcnzABAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+**Coverage cohorts must be reconciled.** The December 1 email reports 860/1,856 unassisted (46.34%): missing runbook coverage contributes 288 misses, missing signatures 176, and remaining categories 396. The first two account for 53.95% of misses. The earlier weekly KPI email reports 1,061 Tango-assisted out of the same 1,856 created, or 57.2%; subtracting 860 from 1,856 instead gives 996 assisted. The 65-ticket difference is unresolved. Cohort/time/assistance definitions need reconciliation before publishing a combined trend. The weekly email also reports 1,774 resolved, mean TTR 20.5h and created/resolved 1.05, as historical source-reported figures, not fresh counts from this update. [December 1 ROMA coverage-gap email](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEJAACZCp%2B%2F6PoRSrFAokgvnKi1AAAaivJXAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 30 ROMA weekly project email](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEJAACZCp%2B%2F6PoRSrFAokgvnKi1AAAaivJBAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+**Freshness is an active risk.** The December 2 daily sync reports the rolling seven-day Bouncer chart still ending at November 30. A separate Asgard summary describes a duplicate cursor-close fix tested locally with Production ADB, ready for merge. These may affect different paths; do not assume one fixed the other. No deployed refresh/reconciliation proves the chart current. [December 2 ROMA daily sync: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGHesAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [December 2 Asgard standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGHeuAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+**Do not adopt a development report as final metrics.** The November 30 Asgard summary mentions a GoBig report with 252 work orders and one resolved, while both report stories remain open and its exact window is unspecified. Iris is assigned additional assisted/runbook metrics, which is not proof that prior reporting-table exclusions changed. Keep the dated report claim and proposed metric work separate from manager-approved definitions. [November 30 Asgard standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAaiyCBAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [December 2 Asgard standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGHeuAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+**Delivery counts need phases.** Two E6 racks have source-reported burn-in completion with handover context; Vera’s work orders and repair counts remain separate from validated GPUs. A later compute5 exception prevents treating rack-level status as universal current readiness. The Production reporting guide was not retried in this update and remains unread; CHSSW-947/finishedAt delivery is unconfirmed. [December 2: burn-in status](https://oracle.enterprise.slack.com/archives/C0C5H94G725/p1796265633784439); [December 3: device exception](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796308414440939).
 
 ### November 30, 2026: incremental update
 

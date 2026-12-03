@@ -3,9 +3,9 @@ title: "Repair V2 C&C - FRMS"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-30"
-source_review_date: "2026-11-30"
-research_checkpoint: "KB-2026-11-30-01"
+modified: "2026-12-03"
+source_review_date: "2026-12-03"
+research_checkpoint: "KB-2026-12-03-01"
 source_html: "03-repair-v2-cnc.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "03-repair-v2-cnc.html"
 # Repair V2 C&C / FRMS: repair lifecycle orchestration
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 30, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: December 3, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 30, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through December 3, 2026. Feature descriptions do not imply Production readiness.
 
 ### Identity and responsibility
 
@@ -74,15 +74,39 @@ ROMA migration requires preserving diagnostic evidence and operational history f
 
 The November 19 C&C clarification confirms `PRE_REPAIR_DIAGNOSTICS` in the reviewed pre-repair flow; the BM test maps it to `RMA_DIAGNOSTICS`. It is separate from `POST_REPAIR_VALIDATION`. A mocked Otter success message can test downstream behavior but cannot prove the live Tango/C&C/Otter chain. Procedure selection, team assignment, part availability and terminal-event handling must all be correct for an end-to-end result.
 
+### Current architecture and integration details
+
+**Engage Tango: agreed approach, implementation still pending.** The December 2 notes say existing contracts stay unchanged: Otter passes a summary and optional Object Storage location to C&C for reassessment. Tango/Penguin hydration should use current context and job history. CHS selects AI2CO in the procedure, while the internal engagement returns to Tango. Direct AI2CO work orders suggested by Tango must stay distinct from an engagement initiated from a non-AI2CO order, so the route does not loop indefinitely. Abdullah must rebase/merge/deploy the C&C PR and verify Object Storage propagation; Nikunj owns Otter trigger/loop handling tracked as ticket 884 in the notes, and Vitaliy owns hydration work. The ticket prefix is not explicit in these notes. No coordinated deployed acceptance is shown. [December 2 Engage Tango meeting notes, emailed by a participant](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGHeyAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+**Validation is still the proof of repair.** The walkthrough uses a link fault with a GNMI dependency: Tango/CHS actions may fix the dependency while the original test still fails. C&C then repeats triage using the same repair ID with a new version and may create another work order. Burninator must rerun the original test and report through lifecycle APIs before a passing outcome is established. The AI notes use state names loosely; they do not define a new authoritative transition table or Kafka schema. Free-text CHS summaries also remain an input-quality limit. [December 2 Engage Tango meeting notes, emailed by a participant](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGHeyAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [December 2 GoBig functionality walkthrough: project portions of Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGHewAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
 ### Current project context
 
-**Reviewed November 30, 2026:** RMCS-40417 now has a specific failed-completion contract error: Repair rejected FAILED because recommendation was absent; externalExecutionId was not the rejection cause. The old child timed out and coordinated recovery is pending. Otter reports 251 work orders Ready, without closed-repair evidence.
+**Reviewed December 3, 2026:** The original RMCS-40417 repair passed reassessment and reached AI2CO triage, but prevention and a new compute5 timeout remain open. December 3 GA is a target with unresolved validation/data dependencies. Engage Tango keeps the existing summary/object-location contract and requires loop control.
 
-[[#November 30, 2026: incremental update|Read the latest changes and sources below.]]
+[[#December 3, 2026: incremental update|Read the latest changes and sources below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### December 3, 2026: incremental update
+
+Review date: December 3. New source events: November 30–December 3. Earlier events are labeled. Meeting summaries can misname services or compress state transitions; source-reported tests were not repeated here.
+
+**One failed assessment recovered, prevention is not accepted yet.** The original RMCS-40417 repair was failed/restarted by Repair after Tango coordination. Ziyao confirms it passed the Tango stage on November 30; it then produced an AI2CO Generic Manual Triage work order. This updates the prior no-recovery status. Himanish's preventive failed-completion PR was still under review in the thread. The December 1 stakeholder summary names TANGO-1094 and expects a later release. Keep TANGO-1002/RMCS-40417 and the summary's TANGO-1094 references separate until ticket scope is reconciled. The December 3 compute5 timeout is another report, not proof of the same root cause. [November 30: reassessment passes Tango](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796083876263619); [November 30: AI2CO triage work order](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796090980374929); [December 1 Repair V2 stakeholder review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAaiyCGAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [December 3: later assessment timeout](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796308414440939).
+
+**Readiness gaps remain on the December 3 target date.** The stakeholder review retains December 3 as the current POR/GA target while explicitly questioning handover readiness. Device/link flows are described as nearly complete, host/server integration remains in progress, and rack-frame/cable-cartridge tests still need Inventory fixtures from Max/Eric and validation-team support/ETA. Generic Link Repair used a hardcoded procedure as a test workaround because Tango suggested the wrong procedure; a tracking ticket and new runbook mappings were requested. A workaround and near-complete statement do not establish GA or successful end-to-end acceptance. [December 1 Repair V2 stakeholder review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAaiyCGAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+**The no-remediation question now has an answer.** Nikunj says that when no manual remediation is required, AI2CO should finish the Generic Manual Triage procedure run. This finishes its work order and sends the terminal message to C&C. It does not authorize skipping an identified repair or establish cancellation as an equivalent validation route. [November 30: confirmed no-remediation procedure guidance](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796091851324739).
+
+**Completed work orders are not reopened.** In the OLOM case, an order was accidentally completed during escalation. Nikunj says Otter has no reopen option and asks whether C&C can create another order for the same repair. After validation failed, a new AI2CO order was created; a completed team-handoff procedure then produced a CHS order while the repair stayed IN_PROGRESS. That CHS Generic Manual Triage order was itself blocked on parts and Nikunj moved it Ready through the API. The earlier 251 AI2CO-order unblock therefore did not prove every later CHS order would avoid the parts check. CHS subsequently reported connectivity resolved, but Bootstrap/revalidation success remained unconfirmed in the handoff. [November 30: no reopen option](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796076102785679); [November 30: AI2CO-to-CHS chain](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796088207596069); [November 30: new CHS order manually unblocked](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796101555536279); [December 1: connectivity resolution report with validation pending](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796117567076659).
+
+**ORCA access extension is reported deployed.** Weigang says control-plane-config PR 281 was reviewed, merged and deployed to Predev and Production under CHSSW-1004. It admits ORCA calls from new environments. This adds rollout evidence beyond the older PR 266/CHSSW-929 GetWorkOrder change; no requester end-to-end validation is shown. [December 2: PR 281 deployment confirmation](https://oracle.enterprise.slack.com/archives/C0BUQLCB724/p1796280664881869).
+
+**Engage Tango: agreed approach, implementation still pending.** The December 2 notes say existing contracts stay unchanged: Otter passes a summary and optional Object Storage location to C&C for reassessment. Tango/Penguin hydration should use current context and job history. CHS selects AI2CO in the procedure, while the internal engagement returns to Tango. Direct AI2CO work orders suggested by Tango must stay distinct from an engagement initiated from a non-AI2CO order, so the route does not loop indefinitely. Abdullah must rebase/merge/deploy the C&C PR and verify Object Storage propagation; Nikunj owns Otter trigger/loop handling tracked as ticket 884 in the notes, and Vitaliy owns hydration work. The ticket prefix is not explicit in these notes. No coordinated deployed acceptance is shown. [December 2 Engage Tango meeting notes, emailed by a participant](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGHeyAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+**Validation is still the proof of repair.** The walkthrough uses a link fault with a GNMI dependency: Tango/CHS actions may fix the dependency while the original test still fails. C&C then repeats triage using the same repair ID with a new version and may create another work order. Burninator must rerun the original test and report through lifecycle APIs before a passing outcome is established. The AI notes use state names loosely; they do not define a new authoritative transition table or Kafka schema. Free-text CHS summaries also remain an input-quality limit. [December 2 Engage Tango meeting notes, emailed by a participant](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGHeyAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [December 2 GoBig functionality walkthrough: project portions of Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGHewAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 30, 2026: incremental update
 

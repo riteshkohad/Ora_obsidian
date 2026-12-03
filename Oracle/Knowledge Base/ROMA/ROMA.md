@@ -3,9 +3,9 @@ title: "ROMA"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-26"
-source_review_date: "2026-11-26"
-research_checkpoint: "KB-2026-11-26-01"
+modified: "2026-12-03"
+source_review_date: "2026-12-03"
+research_checkpoint: "KB-2026-12-03-01"
 source_html: "09-roma.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "09-roma.html"
 # ROMA: delivery and post-handover project map
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 26, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: December 3, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 26, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through December 3, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and scope
 
@@ -51,7 +51,7 @@ These are people identified in the reviewed sources. Contributor or contact stat
 
 ### Current delivery responsibilities
 
-Pratima coordinates the post-handover team's Platform/repository go-ahead; no final green signal is established by the latest standup. Tomas remains the migration contact from the earlier staged plan. Nikhil is progressing dev/preproduction infrastructure and deployment work. Mohamed Laharraf now leads MADC automation under Oleksii, while Saif, Hossam and Meryem are described as joining that team. These organizational changes do not define every project service owner.
+The November 30 project email reports ROMA Repair migrated to Tango Platform in PHX, while the December 3 follow-up still requests formal TANGO-508 closure. Nikhil leads current ROMA Repair features and architecture, with Mohamed Laharraf’s team implementing. Hossam investigates unclassified failures; Meryem handles network-boot coverage; Saif works on repeated-link-flap tools. Pratima remains a transition/runbook knowledge source. Dev/preproduction Hub infrastructure work is separate from the reported post-handover migration.
 
 ### Existing workflow and migration
 
@@ -64,7 +64,7 @@ flowchart LR
     B -- Failure or cancellation --> D[Temporary RMC fallback]
 ```
 
-This is the source-described migration flow, not proof of a completed cutover. Tool/endpoints differ across repositories; review the dated plan and its limits below.
+The diagram records the earlier staged migration design. The November 30 project email now reports the post-handover PHX migration complete, with monitoring ongoing and formal tracker closure still requested. The diagram does not establish current acceptance of every routing path. Tools/endpoints differ across repositories; use the explicit pre/post-handover repository split below.
 
 ### How the projects fit
 
@@ -78,15 +78,41 @@ This is an integration map assembled from operational discussions, not a stateme
 
 [[#Changes, newest first|See dated changes and their source links below.]]
 
+### Current architecture and integration details
+
+Post-handover CPVTier1 uses roma-platform; pre-handover AI2CO uses roma. SOPs define runbook logic; tools expose operations used by the agent. Poller eligibility, current evidence, runbook applicability and OTS handoff explanations all affect whether a ticket receives useful automation. The reported PHX migration does not establish that every routing behavior has passed acceptance. [December 2 repository instruction](https://oracle.enterprise.slack.com/archives/C0C2LFM81RQ/p1796242503810409); [November 30 ROMA transition: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAaiyCDAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
 ### Current project context
 
-**Reviewed November 26, 2026:** Dev/preproduction setup is reported complete, while architectural integration, Production migration and the Platform repository go-ahead remain unconfirmed. ILOM-before-SSHFS checks and signature/identity investigations continue. Hold-release and context-aware PHX dates are being requested; reported cache and bounce metrics still need acceptance.
+**Reviewed December 3, 2026:** PHX migration and runbook enhancements are reported complete, with post-migration monitoring ongoing. Nikhil leads project architecture/features and Mohamed’s team implements. Current priorities include unclassified coverage, context-aware routing, missing handoff explanations and reconciled bounce metrics.
 
-[[#November 26, 2026: incremental update|Read the latest changes and source links below.]]
+[[#December 3, 2026: incremental update|Read the latest changes and sources below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### December 3, 2026: incremental update
+
+Review date: December 3. New source events: November 30–December 3. Earlier events are labeled. Meeting summaries can misname services or compress state transitions; source-reported tests were not repeated here.
+
+**PHX migration is now reported complete, with monitoring ongoing.** Ritesh's November 30 weekly email reports ROMA Repair migrated to Tango Platform in PHX and context-aware routing configured. It lists enhancements for backend_hca_opcode_transceiver_error_strike_1, ofr_requested_via_mechanic, gpu_count_mismatch and backend_hca_full_nic_error_strike_1; frontend_hca_opcode_port_error_strike_1 analysis found no further improvement. Treat this as the project status report, while the December 3 Slack follow-up still requests formal TANGO-508 completion and tracker closure. Backend portal migration is a separate effort. [November 30 ROMA weekly project email](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEJAACZCp%2B%2F6PoRSrFAokgvnKi1AAAaivJBAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [December 3: formal migration closure still requested](https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1796305953157949).
+
+**People and repository boundary.** The December 2 daily sync assigns Nikhil end-to-end ROMA Repair feature/architecture leadership, with Mohamed Laharraf's team implementing. Hossam investigates unclassified failures; Meryem handles network-boot coverage; Saif works repeated-link-flap/tool issues. The explicit repository instruction is post-handover CPVTier1 → roma-platform, pre-handover AI2CO → roma. These are project working responsibilities, not a broader organizational change. [December 2 ROMA daily sync: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGHesAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [December 2: pre/post-handover repository split](https://oracle.enterprise.slack.com/archives/C0C2LFM81RQ/p1796242503810409).
+
+**Coverage work is broader than adding runbooks.** Investigate signatures absent on arrival versus added/removed in processing, runbook applicability, tool execution, routing policy and OTS handoff explanations. The Telos summary's possible correlation between a power event and NVSwitch failures is a hypothesis requiring ticket-time/hall checks, not an accepted RCA. Network-boot changes are reported merged/tested and under monitoring, while other tools and release work remain open. [December 2 Telos standup: forwarded Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGHevAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [December 3 ROMA daily sync: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcnzABAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+**Context-aware selection has a concrete applicability gap.** In a reported network_boot_failure ticket, Tango prioritized newer Warminator PCIe evidence. A relevant PCIe runbook existed but required exact ilom_pcie_root_port_fatal_error and described a different component path. Krishna and Niklas attribute non-selection to that restriction. They discuss tuning custom guidance; no accepted fix is shown. Escalation details exist in Tango, but Niklas says posting the no-runbook explanation into OTS would need implementation. Do not equate a configured context-aware feature with useful remediation or complete handoff notes. [December 2: reported selection and missing OTS explanation](https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1796259600412889); [December 2: applicability findings](https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1796267106303849); [December 3: exact-signature restriction and OTS gap](https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1796294614733719).
+
+**Duplicate jobs did not mean duplicate reboots in the investigated pair.** Ayush reports that a first job's OTS Open→In Progress write was rediscovered as a new poller event while the component was still AITriage. Replay later created follow-up jobs after AI2CO handback because the production workflow build did not recheck the original policy against the current ticket. The Router saw aitriage_pending_human_action and stopped both follow-ups before device calls. A fix in main adds that policy recheck and skips job creation; qualification/rollout is tracked in TANGO-1126, with no deployed retest shown. [December 2: duplicate-event/replay investigation](https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1796284608224759); [December 3: TANGO-1126 tracking](https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1796296040536709).
+
+**Dates and connectivity have different acceptance scope.** Hajar asks whether TANGO-688 remains on track for PHX December 4 and asks for an assignment-based ownership release date. These are pending confirmations. Jitu reports the NMC API change deployed and Tango PHX→NMC TP5 SYD connectivity working after policy changes. Darsh requires a temporary ILOM tool/runbook plus C&C repair/work-order evidence before accepting TANGO-527 end-to-end. The December 3 follow-up still asks whether an E6 runbook executes successfully. Network API reachability alone is not that acceptance. Platform logs are reported in Lumberjack, not Loki. [December 1: NMC connectivity report](https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1796154854044269); [December 2: required end-to-end acceptance example](https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1796205055523929); [December 3: remaining dates/status requests](https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1796305953157949); [November 30: platform logging location](https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1796056827930389).
+
+**Week-to-date bounce is an event ratio.** The December 2 email reports 161 unique bounced tickets, 173 returns and 412 AI handoffs: 173/412 = 42.0%. Do not divide the unique-ticket count by the handoff count and call it the same metric. Highest-volume examples include ps_run_pwr_fault_other (18 unique, 18/32 returns/handoffs), network_boot_failure (10 unique, 14/35), backend_hca_repeated_link_flap (10 unique, 12/37) and unclassified (8 unique, 10/10). The email asks for owners/corrective actions and a 20% target; the December 3 summary says that timing is unlikely. No achieved improvement is established. [December 2 week-to-date bounce-rate email](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEJAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGEQ%2FAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [December 3 ROMA daily sync: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcnzABAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+**Coverage cohorts must be reconciled.** The December 1 email reports 860/1,856 unassisted (46.34%): missing runbook coverage contributes 288 misses, missing signatures 176, and remaining categories 396. The first two account for 53.95% of misses. The earlier weekly KPI email reports 1,061 Tango-assisted out of the same 1,856 created, or 57.2%; subtracting 860 from 1,856 instead gives 996 assisted. The 65-ticket difference is unresolved. Cohort/time/assistance definitions need reconciliation before publishing a combined trend. The weekly email also reports 1,774 resolved, mean TTR 20.5h and created/resolved 1.05, as historical source-reported figures, not fresh counts from this update. [December 1 ROMA coverage-gap email](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEJAACZCp%2B%2F6PoRSrFAokgvnKi1AAAaivJXAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [November 30 ROMA weekly project email](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEJAACZCp%2B%2F6PoRSrFAokgvnKi1AAAaivJBAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+**Freshness is an active risk.** The December 2 daily sync reports the rolling seven-day Bouncer chart still ending at November 30. A separate Asgard summary describes a duplicate cursor-close fix tested locally with Production ADB, ready for merge. These may affect different paths; do not assume one fixed the other. No deployed refresh/reconciliation proves the chart current. [December 2 ROMA daily sync: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGHesAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [December 2 Asgard standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGHeuAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 26, 2026: incremental update
 

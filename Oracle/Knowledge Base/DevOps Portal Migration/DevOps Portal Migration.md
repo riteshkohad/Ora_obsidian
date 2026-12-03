@@ -3,9 +3,9 @@ title: "DevOps Portal Migration"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-26"
-source_review_date: "2026-11-26"
-research_checkpoint: "KB-2026-11-26-01"
+modified: "2026-12-03"
+source_review_date: "2026-12-03"
+research_checkpoint: "KB-2026-12-03-01"
 source_html: "06-devops-portal-migration.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "06-devops-portal-migration.html"
 # DevOps Portal migration: access, parity, and cutover
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 26, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: December 3, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 26, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through December 3, 2026. Feature descriptions do not imply Production readiness.
 
 ### Project specification
 
@@ -56,13 +56,27 @@ The portal is the common operator entry point for delivery and repair tools. ROM
 
 ### Current project context
 
-**Reviewed November 26, 2026:** Dev and preproduction setup are reported complete, but architectural integration/testing and Production migration remain open. The standup proposes separating Ticket Wizard, dashboard, Redis and common-service pods. GoBig backend CI triggers are unreliable in a reported PR; no root cause or completed cutover is confirmed.
+**Reviewed December 3, 2026:** ROMA post-handover PHX migration is source-reported complete and has an explicit repository split. This does not establish completion of the separate Hub backend/tenancy migration. Preproduction artifacts and backend work progressed; production acceptance remains unconfirmed.
 
-[[#November 26, 2026: incremental update|Read the latest changes and source links below.]]
+[[#December 3, 2026: incremental update|Read the latest changes and sources below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### December 3, 2026: incremental update
+
+Review date: December 3. New source events: November 30–December 3. Earlier events are labeled. Meeting summaries can misname services or compress state transitions; source-reported tests were not repeated here.
+
+**PHX migration is now reported complete, with monitoring ongoing.** Ritesh's November 30 weekly email reports ROMA Repair migrated to Tango Platform in PHX and context-aware routing configured. It lists enhancements for backend_hca_opcode_transceiver_error_strike_1, ofr_requested_via_mechanic, gpu_count_mismatch and backend_hca_full_nic_error_strike_1; frontend_hca_opcode_port_error_strike_1 analysis found no further improvement. Treat this as the project status report, while the December 3 Slack follow-up still requests formal TANGO-508 completion and tracker closure. Backend portal migration is a separate effort. [November 30 ROMA weekly project email](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAAAAEJAACZCp%2B%2F6PoRSrFAokgvnKi1AAAaivJBAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [December 3: formal migration closure still requested](https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1796305953157949).
+
+**People and repository boundary.** The December 2 daily sync assigns Nikhil end-to-end ROMA Repair feature/architecture leadership, with Mohamed Laharraf's team implementing. Hossam investigates unclassified failures; Meryem handles network-boot coverage; Saif works repeated-link-flap/tool issues. The explicit repository instruction is post-handover CPVTier1 → roma-platform, pre-handover AI2CO → roma. These are project working responsibilities, not a broader organizational change. [December 2 ROMA daily sync: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGHesAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [December 2: pre/post-handover repository split](https://oracle.enterprise.slack.com/archives/C0C2LFM81RQ/p1796242503810409).
+
+**Coverage work is broader than adding runbooks.** Investigate signatures absent on arrival versus added/removed in processing, runbook applicability, tool execution, routing policy and OTS handoff explanations. The Telos summary's possible correlation between a power event and NVSwitch failures is a hypothesis requiring ticket-time/hall checks, not an accepted RCA. Network-boot changes are reported merged/tested and under monitoring, while other tools and release work remain open. [December 2 Telos standup: forwarded Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGHevAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [December 3 ROMA daily sync: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcnzABAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+**Keep migrations separate.** The November 30 standup reports GoBig infrastructure/artifacts working in preproduction, while the December 2 standup still prioritizes OpsHub backend work. Repository routing and independent releases are clearer, but no full Production portal cutover, data/cache parity or approved December decommissioning is established. [November 30 ROMA standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAaiyCAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>); [December 2 Asgard standup: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGHeuAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+**Documentation synchronization.** Backend PR 111 updates export documentation/source snapshots only. The requested practice is to update repository SQL/configuration and the linked Confluence page when export jobs change. This is not a job/schedule rollout. [December 1 documentation-only change](https://oracle.enterprise.slack.com/archives/C0C2LFM81RQ/p1796164366655709).
 
 ### November 26, 2026: incremental update
 

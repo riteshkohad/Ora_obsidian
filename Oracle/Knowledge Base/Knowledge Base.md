@@ -3,15 +3,15 @@ title: "Knowledge Base"
 type: "index"
 tags: ["knowledge-base"]
 created: "2026-11-18"
-modified: "2026-11-30"
-source_review_date: "2026-11-30"
-research_checkpoint: "KB-2026-11-30-01"
+modified: "2026-12-03"
+source_review_date: "2026-12-03"
+research_checkpoint: "KB-2026-12-03-01"
 ---
 
 # Project Knowledge Base
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 30, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: December 3, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## How the articles are organized
 
@@ -40,26 +40,30 @@ People are labeled as contributors, contacts or confirmed task owners. Formal se
 15. [[Knowledge Base/Beacon Telemetry Collection Engine/Beacon Telemetry Collection Engine|Beacon: Telemetry Collection Engine]]
 16. [[Knowledge Base/Exec Services API/Exec Services API|Exec Services API]]
 
-## Latest research: November 30, 2026
+## Latest research: December 3, 2026
 
-Updated eight articles: GoBig, Burninator, Bootstrap Manager and L1 Rule Engine, Otter, Repair V2 C&C / FRMS, Tango, Ticket Wizard, and Executive Reporting and GoBig Metrics. Other articles retain their last evidence-backed update. Project overviews stay first and changes remain newest first.
+Updated 13 articles. Beacon, Exec Services API and Multi-node Repair Automation retain their last evidence-backed update. Project overviews remain first; material architecture details are refreshed and incremental changes stay newest first.
 
-- Operators confirm all 251 affected Vera Otter work orders Ready. This enables procedures or team handoff; it does not prove Bootstrap or repair completion.
-- Burninator attributes investigated Redfish 404s to host power state. Test-bundle PR 918 passes its build but awaits release. Separate ERoT signature verification remains blocking; automatic HoPS ticket closure did not fix it.
-- E6 optics and missing-run work progressed. Compute-interface/hostname validation, a faulty DAC and exact ownership remain unresolved. NETWORK_READY and burn-in start remain unconfirmed.
-- RMCS-40417 now separates Tango completion-artifact selection failure from Repair rejecting FAILED without a recommendation. Recovery requires coordinated current-state review; no deployed fix or successful retry is shown.
-- Reported Tango access recovered; TANGO-854 remains active, and proactive alerts are requested. New tracker ETA requests name follow-up contacts but do not establish dates.
-- WorkOrder, repair-order, tray and delivery counts remain separate. Production reporting guide retrieval failed again; no new live report was run.
+- ROMA PHX migration is source-reported complete, while formal tracker closure and several routing behaviors still need acceptance. Current gaps include exact-signature restrictions, OTS handoff explanations and duplicate-event replay qualification.
+- E6 racks 2521/2621 have source-reported burn-in completion and later rack-handoff progress. Rack 2627 still has PCIe3/validation issues. A later 2621 compute5 assessment timeout requires separate recovery and reconciliation with rack-level status.
+- Vera ERoT recovery is coordinated through OHD/SCU/Burninator. SCU owns firmware upgrades; Burninator changes sequencing. Passing firmware/SPDM/Bootstrap outcomes and PR 918 deployment remain unconfirmed.
+- The original failed assessment passed reassessment and reached AI2CO triage. Prevention and a new timeout remain open. No-remediation Otter completion is clarified; completed orders cannot be reopened.
+- Engage Tango keeps summary/optional Object Storage contracts, with loop prevention and hydration work still pending. ORCA PR 281 is reported deployed to Predev/Production.
+- Manufacturing architecture is documented from a directly read v7 page. Existing attempts APIs return retained history despite date context; GoBig automatic-site L10/L11 integration remains proposed.
+- GoBig dashboard requirements now have a named epic. Active/open repair semantics, blocked-rack thresholds, Bouncer freshness and Ticket Wizard reconnect/approval reports remain unresolved.
+- Week-to-date bounce is 173/412 handoffs (42%) over 161 unique bounced tickets. Coverage/assisted counts differ by 65 tickets across emails and require reconciliation.
 
 ## Coverage and update checkpoint
 
-**Checkpoint KB-2026-11-30-01.** Research marker: November 30, 2026, 14:31:46 UTC / 6:31:46 a.m. PST. Seven targeted Slack channels were searched after November 27 and before December 1. All 95 search results across ten pages were reviewed. Four tracked threads were retrieved, including three pages of the E6 thread. Eight email searches since November 28 reached the end: no matching Zoom summaries, one unrelated RADIUS change-approval notice and no new project correspondence. No new Zoom decisions were inferred.
+**Checkpoint KB-2026-12-03-01.** Research marker: December 3, 2026, 15:17:07 UTC / 7:17:07 a.m. PST. Eight email searches since November 30 reached the end across 12 pages. Eighteen full bodies were reviewed: 13 meeting-summary emails, participant-forwarded Engage Tango notes and four project emails, including one duplicated weekly thread. Mixed candidate/personnel content was excluded from project articles.
 
-Production reporting guide retrieval returned an internal error. Direct recordings/transcripts remain unreviewed; modern Zoom Search/Ask tools are not exposed. No independent project-system, deployment or API tests were run. Historical/workspace coverage is incomplete; complete watermarks stay unset.
+Seven tracked Slack channels returned 188 results across 12 pages. A targeted E6 search added 12 results. Vera and ORCA threads were reread in full; an E6 historical thread page was retrieved but not exhausted, with current findings verified through targeted search. Directly reviewed Manufacturing architecture v7. The GoBig export detail page returned an internal error; source SQL and object paths there remain unread.
 
-Use [[Knowledge Base/knowledge-base-checkpoint.json|the checkpoint]] for sources and next checks. Obsidian remains the primary destination.
+Modern Zoom Search/Ask tools remain unavailable; emailed summaries supplied meeting evidence. Direct recordings/transcripts, repositories and live project-system tests were not reviewed in this update. Historical/workspace coverage remains incomplete and complete watermarks stay unset.
 
-Previously reviewed reporting sources: [Source](<https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22765868175).>); [Source](<https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22766458861>).
+Use [[Knowledge Base/knowledge-base-checkpoint.json|the checkpoint]] for exact evidence and next checks. Obsidian is the primary destination.
+
+Earlier reviewed reporting sources: [Source](<https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22765868175).>); [Source](<https://confluence.oraclecorp.com/confluence/pages/viewpage.action?pageId=22766458861>).
 
 ## Rules for future updates
 

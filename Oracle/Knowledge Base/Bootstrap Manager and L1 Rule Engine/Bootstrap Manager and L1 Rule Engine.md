@@ -3,9 +3,9 @@ title: "Bootstrap Manager and L1 Rule Engine"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-30"
-source_review_date: "2026-11-30"
-research_checkpoint: "KB-2026-11-30-01"
+modified: "2026-12-03"
+source_review_date: "2026-12-03"
+research_checkpoint: "KB-2026-12-03-01"
 source_html: "12-bootstrap-l1.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "12-bootstrap-l1.html"
 # Bootstrap Manager and L1 rule engine
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 30, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: December 3, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 30, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through December 3, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose
 
@@ -60,13 +60,29 @@ L1 handles bounded recurring failures before more costly triage. Tango adds runb
 
 ### Current project context
 
-**Reviewed November 30, 2026:** The investigated Vera acquisition error depends on host power state; signature verification remains a separate Bootstrap blocker. Work-order Ready status is not Bootstrap readiness. E6 compute-interface validation remains unresolved despite physical work.
+**Reviewed December 3, 2026:** Current Bootstrap evidence separates rack readiness, image/LLDP validation, firmware upgrade, SPDM attestation and repair reassessment. Two E6 racks passed burn-in in source reports; Vera remains blocked. No new global L1 thresholds or rule deployment is established.
 
-[[#November 30, 2026: incremental update|Read the latest changes and sources below.]]
+[[#December 3, 2026: incremental update|Read the latest changes and sources below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### December 3, 2026: incremental update
+
+Review date: December 3. New source events: November 30–December 3. Earlier events are labeled. Meeting summaries can misname services or compress state transitions; source-reported tests were not repeated here.
+
+**Vera signature recovery now has named responsibilities.** Muze relays OHD's diagnosis of a known ERoT version 1287 issue and recommendation to upgrade to 1333 or newer. Muze confirms SCU owns firmware upgrades, including ERoT; Burninator is changing firmware/SPDM-attestation sequencing. The December 2 handoff says no further HoPS follow-up is currently needed because OHD is the correct coordination path. The December 3 handoff still reports 14 racks blocked. This is a source-reported diagnosis and work plan, not proof that the fleet was upgraded or passed attestation. [November 30: OHD firmware diagnosis relayed by Muze](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796077803638449); [December 1: SCU ownership and sequencing](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796148126914539); [December 2: coordination route](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796204121092389); [December 3: still blocked](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796290448810349).
+
+**PR 918 remains a separate acquisition fix.** The Redfish 404 issue was linked to powered-off hosts. Burninator plans deployment after signature verification is resolved, followed by Bootstrap rerun. The latest reviewed handoff still says PR 918 is open. Do not use a successful build, firmware recommendation or an automatically closed support ticket as passing Bootstrap evidence. [December 2: separate PR 918 deployment gate](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796262240488359).
+
+**E6 progressed beyond the earlier network gate for two racks.** NMC's John reports all attestations succeeded for 2521 and 2621. Yan reports Bootstrap and burn-in completed on both on December 2, with compute handover readiness still pending at that point. The December 3 handoff later reports them moved to rack handoff. These dated reports supersede the older claim that all three racks await burn-in, but do not prove final delivery acceptance. [December 2: NMC attestation results](https://oracle.enterprise.slack.com/archives/C0C5H94G725/p1796260609650269); [December 2, 6:40 p.m. PST: Yan confirms burn-in completion](https://oracle.enterprise.slack.com/archives/C0C5H94G725/p1796265633784439); [December 3 handoff](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796290448810349).
+
+**2627 still has separate hardware and validation issues.** Defective LC cables on compute2/compute6 were replaced. CHS then isolated compute6's remaining physical fault to its PCIe3 card and requested the replacement process. CHS says compute2 should be clear, but the latest operator LVV view still reports one cabling and two optics findings on compute2, one cabling finding on compute6, and two optics findings each on compute1/3/4/5; compute7–9 pass. NHI's Ring1 optics-validation investigation means those findings must not all be labeled physical faults. Reconcile the operator view with CHS and NHI before clearing the rack. [December 2: CHS PCIe3 diagnosis](https://oracle.enterprise.slack.com/archives/C0C5H94G725/p1796282732302659); [December 2: latest detailed LVV discrepancy](https://oracle.enterprise.slack.com/archives/C0C5H94G725/p1796284094307149).
+
+**LLDP and pickup boundaries.** Earlier updates identify E5 LLDP configuration on E6 and a proposed image mapping port 1 to np0. NHI says extending compute serial lookup needs Inventory/NMC/NHI validation. The reviewed evidence does not prove that image or lookup change is complete on every rack. The handoff's operating guidance is to allow 20–30 minutes after remediation, then route a missing attestation to NMC and an existing attestation with no workflow pickup to Burninator. This is source-team guidance, not a measured service guarantee. [December 1: LLDP mapping investigation](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796175076927619); [December 2: image and serial-lookup dependencies](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796204121092389); [December 3: pickup guidance](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796290448810349).
+
+**Later exception prevents a blanket green status.** A December 3 report for rack 2621 compute5 in BOOTSTRAP_BURNIN says Tango accepted assessment at 00:12:28 UTC, but C&C moved the repair to NEEDS_ATTENTION at 06:12:27 UTC without visible completion; Otter has no active work order. This is a later device-level exception requiring recovery and a new Burninator job ID. Its relationship to the earlier rack-level burn-in report is not reconciled. [December 3: new compute5 assessment timeout](https://oracle.enterprise.slack.com/archives/C0CKRHSAC0H/p1796308414440939).
 
 ### November 30, 2026: incremental update
 

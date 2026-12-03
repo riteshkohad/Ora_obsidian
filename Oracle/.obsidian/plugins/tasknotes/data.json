@@ -144,6 +144,7 @@
   "disableNoteIndexing": false,
   "suggestionDebounceMs": 0,
   "fieldMapping": {
+    "id": "id",
     "title": "title",
     "status": "status",
     "priority": "priority",
@@ -561,7 +562,10 @@
     "isRunning": false,
     "timeRemaining": 1500
   },
-  "lastPomodoroDate": "2026-11-17",
+  "lastPomodoroDate": "2026-12-03",
   "dateDisplayFormat": "default",
-  "hideMdbaseFolders": true
+  "hideMdbaseFolders": true,
+  "vaultTimeZone": "",
+  "wrapTaskCardProperties": true,
+  "wrapInlineTaskProperties": false
 }

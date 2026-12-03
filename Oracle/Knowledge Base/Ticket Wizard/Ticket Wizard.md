@@ -3,9 +3,9 @@ title: "Ticket Wizard"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-30"
-source_review_date: "2026-11-30"
-research_checkpoint: "KB-2026-11-30-01"
+modified: "2026-12-03"
+source_review_date: "2026-12-03"
+research_checkpoint: "KB-2026-12-03-01"
 source_html: "02-ticket-wizard.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "02-ticket-wizard.html"
 # Ticket Wizard: operator workflow and cloud integration
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 30, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: December 3, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 30, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through December 3, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and scope
 
@@ -60,13 +60,23 @@ The November 19 walkthrough describes pre-handover grouping by test name with Bu
 
 ### Current project context
 
-**Reviewed November 30, 2026:** The AI2 Manufacturing Ops project in Tango is reported accessible again. This is a downstream access recovery, not Ticket Wizard reliability acceptance. Existing MTM, pairing, keepalive and migration questions remain unclosed.
+**Reviewed December 3, 2026:** Web/local-agent disconnect and disputed approval-result reports remain unresolved on newer versions. ROMA onboarding and task work continue, without reliability acceptance or a confirmed migration cutover.
 
-[[#November 30, 2026: incremental update|Read the latest changes and sources below.]]
+[[#December 3, 2026: incremental update|Read the latest changes and sources below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### December 3, 2026: incremental update
+
+Review date: December 3. New source events: November 30–December 3. Earlier events are labeled. Meeting summaries can misname services or compress state transitions; source-reported tests were not repeated here.
+
+**Reliability remains open on newer agent versions.** Javier reports Ticket Wizard Web disconnects in HUB-10229 on December 2 with agent 1.3.42/cloud 1.0.502, including WebSocket 1011 keepalive timeout/internal-error messages. An earlier HUB-10227 report describes saved-progress reconnect loops and inability to append screenshots after feedback creation. Neither has a source-confirmed fix in the reviewed channel. These reports do not identify a network/server root cause. [December 2: HUB-10229 disconnect log](https://oracle.enterprise.slack.com/archives/C0C309HSL2W/p1796234311593349); [November 30: HUB-10227 reconnect report](https://oracle.enterprise.slack.com/archives/C0C309HSL2W/p1796064220583229).
+
+**Approval-result ambiguity is a separate defect report.** Javier says version 1.3.40 recorded rejected by user when he did not reject the action, with delayed/missing approval UI also described. Roman asks Roopa to investigate. The returned tool text does not establish that the operator refused, and no Jira command completion is proven by a failed approval result. No resolution was found. [November 30: disputed approval result](https://oracle.enterprise.slack.com/archives/C0C309HSL2W/p1796064555794619); [November 30: investigation requested](https://oracle.enterprise.slack.com/archives/C0C309HSL2W/p1796076824094819).
+
+**Delivery contribution.** The December 3 ROMA summary reports Roman onboarding Adnan through Ticket Wizard and two of four assigned tickets merged. It does not identify those as fixes for the above incidents or establish deployed acceptance. [December 3 ROMA daily sync: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcnzABAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 30, 2026: incremental update
 

@@ -3,9 +3,9 @@ title: "Warminator"
 type: "project"
 tags: ["knowledge-base", "project"]
 created: "2026-11-18"
-modified: "2026-11-26"
-source_review_date: "2026-11-26"
-research_checkpoint: "KB-2026-11-26-01"
+modified: "2026-12-03"
+source_review_date: "2026-12-03"
+research_checkpoint: "KB-2026-12-03-01"
 source_html: "08-warminator.html"
 ---
 
@@ -14,11 +14,11 @@ source_html: "08-warminator.html"
 # Warminator: post-handover diagnostics integration
 
 > [!info] Source coverage
-> Working knowledge base | Source review: November 26, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
+> Working knowledge base | Source review: December 3, 2026 | Layout updated: November 15, 2026 | Direct recordings/transcripts and complete historical coverage remain unreviewed.
 
 ## Project overview
 
-Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through November 26, 2026. Feature descriptions do not imply Production readiness.
+Purpose, features and people, followed by architecture and delivery context. Based on evidence reviewed through December 3, 2026. Feature descriptions do not imply Production readiness.
 
 ### Purpose and scope
 
@@ -67,13 +67,23 @@ In the reviewed C&C/BM test, the confirmed pre-repair job is `PRE_REPAIR_DIAGNOS
 
 ### Current project context
 
-**Reviewed November 26, 2026:** The stakeholder review reports work still needed for NVSwitch end-to-end validation in preproduction. Rack-frame and cable-cartridge validation timelines require follow-up with Yan. Successful validation devices and remaining C&C tests are still needed; no completed universal repair-validation chain is established.
+**Reviewed December 3, 2026:** Rack-frame/cable-cartridge support and pre-handover validation runbooks still need an ETA in the December 1 review. Missing Inventory fixtures remain a separate test dependency. New Warminator evidence can affect Tango selection without proving a repair passes validation.
 
-[[#November 26, 2026: incremental update|Read the latest changes and source links below.]]
+[[#December 3, 2026: incremental update|Read the latest changes and sources below.]]
 
 ## Changes, newest first
 
 Dates below are knowledge-base review dates. Event dates remain in the text and source links. Future updates belong above the prior entry.
+
+### December 3, 2026: incremental update
+
+Review date: December 3. New source events: November 30–December 3. Earlier events are labeled. Meeting summaries can misname services or compress state transitions; source-reported tests were not repeated here.
+
+**Validation coverage remains open.** Priya is to share the rack-frame/cable-cartridge proposal with the validation team and obtain Yan’s ETA/runbook for pre-handover support. Max/Eric must supply test-lab Inventory data. The AI summary varies the service name, so it does not establish a new endpoint or changed ownership beyond the known validation dependency. Device/link flows described as nearly complete are not accepted passes. [December 1 Repair V2 stakeholder review: Zoom AI summary](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAaiyCGAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
+
+**Diagnostic evidence is not remediation acceptance.** The December 2 Tango investigation shows newer Warminator PCIe findings taking precedence over the original ticket signature, followed by runbook applicability failure. That is a routing/input-contract problem, not proof Warminator diagnostics or the eventual repair succeeded. [December 2 evidence-driven routing case](https://oracle.enterprise.slack.com/archives/C0B0GAXHHC4/p1796259600412889).
+
+**Lifecycle boundary.** The Engage Tango walkthrough reiterates rerunning the original test and continuing the same repair ID with a new version after failed validation. It is a design discussion, not a newly verified Warminator transport/schema. [December 2 Engage Tango meeting notes, emailed by a participant](<https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGHeyAAA%3D&exvsurl=1&viewmodel=ReadMessageItem>).
 
 ### November 26, 2026: incremental update
 
