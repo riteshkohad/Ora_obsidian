@@ -27,3 +27,7 @@ title: "I need to be on top of #Tango Tracker, Hesom says he would deliver"
 <!-- chatgpt-review-2026-12-01 -->
 - November 30: Pratima owns confirming tracker fixes/status with Hridya. December 4 label-routing target is source-reported, but the later summary inconsistently says next year. Confirm timing before treating it as a commitment or completion.
 - Source: [November 30 Zoom summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAaiyCAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
+
+<!-- chatgpt-review-2026-12-03 -->
+- December 2/3: runbook-selection and missing handoff-note issues are source-reported unresolved. Nikhil/Sreeram own examples/meetings; Ritesh coordination with Mohamed/Hissam is in a distinct new follow-up. Confirm owner/date rather than assume prior fixes work.
+- Source: [Meeting summary email](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcGHexAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
