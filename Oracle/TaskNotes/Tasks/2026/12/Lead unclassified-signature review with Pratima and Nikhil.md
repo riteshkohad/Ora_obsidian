@@ -1,10 +1,10 @@
 ---
 title: Lead unclassified-signature review with Pratima and Nikhil
-status: open
+status: done
 priority: normal
 scheduled: 2026-12-03
 dateCreated: 2026-12-03T15:03:43.810485+00:00
-dateModified: 2026-12-03T15:16:45.594-08:00
+dateModified: 2026-12-04T11:48:33.779-08:00
 id: 6c23227b-3515-4aea-8d6d-fc4aa6895f80
 createdBy: ChatGPT
 sourceMeetingDate: 2026-12-03
@@ -16,6 +16,7 @@ tags:
   - chatgpt
 contexts:
   - ROMA
+completedDate: 2026-12-04
 ---
 
 - Owner: Ritesh Kohad. Explicit source action. December 3 is a suggested review date unless a source deadline is stated below. Meeting date inferred from Central email delivery; independent start unavailable.
