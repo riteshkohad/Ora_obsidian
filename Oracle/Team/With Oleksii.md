@@ -49,4 +49,9 @@
 - jira epics 
 - Scaling data is a big issue in GoBig
 	- road map shoud be scale for scale 
-	- 
+- http://168.110.64.212:7000/
+- ![[file-20261204125121235.png]]
+- ![[file-20261204125539768.png]]
+- ![[file-20261204125633381.png]]
+- No transisition via compoent but assignee 
+- 
