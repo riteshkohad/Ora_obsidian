@@ -54,4 +54,4 @@
 - ![[file-20261204125539768.png]]
 - ![[file-20261204125633381.png]]
 - No transisition via compoent but assignee 
-- 
+- ![[file-20261204133251528.png]]
