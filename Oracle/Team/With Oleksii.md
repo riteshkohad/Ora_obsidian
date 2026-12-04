@@ -44,4 +44,9 @@
 - [[Where can I get IC1 and IC2 Expectations]]
 
 # 1-1 On Dec 4th 2026
-
+- create road map
+- quartly 
+- jira epics 
+- Scaling data is a big issue in GoBig
+	- road map shoud be scale for scale 
+	- 
