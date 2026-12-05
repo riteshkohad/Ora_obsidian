@@ -63,3 +63,6 @@ NVSwitch — customer / stage unspecified	15	78	5.20	23	55
 NVSwitch — customer / log collection	8	23	2.88	8	15
 	  ```
 - ![[file-20261204205410142.png]]
+- [[Bring this to monday's scrum in Roma Repair asking them if both error signature will cover the following or not]]
+	- ![[file-20261204211216043.png]]
+	- 
