@@ -53,7 +53,7 @@
 - ![[file-20261204125121235.png]]
 - ![[file-20261204125539768.png]]
 - ![[file-20261204125633381.png]]
-- No transisition via compoent but assignee 
+- [[No transisition via compoent but assignee (move from component to asignee)]]
 - ![[file-20261204133251528.png]]
 - [[Add following to the backlog for Roma Repair]]
 	- ```Category inferred from title	Unique tickets	Created intakes	Created / Unique	Assisted	Not assisted
@@ -62,4 +62,4 @@ NVSwitch — customer / validation	26	104	4.00	30	74
 NVSwitch — customer / stage unspecified	15	78	5.20	23	55
 NVSwitch — customer / log collection	8	23	2.88	8	15
 	  ```
-	  
+- ![[file-20261204205410142.png]]
