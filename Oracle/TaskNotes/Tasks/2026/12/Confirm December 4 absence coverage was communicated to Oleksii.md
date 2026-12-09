@@ -1,21 +1,22 @@
 ---
-title: "Confirm December 4 absence coverage was communicated to Oleksii"
-status: "open"
-priority: "by-chatgpt"
-scheduled: "2026-12-09"
-dateCreated: "2026-12-09T13:56:02.899448+00:00"
-dateModified: "2026-12-09T13:56:02.899448+00:00"
-id: "ca49795c-4eea-44d3-89a9-f216ac093626"
-createdBy: "ChatGPT"
-sourceMeetingDate: "2026-12-04"
+title: Confirm December 4 absence coverage was communicated to Oleksii
+status: done
+priority: by-chatgpt
+scheduled: 2026-12-09
+dateCreated: 2026-12-09T13:56:02.899448+00:00
+dateModified: 2026-12-09T10:24:23.699-06:00
+id: ca49795c-4eea-44d3-89a9-f216ac093626
+createdBy: ChatGPT
+sourceMeetingDate: 2026-12-04
 sourceDailyNote: "[[Daily Notes/2026/12-December/2026-12-04]]"
-sourceLink: "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcnzALAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
-due: "2026-12-04"
+sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcnzALAAA%3D&exvsurl=1&viewmodel=ReadMessageItem
+due: 2026-12-04
 tags:
   - task
   - chatgpt
 contexts:
   - Leadership
+completedDate: 2026-12-09
 ---
 
 - Owner: Ritesh Kohad

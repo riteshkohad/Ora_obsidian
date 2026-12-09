@@ -1,0 +1,11 @@
+{
+  "tasknotes:convert-to-tasknote": [
+    {
+      "modifiers": [
+        "Ctrl",
+        "Mod"
+      ],
+      "key": "Enter"
+    }
+  ]
+}

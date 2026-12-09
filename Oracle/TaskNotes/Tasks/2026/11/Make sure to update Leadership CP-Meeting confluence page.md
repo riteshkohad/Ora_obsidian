@@ -1,11 +1,11 @@
 ---
 status: open
 priority: normal
-due: 2026-12-11
-scheduled: 2026-12-08
+due: 2026-12-18
+scheduled: 2026-12-15
 recurrence: DTSTART:20261117;FREQ=WEEKLY
 dateCreated: 2026-11-17T17:38:12.429-06:00
-dateModified: 2026-12-01T16:10:32.326-08:00
+dateModified: 2026-12-09T10:27:45.940-06:00
 tags:
   - task
 id: 2898d472-f48a-4d48-925c-490273e1b9be
@@ -13,6 +13,7 @@ complete_instances:
   - 2026-11-17
   - 2026-11-24
   - 2026-12-01
+  - 2026-12-08
 skipped_instances: []
 ---
 

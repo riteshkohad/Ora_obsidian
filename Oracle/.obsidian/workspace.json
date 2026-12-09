@@ -50,8 +50,7 @@
               "title": "2026-12-09"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -256,11 +255,15 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "577a841b504f3540",
+  "active": "36fc4bb07d990a68",
   "lastOpenFiles": [
+    "Daily Notes/2026/12-December/2026-12-09.md",
+    "TaskNotes/Tasks/2026/12/Please note that we start FY27 Interim Evaluations. Please review HR communication, timeline, employee actions and manager responsibilities. Please work with your teams to get it completed in time.md",
+    "TaskNotes/Tasks/2026/12/testing thus.md",
+    "TaskNotes/Tasks/2026/12/Fix above 100% coverage on Dashboard (Roma).md",
+    "TaskNotes/Tasks/2026/12/Create an Alarm or Notification if AI Coverage drops or go above 100% for both Roma and GoBig.md",
     "TaskNotes/Tasks/2026/12/What is Shift Progress Report talk to Darsh.md",
     "TaskNotes/Views/calendar-default.base",
-    "Daily Notes/2026/12-December/2026-12-09.md",
     "TaskNotes/Tasks/2026/12/Build Team roadmap for Oleksii.md",
     "TaskNotes/Tasks/2026/12/Finalize GoBig KPI formula.md",
     "TaskNotes/Tasks/2026/12/Get updates from Pratima on data collection.md",
@@ -289,11 +292,7 @@
     "TaskNotes/Tasks/2026/12/Nikhil to check on Routing AV for Tango will give visibility on how Tango routing tickets, this code is ready and sitting in the PR review.md",
     "TaskNotes/Tasks/2026/12/Nikhil to send sample tickets of missing signatures to Ritesh Ahuja.md",
     "TaskNotes/Tasks/2026/12/Sreeram to check on Prehandover cases to check if duplicate tickets could happen in Post handover as well.md",
-    "TaskNotes/Tasks/2026/12/Nikhil Create a ticket for Tango Hands off notes and assign it.md",
-    "TaskNotes/Tasks/2026/12/Make sure Nikhil will do manual check on Context awarenes of Tango and push rest of the queue thru if manual testing works.md",
-    "TaskNotes/Tasks/2026/12/Proritize Shift Report for GoBig.md",
     "Daily Notes/2026/12-December/Attachments/file-20261204091425962.png",
-    "TaskNotes/Tasks/2026/12/Shift progress Roma.md",
     "Daily Notes/2026/12-December/Attachments/file-20261203130047170.png",
     "Daily Notes/2026/12-December/Attachments",
     "Attachments/file-20261202095832338.png",
