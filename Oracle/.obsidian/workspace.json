@@ -42,12 +42,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Team/With Oleksii.md",
+                "file": "Daily Notes/2026/12-December/2026-12-09.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "With Oleksii"
+              "title": "2026-12-09"
             }
           },
           {
@@ -272,8 +272,20 @@
   },
   "active": "577a841b504f3540",
   "lastOpenFiles": [
-    "TaskNotes/Views/calendar-default.base",
+    "TaskNotes/Tasks/2026/12/Finalize GoBig KPI formula.md",
+    "TaskNotes/Tasks/2026/12/Get updates from Pratima on data collection.md",
+    "TaskNotes/Tasks/2026/12/Screen candidates for IC3.md",
     "Team/With Oleksii.md",
+    "Daily Notes/2026/12-December/2026-12-09.md",
+    "Daily Notes/2026/12-December/2026-12-08.md",
+    "Daily Notes/2026/12-December/2026-12-07.md",
+    "TaskNotes/Tasks/2026/12/Confirm December 4 absence coverage was communicated to Oleksii.md",
+    "TaskNotes/Tasks/2026/12/Audit Roma bounce loops and true AI coverage in RTS Explorer.md",
+    "TaskNotes/Tasks/2026/12/Build scalable three-to-six-month team roadmap.md",
+    "TaskNotes/Tasks/2026/12/Confirm GoBig AI coverage and AI-assisted KPI definitions.md",
+    "TaskNotes/Tasks/2026/12/Share weekly bounce-rate report with Mohamed.md",
+    "TaskNotes/Tasks/2026/12/Review GoBig ingestion and January handover plan with Darsh and Sai.md",
+    "TaskNotes/Views/calendar-default.base",
     "Team/Attachments/file-20261204211216043.png",
     "Team/Attachments/file-20261204210818000.png",
     "TaskNotes/Tasks/2026/12/Bring this to monday's scrum in Roma Repair asking them if both error signature will cover the following or not.md",
@@ -296,20 +308,9 @@
     "TaskNotes/Tasks/2026/12/Shift progress Roma.md",
     "Daily Notes/2026/12-December/2026-12-03.md",
     "TaskNotes/Tasks/2026/12/Read Leveling-Guidelines for employee IC 1 to 2 etc.md",
-    "TaskNotes/Tasks/2026/12/Read Oracle policy for team lunches.md",
-    "TaskNotes/Tasks/2026/12/Where can I get IC1 and IC2 Expectations.md",
     "Daily Notes/2026/12-December/Attachments/file-20261203130047170.png",
     "Daily Notes/2026/12-December/Attachments",
-    "Keep it Handy.md",
-    "Daily Notes/2026/12-December/2026-12-02.md",
-    "TaskNotes/Tasks/2026/12/understand end to end flow of redirecting all tickets to Tango.md",
     "Attachments/file-20261202095832338.png",
-    "TaskNotes/Tasks/2026/12/Explain Roma AI coverage drop to Oleksii.md",
-    "Daily Notes/2026/12-December/2026-12-01.md",
-    "TaskNotes/Tasks/2026/12/Who is working on what item, go over each Jira ticket and understand.md",
-    "TaskNotes/Tasks/2026/12/Identify why Error signatures came without any information, Hossam supposed to answer it.md",
-    "TaskNotes/Tasks/2026/12/Identify why Bounce Rate dashboard is not refreshing.md",
-    "TaskNotes/Tasks/2026/12/Review Nikhil's Job summary.md",
     "TaskNotes/Tasks/2026/12",
     "Daily Notes/2026/12-December",
     "Daily Notes/2026/11-November/Attachments",

@@ -10,3 +10,6 @@ tags:
 id: 92eb4595-3675-409e-ae22-d1477ac41a70
 ---
 
+<!-- chatgpt-context-2026-12-09 -->
+- Source follow-up, 2026-12-04: Routing AV was reported ready but blocked in PR review. Confirm current release state and owner; no deployment has been verified.
+- Source: [Meeting summary email](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcnzAKAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)

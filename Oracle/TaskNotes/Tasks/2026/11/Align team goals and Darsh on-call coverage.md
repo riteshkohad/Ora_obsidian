@@ -26,3 +26,7 @@ due: 2026-12-05
 - No meeting invite or message has been sent.
 - Source: [November 24 Zoom summary](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAWAwh2AAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
 - [[2026-11-24]]
+
+<!-- chatgpt-context-2026-12-09 -->
+- Source follow-up, 2026-12-04: December 4 source says Sai's squad-lead expectations were already communicated. Confirm practical leadership and coverage with Sai/Sreeram while Darsh is absent; do not repeat a completed expectation-setting action. Preserve this task's user-set dates and priority.
+- Source: [Meeting summary email](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcnzALAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)

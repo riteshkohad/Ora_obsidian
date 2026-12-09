@@ -11,3 +11,6 @@ tags:
 id: 1c8b00d2-2369-435b-a02e-4016be47c9a5
 ---
 
+<!-- chatgpt-context-2026-12-09 -->
+- Source follow-up, 2026-12-04: Ritesh Kohad owns ensuring a requirements ticket and assignee exist. The manual task delegates this to Nikhil. Include problem context, test results, analysis summary and escalation-thread link. Tara owns the PR; delivery is not verified.
+- Source: [Meeting summary email](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcnzAKAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
