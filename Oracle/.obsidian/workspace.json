@@ -64,7 +64,8 @@
               "title": "2026-12-09"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -269,8 +270,9 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "36fc4bb07d990a68",
+  "active": "a4f80a26f64ac79e",
   "lastOpenFiles": [
+    "TaskNotes/Views/calendar-default.base",
     "TaskNotes/Tasks/2026/12/Create an Alarm or Notification if AI Coverage drops or go above 100% for both Roma and GoBig.md.fetch",
     "TaskNotes/Tasks/2026/12/Build Team roadmap for Oleksii.md.fetch",
     "TaskNotes/Tasks/2026/12/Build scalable three-to-six-month team roadmap.md.fetch",
@@ -278,7 +280,6 @@
     "TaskNotes/Tasks/2026/11/Align team goals and Darsh on-call coverage.md.fetch",
     "Daily Notes/2026/12-December/2026-12-09.md",
     "Daily Notes/2026/12-December/2026-12-09.md.fetch",
-    "TaskNotes/Views/calendar-default.base",
     "Team/1 On 1s/Sree/Sreeram.md",
     "Team/1 On 1s/Sree/Sreeram.md.fetch",
     "Team/1 On 1s/Sree",
