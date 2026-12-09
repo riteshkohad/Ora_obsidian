@@ -50,7 +50,8 @@
               "title": "2026-12-09"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -255,15 +256,24 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "36fc4bb07d990a68",
+  "active": "577a841b504f3540",
   "lastOpenFiles": [
+    "Daily Notes/2026/12-December/Attachments/file-20261209104214746.png",
+    "Daily Notes/2026/12-December/Attachments/file-20261209104059533.png",
+    "Daily Notes/2026/12-December/Attachments/file-20261209104032993.png",
+    "Daily Notes/2026/12-December/Attachments/file-20261209104021105.png",
+    "Daily Notes/2026/12-December/Attachments/file-20261209103931074.png",
+    "Daily Notes/2026/12-December/Attachments/file-20261209103851465.png",
+    "Daily Notes/2026/12-December/Attachments/file-20261209103828820.png",
+    "Daily Notes/2026/12-December/Attachments/file-20261209103704565.png",
+    "Daily Notes/2026/12-December/Attachments/file-20261209103631240.png",
+    "TaskNotes/Views/calendar-default.base",
     "Daily Notes/2026/12-December/2026-12-09.md",
     "TaskNotes/Tasks/2026/12/Please note that we start FY27 Interim Evaluations. Please review HR communication, timeline, employee actions and manager responsibilities. Please work with your teams to get it completed in time.md",
     "TaskNotes/Tasks/2026/12/testing thus.md",
     "TaskNotes/Tasks/2026/12/Fix above 100% coverage on Dashboard (Roma).md",
     "TaskNotes/Tasks/2026/12/Create an Alarm or Notification if AI Coverage drops or go above 100% for both Roma and GoBig.md",
     "TaskNotes/Tasks/2026/12/What is Shift Progress Report talk to Darsh.md",
-    "TaskNotes/Views/calendar-default.base",
     "TaskNotes/Tasks/2026/12/Build Team roadmap for Oleksii.md",
     "TaskNotes/Tasks/2026/12/Finalize GoBig KPI formula.md",
     "TaskNotes/Tasks/2026/12/Get updates from Pratima on data collection.md",
@@ -281,21 +291,12 @@
     "Team/Attachments/file-20261204210818000.png",
     "TaskNotes/Tasks/2026/12/Bring this to monday's scrum in Roma Repair asking them if both error signature will cover the following or not.md",
     "TaskNotes/Tasks/2026/12/No transisition via compoent but assignee (move from component to asignee).md",
-    "Team/Attachments/file-20261204205410142.png",
     "TaskNotes/Tasks/2026/12/Add following to the backlog for Roma Repair.md",
-    "Team/Attachments/file-20261204133251528.png",
-    "Team/Attachments/file-20261204125633381.png",
-    "Team/Attachments/file-20261204125539768.png",
-    "Team/Attachments/file-20261204125121235.png",
     "Team/Attachments",
     "Daily Notes/2026/12-December/2026-12-04.md",
     "TaskNotes/Tasks/2026/12/Nikhil to check on Routing AV for Tango will give visibility on how Tango routing tickets, this code is ready and sitting in the PR review.md",
     "TaskNotes/Tasks/2026/12/Nikhil to send sample tickets of missing signatures to Ritesh Ahuja.md",
-    "TaskNotes/Tasks/2026/12/Sreeram to check on Prehandover cases to check if duplicate tickets could happen in Post handover as well.md",
-    "Daily Notes/2026/12-December/Attachments/file-20261204091425962.png",
-    "Daily Notes/2026/12-December/Attachments/file-20261203130047170.png",
     "Daily Notes/2026/12-December/Attachments",
-    "Attachments/file-20261202095832338.png",
     "TaskNotes/Tasks/2026/12",
     "Daily Notes/2026/12-December",
     "Daily Notes/2026/11-November/Attachments",
