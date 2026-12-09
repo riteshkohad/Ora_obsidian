@@ -64,8 +64,7 @@
               "title": "2026-12-09"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -270,14 +269,19 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "a4f80a26f64ac79e",
+  "active": "36fc4bb07d990a68",
   "lastOpenFiles": [
+    "TaskNotes/Tasks/2026/12/Create an Alarm or Notification if AI Coverage drops or go above 100% for both Roma and GoBig.md.fetch",
+    "TaskNotes/Tasks/2026/12/Build Team roadmap for Oleksii.md.fetch",
+    "TaskNotes/Tasks/2026/12/Build scalable three-to-six-month team roadmap.md.fetch",
+    "TaskNotes/Tasks/2026/12/Audit Roma bounce loops and true AI coverage in RTS Explorer.md.fetch",
+    "TaskNotes/Tasks/2026/11/Align team goals and Darsh on-call coverage.md.fetch",
+    "Daily Notes/2026/12-December/2026-12-09.md",
     "Daily Notes/2026/12-December/2026-12-09.md.fetch",
     "TaskNotes/Views/calendar-default.base",
     "Team/1 On 1s/Sree/Sreeram.md",
     "Team/1 On 1s/Sree/Sreeram.md.fetch",
     "Team/1 On 1s/Sree",
-    "Daily Notes/2026/12-December/2026-12-09.md",
     "TaskNotes/Tasks/2026/12/Look at FY27 Goals listed.md",
     "Daily Notes/2026/12-December/Attachments/file-20261209104214746.png",
     "Daily Notes/2026/12-December/Attachments/file-20261209104059533.png",
@@ -312,11 +316,6 @@
     "TaskNotes/Tasks/2026/12/Add following to the backlog for Roma Repair.md",
     "Team/Attachments",
     "Daily Notes/2026/12-December/2026-12-04.md",
-    "Daily Notes/2026/12-December/Attachments",
-    "TaskNotes/Tasks/2026/12",
-    "Daily Notes/2026/12-December",
-    "Daily Notes/2026/11-November/Attachments",
-    "Daily Notes/2026/11-November",
-    "Daily Notes/2026/Untitled"
+    "Daily Notes/2026/12-December/Attachments"
   ]
 }
