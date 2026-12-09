@@ -50,7 +50,8 @@
               "title": "2026-12-09"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -255,8 +256,10 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "36fc4bb07d990a68",
+  "active": "577a841b504f3540",
   "lastOpenFiles": [
+    "TaskNotes/Tasks/2026/12/What is Shift Progress Report talk to Darsh.md",
+    "TaskNotes/Views/calendar-default.base",
     "Daily Notes/2026/12-December/2026-12-09.md",
     "TaskNotes/Tasks/2026/12/Build Team roadmap for Oleksii.md",
     "TaskNotes/Tasks/2026/12/Finalize GoBig KPI formula.md",
@@ -271,7 +274,6 @@
     "TaskNotes/Tasks/2026/12/Confirm GoBig AI coverage and AI-assisted KPI definitions.md",
     "TaskNotes/Tasks/2026/12/Share weekly bounce-rate report with Mohamed.md",
     "TaskNotes/Tasks/2026/12/Review GoBig ingestion and January handover plan with Darsh and Sai.md",
-    "TaskNotes/Views/calendar-default.base",
     "Team/Attachments/file-20261204211216043.png",
     "Team/Attachments/file-20261204210818000.png",
     "TaskNotes/Tasks/2026/12/Bring this to monday's scrum in Roma Repair asking them if both error signature will cover the following or not.md",
@@ -292,7 +294,6 @@
     "TaskNotes/Tasks/2026/12/Proritize Shift Report for GoBig.md",
     "Daily Notes/2026/12-December/Attachments/file-20261204091425962.png",
     "TaskNotes/Tasks/2026/12/Shift progress Roma.md",
-    "Daily Notes/2026/12-December/2026-12-03.md",
     "Daily Notes/2026/12-December/Attachments/file-20261203130047170.png",
     "Daily Notes/2026/12-December/Attachments",
     "Attachments/file-20261202095832338.png",
