@@ -1,0 +1,3 @@
+- Code released to Production without testing (Not acceptable)
+- Talk to Sree on his priority 
+- 

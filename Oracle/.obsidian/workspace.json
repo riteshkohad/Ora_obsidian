@@ -42,12 +42,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Daily Notes/2026/12-December/2026-12-09.md",
+                "file": "Team/1 On 1s/Sree/Sreeram.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-09"
+              "title": "Sreeram"
             }
           }
         ],
@@ -258,6 +258,10 @@
   },
   "active": "577a841b504f3540",
   "lastOpenFiles": [
+    "Team/1 On 1s/Sree/Sreeram.md.fetch",
+    "Team/1 On 1s/Sree",
+    "Daily Notes/2026/12-December/2026-12-09.md",
+    "Team/1 On 1s/Sree/Sreeram.md",
     "TaskNotes/Tasks/2026/12/Look at FY27 Goals listed.md",
     "Daily Notes/2026/12-December/Attachments/file-20261209104214746.png",
     "Daily Notes/2026/12-December/Attachments/file-20261209104059533.png",
@@ -269,7 +273,6 @@
     "Daily Notes/2026/12-December/Attachments/file-20261209103704565.png",
     "Daily Notes/2026/12-December/Attachments/file-20261209103631240.png",
     "TaskNotes/Views/calendar-default.base",
-    "Daily Notes/2026/12-December/2026-12-09.md",
     "TaskNotes/Tasks/2026/12/Please note that we start FY27 Interim Evaluations. Please review HR communication, timeline, employee actions and manager responsibilities. Please work with your teams to get it completed in time.md",
     "TaskNotes/Tasks/2026/12/testing thus.md",
     "TaskNotes/Tasks/2026/12/Fix above 100% coverage on Dashboard (Roma).md",
@@ -294,15 +297,12 @@
     "TaskNotes/Tasks/2026/12/Add following to the backlog for Roma Repair.md",
     "Team/Attachments",
     "Daily Notes/2026/12-December/2026-12-04.md",
-    "TaskNotes/Tasks/2026/12/Nikhil to check on Routing AV for Tango will give visibility on how Tango routing tickets, this code is ready and sitting in the PR review.md",
-    "TaskNotes/Tasks/2026/12/Nikhil to send sample tickets of missing signatures to Ritesh Ahuja.md",
     "Daily Notes/2026/12-December/Attachments",
     "TaskNotes/Tasks/2026/12",
     "Daily Notes/2026/12-December",
     "Daily Notes/2026/11-November/Attachments",
     "Daily Notes/2026/11-November",
     "Daily Notes/2026/Untitled",
-    "Daily Notes/2026",
-    "Team/1 On 1s/Nikhil"
+    "Daily Notes/2026"
   ]
 }
