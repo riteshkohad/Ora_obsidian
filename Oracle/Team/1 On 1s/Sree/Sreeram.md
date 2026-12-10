@@ -1,3 +1,5 @@
-- Code released to Production without testing (Not acceptable)
-- Talk to Sree on his priority 
+- [ ] Code released to Production without testing (Not acceptable)
+- [ ] Talk to Sree on his priority 
+- [ ] Not seeing him in the Standup regularly 
+- [ ] No updates if he is off or not able to join or anything 
 - 

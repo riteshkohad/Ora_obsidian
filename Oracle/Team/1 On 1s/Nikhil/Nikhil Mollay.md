@@ -9,4 +9,5 @@
 - Forgot to create stories in the Kanban board
 - Didn't create a design on how infra is panned out for all Programs (Roma, GoBig, Commercial)
 - No reachability as I don't see him online 
+- Make sure to lead MDC team, although Mohamad is the manager, you suppose to lead the team.
 - 
