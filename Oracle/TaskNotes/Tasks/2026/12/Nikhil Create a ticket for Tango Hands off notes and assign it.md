@@ -1,14 +1,15 @@
 ---
 title: "Nikhil: Create a ticket for Tango Hands off notes and assign it"
-status: open
+status: done
 priority: normal
 due: 2026-12-09
 scheduled: 2026-12-04
 dateCreated: 2026-12-04T11:45:41.199-08:00
-dateModified: 2026-12-09T10:24:50.230-06:00
+dateModified: 2026-12-10T11:15:11.964-06:00
 tags:
   - task
 id: 1c8b00d2-2369-435b-a02e-4016be47c9a5
+completedDate: 2026-12-10
 ---
 
 <!-- chatgpt-context-2026-12-09 -->

@@ -1,15 +1,15 @@
 ---
-title: "Review GoBig ingestion and January handover plan with Darsh and Sai"
-status: "open"
-priority: "by-chatgpt"
-scheduled: "2026-12-09"
-dateCreated: "2026-12-09T13:56:02.899448+00:00"
-dateModified: "2026-12-09T13:56:02.899448+00:00"
-id: "fe796481-bc96-434b-862c-308f87efc1fb"
-createdBy: "ChatGPT"
-sourceMeetingDate: "2026-12-03"
+title: Review GoBig ingestion and January handover plan with Darsh and Sai
+status: open
+priority: due-today
+scheduled: 2026-12-10
+dateCreated: 2026-12-09T13:56:02.899448+00:00
+dateModified: 2026-12-10T11:19:03.252-06:00
+id: fe796481-bc96-434b-862c-308f87efc1fb
+createdBy: ChatGPT
+sourceMeetingDate: 2026-12-03
 sourceDailyNote: "[[Daily Notes/2026/12-December/2026-12-03]]"
-sourceLink: "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcnzACAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcnzACAAA%3D&exvsurl=1&viewmodel=ReadMessageItem
 tags:
   - task
   - chatgpt
