@@ -23,3 +23,8 @@ contexts:
 - Meeting date inferred from source email date; independent meeting start timezone unavailable. AI summary may contain errors.
 - Source: [Meeting summary email](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcnzACAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
 - [[Daily Notes/2026/12-December/2026-12-03]]
+
+<!-- chatgpt-context-2026-12-10 -->
+- Source follow-up, December 9: December 9 Roma sync reports onboarding/KT for Jihan's team planned next week, with Jihan the operations-improvement contact and Mohamed preparing material. Distinguish this operating-team transition from January tooling/ingestion readiness and confirm current owners/criteria. This is source-reported planning, not verified handover completion.
+- Source: [Meeting summary email](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAgpGDdAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
+- [[Daily Notes/2026/12-December/2026-12-09]]

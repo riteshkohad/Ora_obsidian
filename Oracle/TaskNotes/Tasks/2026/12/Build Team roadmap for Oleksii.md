@@ -10,3 +10,7 @@ tags:
 id: 5636c9cf-ad53-4a8f-8fa4-d7776a4fe78b
 ---
 
+<!-- chatgpt-context-2026-12-10 -->
+- Source follow-up, December 9: December 9 With Pratima: obtain Nikhil/Pratima inputs on AI-assisted runbook feedback from closed tickets, Tango tool-health observability, memory scaling and Roma/GoBig support/tool gaps. Nikhil owns backlog stories and Darsh input. Prepare for next week's managers' roadmap showcase; exact date not supplied. Preserve this task's user-set December 10 due date. The separate existing three-to-six-month roadmap task is retained; no new duplicate created.
+- Source: [Meeting summary email](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAgpGDhAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
+- [[Daily Notes/2026/12-December/2026-12-09]]

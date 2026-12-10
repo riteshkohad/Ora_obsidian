@@ -30,3 +30,8 @@ due: 2026-12-10
 <!-- chatgpt-context-2026-12-09 -->
 - Source follow-up, 2026-12-04: December 4 source says Sai's squad-lead expectations were already communicated. Confirm practical leadership and coverage with Sai/Sreeram while Darsh is absent; do not repeat a completed expectation-setting action. Preserve this task's user-set dates and priority.
 - Source: [Meeting summary email](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAcnzALAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
+
+<!-- chatgpt-context-2026-12-10 -->
+- Source follow-up, December 9: December 9 Asgard: Darsh was to meet Ritesh that day to establish December 10-11 on-call coverage and brief Sai fully before PTO. Confirm the current table and handoff; no calendar change or duplicate task is made. User-set due date remains December 10.
+- Source: [Meeting summary email](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAgpGDfAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
+- [[Daily Notes/2026/12-December/2026-12-09]]
