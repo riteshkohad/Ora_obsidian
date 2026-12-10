@@ -1,3 +1,10 @@
+## Dec 14, 2026
+- [[IC3 position is filled as per Shruthi, Do you want me to look into IC4 Req as well]]
+- 
+
+
+-----
+
 - [[What is an agreement with Mexico team]]
 - [[What is my team's responsibility from Roma side]]
 - [[Do we need to be on call for Roma]]
@@ -50,6 +57,8 @@
 - Scaling data is a big issue in GoBig
 	- road map shoud be scale for scale 
 - http://168.110.64.212:7000/
+- 
+- 
 - ![[file-20261204125121235.png]]
 - ![[file-20261204125539768.png]]
 - ![[file-20261204125633381.png]]
