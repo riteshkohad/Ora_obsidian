@@ -105,3 +105,20 @@ https://jetbrains.oraclecorp.com/
 - Power test: it is really electricity like (50%, 60% etc) how our rack is behaving. We do it
 - Pre-Hand over: We do this
 - Customer handover readiness: we do it. 
+
+
+# Manager HCM
+- Watch recording if needed at link given "https://otube.oracle.com/media/FY27+Interim+Evaluations+Manager+Training/1_kjp2v3jm"
+	- ![[file-20261209103631240.png]]
+	- ![[file-20261209103704565.png]]
+	- ![[file-20261209103828820.png]]
+	- ![[file-20261209103851465.png]]
+	- ![[file-20261209103931074.png]]
+	- Employee should complete it by Jan 13th
+	- Manager's point of view:
+	- ![[file-20261209104021105.png]]
+	- ![[file-20261209104032993.png]]
+	- ![[file-20261209104059533.png]]
+	- ![[file-20261209104214746.png]]
+	- Employees: Complete and submit their self-evaluation by January 13, 2027.
+	- Managers: Complete their write-ups, hold employee conversations, and submit the Interim Evaluations by February 11, 2027.
