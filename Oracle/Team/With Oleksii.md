@@ -1,6 +1,6 @@
 ## Dec 14, 2026
 - [[IC3 position is filled as per Shruthi, Do you want me to look into IC4 Req as well]]
-- 
+- [[Oncall Rotation over the holidays week]]
 
 
 -----
