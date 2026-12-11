@@ -31,3 +31,6 @@
 - **Handoff notes:** The OTS comment changes are complete and merged into this week’s planned release; deployment confirmation is pending.
 - **Tango stability:** Memory was increased to address processing failures, while the team continues investigating the root cause and monitoring ticket resubmissions.
 - **Next steps:** Confirm deployments, measure resubmission results, and close the highest-volume runbook gaps with clear owners and dates.
+
+
+- **GoBig AI Coverage:** Ticket Wizard recorded **27 successful actions: 21 resolutions and 6 escalations**, equal to **4.48% of 603 resolved work orders**.
