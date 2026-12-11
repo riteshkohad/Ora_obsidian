@@ -106,8 +106,7 @@
               "title": "Nikhil Mollay"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -312,12 +311,14 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "df20899d3e9d483f",
+  "active": "36fc4bb07d990a68",
   "lastOpenFiles": [
-    "TaskNotes/Tasks/2026/12/Get metrics for Oleksii.md.fetch",
-    "TaskNotes/Tasks/2026/12/Get metrics for Oleksii.md",
-    "Daily Notes/2026/12-December/2026-12-11.md.fetch",
     "Daily Notes/2026/12-December/2026-12-11.md",
+    "Daily Notes/2026/12-December/2026-12-11.md.fetch",
+    "TaskNotes/Tasks/2026/12/Add Sree & Iris's I-0n-1 Summary to the Confluence page.md",
+    "Team/1 On 1s/Sree/Sreeram.md",
+    "TaskNotes/Tasks/2026/12/Get metrics for Oleksii.md",
+    "TaskNotes/Tasks/2026/12/Get metrics for Oleksii.md.fetch",
     "Keep it Handy.md",
     "Temp.md",
     "Temp.md.fetch",
@@ -334,7 +335,6 @@
     "TaskNotes/Tasks/2026/12/Talk to Nikhil about the Executive Dashboard query fix, he can talk to Pavan for more info.md",
     "TaskNotes/Views/calendar-default.base",
     "TaskNotes/Tasks/2026/11/Talk to Sai on Alaram architecture.md.fetch",
-    "TaskNotes/Tasks/2026/12/Review Nikhil's Job summary.md.fetch",
     "Team/With Oleksii.md",
     "TaskNotes/Tasks/2026/12/Oncall Rotation over the holidays week.md",
     "Daily Notes/2026/12-December/2026-12-10.md",
@@ -345,7 +345,6 @@
     "TaskNotes/Tasks/2026/12/Make sure Nikhil will do manual check on Context awarenes of Tango and push rest of the queue thru if manual testing works.md",
     "TaskNotes/Tasks/2026/12/Talk to hesam to push to release instead.md",
     "TaskNotes/Tasks/2026/12/Push telemetry data from Bounce Rate report every 15 mins.md",
-    "Team/1 On 1s/Sree/Sreeram.md",
     "TaskNotes/Tasks/2026/12/IC3 position is filled as per Shruthi, Do you want me to look into IC4 Req as well.md",
     "TaskNotes/Tasks/2026/12/Send email asking team to schedule a lunch or dinner celebration.md",
     "TaskNotes/Tasks/2026/12/send reminder about FY27 Interim Evaluation Connect & Reflect to all direct reports.md",
@@ -358,7 +357,6 @@
     "Daily Notes/2026/12-December/Attachments/file-20261209104032993.png",
     "Daily Notes/2026/12-December/Attachments/file-20261209104021105.png",
     "Daily Notes/2026/12-December/Attachments/file-20261209103931074.png",
-    "Daily Notes/2026/12-December/Attachments/file-20261209103851465.png",
-    "TaskNotes/Tasks/2026/12/Please note that we start FY27 Interim Evaluations. Please review HR communication, timeline, employee actions and manager responsibilities. Please work with your teams to get it completed in time.md"
+    "Daily Notes/2026/12-December/Attachments/file-20261209103851465.png"
   ]
 }
