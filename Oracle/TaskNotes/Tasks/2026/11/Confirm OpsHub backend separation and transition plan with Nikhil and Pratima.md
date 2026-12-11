@@ -43,3 +43,8 @@ sourceDailyNote: "[[2026-11-19]]"
 - Source follow-up, December 9: December 9 Asgard: Himanshu owns sending the high-level environment-segregation architecture; Darsh owns sharing related design/metric details. Review these as inputs to the existing architecture/transition discussion. Neither source delivery nor architecture approval is verified.
 - Source: [Meeting summary email](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAgpGDfAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
 - [[Daily Notes/2026/12-December/2026-12-09]]
+
+<!-- chatgpt-context-2026-12-11 -->
+- Source follow-up, December10: December 10 migration follow-up involves Nikhil because of existing system knowledge, with Sai operational coverage and Himanshu/Darsh handoff. The summary conflicts on Nikhil's primary-versus-backup role; confirm scope explicitly. Darsh owns repository-sync guidance; code/infra display fixes and UI approval remain source-reported dependencies, not verified release readiness.
+- Source: [Meeting summary email](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAgpGDnAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
+- [[Daily Notes/2026/12-December/2026-12-10]]

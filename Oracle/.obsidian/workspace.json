@@ -300,6 +300,11 @@
   },
   "active": "ae211e78a0af0f62",
   "lastOpenFiles": [
+    "TaskNotes/Tasks/2026/12/What is Shift Progress Report talk to Darsh.md.fetch",
+    "TaskNotes/Tasks/2026/12/Build Team roadmap for Oleksii.md.fetch",
+    "Daily Notes/2026/12-December/2026-12-10.md.fetch",
+    "TaskNotes/Tasks/2026/12/Talk to Nikhil about the Executive Dashboard query fix, he can talk to Pavan for more info.md.fetch",
+    "TaskNotes/Tasks/2026/12/Add Roma retry-cap and manual-handoff coverage breakdown.md",
     "Daily Notes/2026/12-December/2026-12-11.md.fetch",
     "TaskNotes/Tasks/2026/12/Talk to Nikhil about the Executive Dashboard query fix, he can talk to Pavan for more info.md",
     "TaskNotes/Views/calendar-default.base",
@@ -308,15 +313,12 @@
     "TaskNotes/Tasks/2026/12/Review Nikhil's Job summary.md.fetch",
     "TaskNotes/Tasks/2026/12/IC3 position is filled as per Shruthi, Do you want me to look into IC4 Req as well.md.fetch",
     "TaskNotes/Tasks/2026/12/Create an Alarm or Notification if AI Coverage drops or go above 100% for both Roma and GoBig.md.fetch",
-    "TaskNotes/Tasks/2026/12/Build Team roadmap for Oleksii.md.fetch",
     "TaskNotes/Tasks/2026/11/Align team goals and Darsh on-call coverage.md.fetch",
     "Team/With Oleksii.md",
     "TaskNotes/Tasks/2026/12/Oncall Rotation over the holidays week.md",
-    "Team/With Oleksii.md.fetch",
     "Daily Notes/2026/12-December/2026-12-10.md",
     "TaskNotes/Tasks/2026/12/fill in this page (defination needed for hajar's ne page 📅!file-20261210131417920.png-2.md",
     "TaskNotes/Tasks/2026/12/fill in this page (defination needed for hajar's ne page 📅!file-20261210131417920.png.md",
-    "Daily Notes/2026/12-December/2026-12-10.md.fetch",
     "Daily Notes/2026/12-December/Attachments/file-20261210131417920.png",
     "TaskNotes/Tasks/2026/12/Nikhil to check on Routing AV for Tango will give visibility on how Tango routing tickets, this code is ready and sitting in the PR review.md 2.md",
     "TaskNotes/Tasks/2026/12/Make sure Nikhil will do manual check on Context awarenes of Tango and push rest of the queue thru if manual testing works.md",
@@ -343,7 +345,6 @@
     "TaskNotes/Tasks/2026/12/Please note that we start FY27 Interim Evaluations. Please review HR communication, timeline, employee actions and manager responsibilities. Please work with your teams to get it completed in time.md",
     "TaskNotes/Tasks/2026/12/testing thus.md",
     "TaskNotes/Tasks/2026/12/Fix above 100% coverage on Dashboard (Roma).md",
-    "TaskNotes/Tasks/2026/12/Create an Alarm or Notification if AI Coverage drops or go above 100% for both Roma and GoBig.md",
-    "TaskNotes/Tasks/2026/12/What is Shift Progress Report talk to Darsh.md"
+    "TaskNotes/Tasks/2026/12/Create an Alarm or Notification if AI Coverage drops or go above 100% for both Roma and GoBig.md"
   ]
 }
