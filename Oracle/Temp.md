@@ -34,3 +34,9 @@
 
 
 - **GoBig AI Coverage:** Ticket Wizard recorded **27 successful actions: 21 resolutions and 6 escalations**, equal to **4.48% of 603 resolved work orders**.
+
+Next steps
+- Confirm deployment and validate human-label removal and OTS handoff comments.
+- Track how many resubmitted tickets complete successfully or return to operators.
+- Prioritize missing and restrictive runbooks by ticket volume, with clear owners and completion dates.
+- Reconcile coverage and bounce-rate calculations before reporting the impact of these changes.
