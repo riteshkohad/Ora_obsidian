@@ -1,0 +1,35 @@
+---
+status: open
+priority: high
+due: 2026-12-11
+scheduled: 2026-12-11
+dateCreated: 2026-12-11T12:34:08.408-06:00
+dateModified: 2026-12-11T12:36:04.052-06:00
+tags:
+  - task
+id: a6fd630c-7c7d-4545-800a-4c640e184709
+recurrence: DTSTART:20261211;FREQ=WEEKLY;INTERVAL=1;BYDAY=FR
+reminders:
+  - id: rem_1797014151179
+    type: relative
+    relatedTo: due
+    offset: -P1D
+    description: 1 day before
+---
+
+Starting next week, I want to you start reporting on the following metrics regarding GoBig US and MADC operations.
+
+1. How many tickets/items were worked by engineer?
+2. TWZ adoption. 
+  3. Who is using and who is not using TWZ
+  4. How many issues are resolved via TWZ?
+  5. How many TWZ runbooks were created for TWZ?
+  6. How many tickets were resolved without TWZ?
+7. What tools / improvements your devs have done to stabilize Software?
+
+
+With this:
+Also Get
+1. Roma Repair: Get it from Nikhil (including Callouts)
+2. GoBig Delivery: From Iris (including Callouts)
+3. GoBig Repair: From Iris (including Calluts)
