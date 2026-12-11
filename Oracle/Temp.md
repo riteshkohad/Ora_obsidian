@@ -10,4 +10,14 @@
 - Sudha's CP report Repair number
 	- Sudha is pulling saperate CP report 
 	- From monday we need to be sent
+- GEt the delta ticet to Hesssam 
+- callout
+	- fix for the last week's been deployed
+	- this week human label remoal going in
+	- They are deploying today (Expected today)
+	- TEamp solution (manually hydration), we are wating to get system updates
+	- Callout bounce rate
+		- missing runbook
+		- or restrive numbooks 
+	- [[Get Dashboard updated for Roma Repair and give updated numbs to Oleksii]]
 	- 
