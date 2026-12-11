@@ -1,10 +1,10 @@
 ---
 title: Review GoBig ingestion and January handover plan with Darsh and Sai
-status: open
+status: done
 priority: due-today
 scheduled: 2026-12-10
 dateCreated: 2026-12-09T13:56:02.899448+00:00
-dateModified: 2026-12-10T11:19:03.252-06:00
+dateModified: 2026-12-10T17:58:44.071-06:00
 id: fe796481-bc96-434b-862c-308f87efc1fb
 createdBy: ChatGPT
 sourceMeetingDate: 2026-12-03
@@ -15,6 +15,7 @@ tags:
   - chatgpt
 contexts:
   - GoBig
+completedDate: 2026-12-10
 ---
 
 - Owner: Ritesh Kohad

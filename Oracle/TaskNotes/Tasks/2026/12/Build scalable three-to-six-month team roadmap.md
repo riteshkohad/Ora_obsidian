@@ -1,10 +1,10 @@
 ---
 title: Build scalable three-to-six-month team roadmap
-status: open
+status: done
 priority: normal
 scheduled: 2026-12-09
 dateCreated: 2026-12-09T13:56:02.899448+00:00
-dateModified: 2026-12-09T17:25:17.807-06:00
+dateModified: 2026-12-10T17:57:23.465-06:00
 id: 83425386-f5d6-4e3d-a321-1b88af2f44a2
 createdBy: ChatGPT
 sourceMeetingDate: 2026-12-04
@@ -16,6 +16,7 @@ tags:
 contexts:
   - Leadership
 due: 2026-12-10
+completedDate: 2026-12-10
 ---
 
 - Owner: Ritesh Kohad

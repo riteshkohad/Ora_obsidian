@@ -1,10 +1,10 @@
 ---
 title: Align team goals and Darsh on-call coverage
-status: open
+status: done
 priority: normal
 scheduled: 2026-12-09
 dateCreated: 2026-11-25T15:07:27.105699+00:00
-dateModified: 2026-12-09T17:24:32.085-06:00
+dateModified: 2026-12-10T17:57:17.293-06:00
 id: 87ede498-9aad-415f-9b23-3071daae5c74
 createdBy: ChatGPT
 sourceMeetingDate: 2026-11-24
@@ -16,6 +16,7 @@ tags:
 contexts:
   - GoBig
 due: 2026-12-10
+completedDate: 2026-12-10
 ---
 
 - Owner: Ritesh Kohad

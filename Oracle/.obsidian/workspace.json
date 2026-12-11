@@ -285,6 +285,12 @@
   },
   "active": "36fc4bb07d990a68",
   "lastOpenFiles": [
+    "TaskNotes/Tasks/2026/11/Talk to Sai on Alaram architecture.md.fetch",
+    "TaskNotes/Tasks/2026/12/Review Nikhil's Job summary.md.fetch",
+    "TaskNotes/Tasks/2026/12/IC3 position is filled as per Shruthi, Do you want me to look into IC4 Req as well.md.fetch",
+    "TaskNotes/Tasks/2026/12/Create an Alarm or Notification if AI Coverage drops or go above 100% for both Roma and GoBig.md.fetch",
+    "TaskNotes/Tasks/2026/12/Build Team roadmap for Oleksii.md.fetch",
+    "TaskNotes/Tasks/2026/11/Align team goals and Darsh on-call coverage.md.fetch",
     "Team/With Oleksii.md",
     "TaskNotes/Tasks/2026/12/Oncall Rotation over the holidays week.md",
     "Team/With Oleksii.md.fetch",
@@ -296,17 +302,12 @@
     "Daily Notes/2026/12-December/Attachments/file-20261210131417920.png",
     "TaskNotes/Tasks/2026/12/Review GoBig ingestion and January handover plan with Darsh and Sai.md.fetch",
     "TaskNotes/Tasks/2026/12/What is Shift Progress Report talk to Darsh.md.fetch",
-    "TaskNotes/Tasks/2026/12/Look at FY27 Goals listed.md.fetch",
-    "TaskNotes/Tasks/2026/12/Get updates from Pratima on data collection.md.fetch",
     "TaskNotes/Tasks/2026/12/Nikhil to check on Routing AV for Tango will give visibility on how Tango routing tickets, this code is ready and sitting in the PR review.md 2.md",
     "TaskNotes/Tasks/2026/12/Make sure Nikhil will do manual check on Context awarenes of Tango and push rest of the queue thru if manual testing works.md",
-    "TaskNotes/Tasks/2026/12/Push telemetry data from Bounce Rate report every 15 mins.md.fetch",
     "TaskNotes/Tasks/2026/12/Talk to hesam to push to release instead.md",
     "TaskNotes/Tasks/2026/12/Push telemetry data from Bounce Rate report every 15 mins.md",
     "Team/1 On 1s/Sree/Sreeram.md",
-    "Team/1 On 1s/Sree/Sreeram.md.fetch",
     "Team/1 On 1s/Nikhil/Nikhil Mollay.md",
-    "Team/1 On 1s/Nikhil/Nikhil Mollay.md.fetch",
     "TaskNotes/Tasks/2026/12/IC3 position is filled as per Shruthi, Do you want me to look into IC4 Req as well.md",
     "TaskNotes/Tasks/2026/12/Send email asking team to schedule a lunch or dinner celebration.md",
     "TaskNotes/Tasks/2026/12/send reminder about FY27 Interim Evaluation Connect & Reflect to all direct reports.md",
@@ -329,7 +330,6 @@
     "TaskNotes/Tasks/2026/12/Create an Alarm or Notification if AI Coverage drops or go above 100% for both Roma and GoBig.md",
     "TaskNotes/Tasks/2026/12/What is Shift Progress Report talk to Darsh.md",
     "TaskNotes/Tasks/2026/12/Build Team roadmap for Oleksii.md",
-    "TaskNotes/Tasks/2026/12/Finalize GoBig KPI formula.md",
-    "TaskNotes/Tasks/2026/12/Get updates from Pratima on data collection.md"
+    "TaskNotes/Tasks/2026/12/Finalize GoBig KPI formula.md"
   ]
 }
