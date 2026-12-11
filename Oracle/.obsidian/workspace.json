@@ -84,12 +84,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Daily Notes/2026/12-December/2026-12-11.md",
+                "file": "Team/1 On 1s/Nikhil/Nikhil Mollay.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-11"
+              "title": "Nikhil Mollay"
             }
           }
         ],
@@ -300,6 +300,8 @@
   },
   "active": "ae211e78a0af0f62",
   "lastOpenFiles": [
+    "Team/1 On 1s/Nikhil/Nikhil Mollay.md.fetch",
+    "Daily Notes/2026/12-December/2026-12-11.md",
     "TaskNotes/Tasks/2026/12/What is Shift Progress Report talk to Darsh.md.fetch",
     "TaskNotes/Tasks/2026/12/Build Team roadmap for Oleksii.md.fetch",
     "Daily Notes/2026/12-December/2026-12-10.md.fetch",
@@ -308,12 +310,10 @@
     "Daily Notes/2026/12-December/2026-12-11.md.fetch",
     "TaskNotes/Tasks/2026/12/Talk to Nikhil about the Executive Dashboard query fix, he can talk to Pavan for more info.md",
     "TaskNotes/Views/calendar-default.base",
-    "Daily Notes/2026/12-December/2026-12-11.md",
     "TaskNotes/Tasks/2026/11/Talk to Sai on Alaram architecture.md.fetch",
     "TaskNotes/Tasks/2026/12/Review Nikhil's Job summary.md.fetch",
     "TaskNotes/Tasks/2026/12/IC3 position is filled as per Shruthi, Do you want me to look into IC4 Req as well.md.fetch",
     "TaskNotes/Tasks/2026/12/Create an Alarm or Notification if AI Coverage drops or go above 100% for both Roma and GoBig.md.fetch",
-    "TaskNotes/Tasks/2026/11/Align team goals and Darsh on-call coverage.md.fetch",
     "Team/With Oleksii.md",
     "TaskNotes/Tasks/2026/12/Oncall Rotation over the holidays week.md",
     "Daily Notes/2026/12-December/2026-12-10.md",
