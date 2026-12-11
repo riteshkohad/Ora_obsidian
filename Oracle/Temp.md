@@ -22,3 +22,12 @@
 	- [[Get Dashboard updated for Roma Repair and give updated numbs to Oleksii]]
 - ![[file-20261211161009427.png]]
 - ![[file-20261211170728663.png]]
+
+
+
+- **Human-label removal:** The fix is complete and merged, with deployment expected today; confirmation is pending.
+- **Temporary ticket recovery:** The team started manually resubmitting affected tickets to Tango today in smaller batches while permanent fixes are completed.
+- **Runbook gaps and restrictions:** Missing runbooks and restrictive rules remain key causes of ticket bounces, and the team is updating the affected runbooks.
+- **Handoff notes:** The OTS comment changes are complete and merged into this week’s planned release; deployment confirmation is pending.
+- **Tango stability:** Memory was increased to address processing failures, while the team continues investigating the root cause and monitoring ticket resubmissions.
+- **Next steps:** Confirm deployments, measure resubmission results, and close the highest-volume runbook gaps with clear owners and dates.
