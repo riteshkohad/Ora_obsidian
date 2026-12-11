@@ -20,4 +20,4 @@
 		- missing runbook
 		- or restrive numbooks 
 	- [[Get Dashboard updated for Roma Repair and give updated numbs to Oleksii]]
-	- 
+- ![[file-20261211161009427.png]]
