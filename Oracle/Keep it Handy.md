@@ -122,3 +122,4 @@ https://jetbrains.oraclecorp.com/
 	- ![[file-20261209104214746.png]]
 	- Employees: Complete and submit their self-evaluation by January 13, 2027.
 	- Managers: Complete their write-ups, hold employee conversations, and submit the Interim Evaluations by February 11, 2027.
+- 

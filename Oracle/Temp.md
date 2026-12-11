@@ -1,0 +1,13 @@
+- ![[file-20261211113741523.png]]
+- On Dec 9, around 3,500 tickets were generated in ABL21.4 because of an incorrect TX power threshold. The issue was fixed, and the team resolved all affected tickets.
+
+- A separate OTS automation issue reopened around 1,100 tickets after successful validation and closure. The OTS rule was disabled, and the reopened tickets were closed.
+- Why this missed from my radar 
+	- these were operations team
+	- Automation team worked on this
+	- For GoBig we need to be aware of this
+- ![[file-20261211114402117.png]]
+- Sudha's CP report Repair number
+	- Sudha is pulling saperate CP report 
+	- From monday we need to be sent
+	- 
