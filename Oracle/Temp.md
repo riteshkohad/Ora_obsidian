@@ -45,3 +45,19 @@ Next steps
 - Track how many resubmitted tickets complete successfully or return to operators.
 - Prioritize missing and restrictive runbooks by ticket volume, with clear owners and completion dates.
 - Reconcile coverage and bounce-rate calculations before reporting the impact of these changes.
+
+
+## What are we doing 
+
+### Roma Repair
+- Enhanceing Runbooks
+- Enhancing OPS Hub dashboard
+
+### GoBig
+- OPS Hub Dashboard Readiness 
+- Shift PRogres report 
+- Bounce Rate Report
+- Ticket Wizards improvements [ https://jira.oci.oraclecorp.com/browse/AI2CO-1072 ]
+- Runbook enhacments 
+- KPI Report ehancements (Dependency on Otter and Tango)
+
