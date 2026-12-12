@@ -10,3 +10,7 @@ tags:
 id: 8e148981-1cf2-4cdc-b17d-9cf566647346
 ---
 
+<!-- chatgpt-context-2026-12-12 -->
+- Source follow-up, December11: December11 Asgard: track dashboard-settings/attestation work with Sreeram, Ticket Wizard LLD and runbook usage/health work with Himanshu, and feedback-notification/handoff work with Darsh/Sai. Roma sync asks Ritesh to follow up with Mohamed's four-person GoBig operations group on metrics. Validate claimed improvements and actual rollout evidence; the reported25percent HTTP failure view lacks a confirmed population/window.
+- Source: [Meeting summary email](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAgpGDwAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
+- [[Daily Notes/2026/12-December/2026-12-11]]

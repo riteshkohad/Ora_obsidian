@@ -33,3 +33,8 @@ Also Get
 1. Roma Repair: Get it from Nikhil (including Callouts)
 2. GoBig Delivery: From Iris (including Callouts)
 3. GoBig Repair: From Iris (including Calluts)
+
+<!-- chatgpt-context-2026-12-12 -->
+- Source follow-up, December11: December11 sources request measurable coverage/runbook improvement and GoBig operational follow-up. Preserve this recurring Friday task, reminders and high priority exactly. Validate populations/time windows and callouts; context-routing deployment is source-reported while pending-human-action/assignee releases remain unconfirmed. Manual task already names Nikhil for Roma and Iris for GoBig delivery/repair.
+- Source: [Meeting summary email](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAgpGDtAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
+- [[Daily Notes/2026/12-December/2026-12-11]]

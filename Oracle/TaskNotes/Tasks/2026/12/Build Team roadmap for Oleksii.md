@@ -19,3 +19,8 @@ id: 5636c9cf-ad53-4a8f-8fa4-d7776a4fe78b
 - Source follow-up, December10: December 10 Roma sync explicitly asks Ritesh to share the Roma roadmap draft with Mohamed by Friday, December 11. Obtain tool/agent enhancement input and distinguish the separate RNC/manufacturing roadmap request. Preserve the user's December 10 due date and December 11 scheduled review. The separate automated roadmap task is now done and stays done.
 - Source: [Meeting summary email](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAgpGDjAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
 - [[Daily Notes/2026/12-December/2026-12-10]]
+
+<!-- chatgpt-context-2026-12-12 -->
+- Source follow-up, December11: December11 Hindi summary: add AI2Ops readiness with Grafana/shareable URLs, define a runbook-feedback feature, and agree a delivery-data publish/consume contract with its owner. Darsh provides prioritized estimates/clarifies SU research scope, Pratima reviews Roma estimates, and Sreeram can contribute tool knowledge. Present the roadmap to Oleksii. These are future work items; no Jira/Confluence publish or external data sharing occurs here.
+- Source: [Meeting summary email](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAgpGDzAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
+- [[Daily Notes/2026/12-December/2026-12-11]]

@@ -22,3 +22,8 @@ contexts:
 - Meeting date inferred from source email date in America/Chicago; independent meeting start timezone unavailable. AI-summary claims need validation.
 - Source: [Meeting summary email](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAgpGDjAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
 - [[Daily Notes/2026/12-December/2026-12-10]]
+
+<!-- chatgpt-context-2026-12-12 -->
+- Source follow-up, December11: December11 Telos calls for cycle-start-window reporting, while the later Nikhil discussion identifies a cross-window intake/AI-work case that may disappear from both periods. Nikhil must confirm the exact example with Pratima/Oleksii. Separate cycle-start cohort, lifetime ticket coverage and actual in-window AI work; do not silently pick one formula. Include uncovered-reason and retry/manual-handoff breakdowns with explicit populations.
+- Source: [Meeting summary email](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAgpGDvAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
+- [[Daily Notes/2026/12-December/2026-12-11]]
