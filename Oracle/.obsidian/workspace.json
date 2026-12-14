@@ -78,7 +78,8 @@
               "title": "2026-12-14"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -283,13 +284,14 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "36fc4bb07d990a68",
+  "active": "fc81a58bb3785508",
   "lastOpenFiles": [
+    "TaskNotes/Tasks/2026/12/How many tickets were impacted by PNX Tango platform downage, increase RAM.md",
+    "Daily Notes/2026/12-December/2026-12-14.md.fetch",
+    "TaskNotes/Views/calendar-default.base",
     "Daily Notes/2026/12-December/2026-12-14.md",
     "TaskNotes/Tasks/2026/12/Double check ont his.md",
-    "TaskNotes/Views/calendar-default.base",
     "TaskNotes/Tasks/2026/12/Finalize GoBig KPI formula.md.fetch",
-    "Daily Notes/2026/12-December/2026-12-14.md.fetch",
     "Team/1 On 1s/Nikhil/Nikhil Mollay.md",
     "TaskNotes/Tasks/2026/12/Oleksii  Need write up why AI coverage is not 100%.md",
     "TaskNotes/Tasks/2026/12/Oleksii Need write up on why bounce rate is higher.md",
