@@ -1,7 +1,10 @@
 ## Dec 14, 2026
+
+- [[Will there be any activities holiday time]]
 - [[IC3 position is filled as per Shruthi, Do you want me to look into IC4 Req as well]]
 - [[Oncall Rotation over the holidays week]]
 - [[The Comp off time needs to be approved before one can take]]
+- [[Roadmap created using PPT, will it work]]
 
 
 -----

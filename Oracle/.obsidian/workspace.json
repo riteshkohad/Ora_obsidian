@@ -78,7 +78,8 @@
               "title": "2026-12-14"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -283,8 +284,12 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "36fc4bb07d990a68",
+  "active": "fc507f5f409d93f2",
   "lastOpenFiles": [
+    "Team/With Oleksii.md.fetch",
+    "TaskNotes/Tasks/2026/12/Roadmap created using PPT, will it work.md",
+    "TaskNotes/Tasks/2026/12/Will there be any activities holiday time.md",
+    "TaskNotes/Views/calendar-default.base",
     "TaskNotes/Tasks/2026/12/Double check ont his.md.fetch",
     "Daily Notes/2026/12-December/2026-12-14.md",
     "Daily Notes/2026/12-December/2026-12-14.md.fetch",
@@ -296,7 +301,6 @@
     "TaskNotes/Tasks/2026/12/update bounce rate report add Indicators to each line item just like bounce rate.md.fetch",
     "TaskNotes/Tasks/2026/12/Temetetri data, talk to Mohamad.md",
     "TaskNotes/Tasks/2026/12/How many tickets were impacted by PNX Tango platform downage, increase RAM.md",
-    "TaskNotes/Views/calendar-default.base",
     "TaskNotes/Tasks/2026/12/Double check ont his.md",
     "TaskNotes/Tasks/2026/12/Finalize GoBig KPI formula.md.fetch",
     "Team/1 On 1s/Nikhil/Nikhil Mollay.md",
@@ -304,14 +308,12 @@
     "TaskNotes/Tasks/2026/12/Oleksii Need write up on why bounce rate is higher.md",
     "Daily Notes/2026/12-December/Attachments/file-20261214095818171.png",
     "TaskNotes/Tasks/2026/12/update bounce rate report add Indicators to each line item just like bounce rate.md",
-    "Team/With Oleksii.md.fetch",
     "Team/With Oleksii.md",
     "TaskNotes/Tasks/2026/12/The Comp off time needs to be approved before one can take.md",
     "TaskNotes/Tasks/2026/12/Look at FY27 Goals listed.md.fetch",
     "TaskNotes/Tasks/2026/12/Shift progress Roma.md.fetch",
     "TaskNotes/Tasks/2026/12/What is Shift Progress Report talk to Darsh.md.fetch",
     "TaskNotes/Tasks/2026/12/Make sure Nikhil will do manual check on Context awarenes of Tango and push rest of the queue thru if manual testing works.md",
-    "Team/1 On 1s/Nikhil/Nikhil Mollay.md.fetch",
     "Temp.md",
     "TaskNotes/Tasks/2026/12/Verify holiday compensation and time-off guidance for Iris.md",
     "TaskNotes/Tasks/2026/12/Review approved ZTNA migration guidance and onboarding.md",
@@ -322,8 +324,6 @@
     "Attachments/file-20261211161009427.png",
     "TaskNotes/Tasks/2026/12/Add Nikhil, Shree, & Iris's I-0n-1 Summary to the Confluence page.md",
     "Daily Notes/2026/12-December/2026-12-11.md",
-    "Team/1 On 1s/Sree/Sreeram.md",
-    "TaskNotes/Tasks/2026/12/Get metrics for Oleksii.md",
     "Attachments/file-20261211114402117.png",
     "Attachments/file-20261211113741523.png",
     "Daily Notes/2026/12-December/Attachments/file-20261210131417920.png",
