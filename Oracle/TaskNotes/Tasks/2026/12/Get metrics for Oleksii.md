@@ -38,3 +38,8 @@ Also Get
 - Source follow-up, December11: December11 sources request measurable coverage/runbook improvement and GoBig operational follow-up. Preserve this recurring Friday task, reminders and high priority exactly. Validate populations/time windows and callouts; context-routing deployment is source-reported while pending-human-action/assignee releases remain unconfirmed. Manual task already names Nikhil for Roma and Iris for GoBig delivery/repair.
 - Source: [Meeting summary email](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAgpGDtAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
 - [[Daily Notes/2026/12-December/2026-12-11]]
+
+<!-- chatgpt-context-2026-12-15 -->
+- Source follow-up, December14: December14 Roma/GoBig meetings request engineer-level items worked, Ticket Wizard adoption/resolution/runbook counts and explanation of gaps. Reconcile reporting cohort, snapshot time and Tango versus Ticket Wizard coverage. Preserve this recurring Friday task's existing dates, recurrence, reminders and high priority. No report is sent by this workflow.
+- Source: [Meeting summary email](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAjaJtFAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
+- [[Daily Notes/2026/12-December/2026-12-14]]

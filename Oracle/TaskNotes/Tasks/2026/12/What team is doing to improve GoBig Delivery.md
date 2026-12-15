@@ -14,3 +14,8 @@ id: 8e148981-1cf2-4cdc-b17d-9cf566647346
 - Source follow-up, December11: December11 Asgard: track dashboard-settings/attestation work with Sreeram, Ticket Wizard LLD and runbook usage/health work with Himanshu, and feedback-notification/handoff work with Darsh/Sai. Roma sync asks Ritesh to follow up with Mohamed's four-person GoBig operations group on metrics. Validate claimed improvements and actual rollout evidence; the reported25percent HTTP failure view lacks a confirmed population/window.
 - Source: [Meeting summary email](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAgpGDwAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
 - [[Daily Notes/2026/12-December/2026-12-11]]
+
+<!-- chatgpt-context-2026-12-15 -->
+- Source follow-up, December14: Explicit December14 Ritesh actions: send Sai the existing backlog link and connect with him to prioritize the next work/reporting improvements. Sai owns identifying why Ticket Wizard is underused and prioritizing pain points; Iris owns created/altered/resolved metrics and runbook documentation. Source usage counts conflict, so do not assert an adoption percentage without data.
+- Source: [Meeting summary email](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAjaJtHAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
+- [[Daily Notes/2026/12-December/2026-12-14]]
