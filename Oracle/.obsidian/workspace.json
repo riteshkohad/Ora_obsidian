@@ -50,7 +50,8 @@
               "title": "2026-12-15"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -255,25 +256,25 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "36fc4bb07d990a68",
+  "active": "fc507f5f409d93f2",
   "lastOpenFiles": [
+    "Daily Notes/2026/12-December/2026-12-15.md.fetch",
+    "TaskNotes/Tasks/2026/12/Jihane Bettahi reached out offering resources for Automation.md",
+    "TaskNotes/Views/calendar-default.base",
     "TaskNotes/Tasks/2026/12/IC3 position is filled as per Shruthi, Do you want me to look into IC4 Req as well.md.fetch",
     "TaskNotes/Tasks/2026/12/Temetetri data, talk to Mohamad.md.fetch",
     "TaskNotes/Tasks/2026/12/Tango Coverage and TWZ coverage.md.fetch",
     "TaskNotes/Tasks/2026/11/Talk to Sai on Alaram architecture.md.fetch",
     "TaskNotes/Tasks/2026/12/Look at FY27 Goals listed.md.fetch",
     "Daily Notes/2026/12-December/2026-12-15.md",
-    "Daily Notes/2026/12-December/2026-12-15.md.fetch",
     "TaskNotes/Tasks/2026/12/Setup meeting with Julian and Mercilano.md",
     "Team/With Oleksii.md",
     "TaskNotes/Tasks/2026/12/Will there be any activities holiday time.md.fetch",
     "Daily Notes/2026/12-December/2026-12-14.md.fetch",
     "TaskNotes/Tasks/2026/12/Get Dashboard updated for Roma Repair and give updated numbs to Oleksii.md.fetch",
     "TaskNotes/Tasks/2026/12/Clarify pending-human-action remediation and silent-handoff release scope.md",
-    "Team/With Oleksii.md.fetch",
     "TaskNotes/Tasks/2026/12/Roadmap created using PPT, will it work.md",
     "TaskNotes/Tasks/2026/12/Will there be any activities holiday time.md",
-    "TaskNotes/Views/calendar-default.base",
     "Daily Notes/2026/12-December/2026-12-14.md",
     "TaskNotes/Tasks/2026/12/Change Roadmap Template.md",
     "TaskNotes/Tasks/2026/12/add Telemetry data stry in httpsjira.oci.oraclecorp.combrowseAI2CO-2275.md",
@@ -293,7 +294,6 @@
     "TaskNotes/Tasks/2026/12/Verify holiday compensation and time-off guidance for Iris.md",
     "TaskNotes/Tasks/2026/12/Review approved ZTNA migration guidance and onboarding.md",
     "TaskNotes/Tasks/2026/12/Pull CP Data and add it in the Executive Dashboard Report, ask Nikhil to get it.md",
-    "TaskNotes/Tasks/2026/12/What team is doing to improve GoBig Delivery.md",
     "Attachments/file-20261211170728663.png",
     "Attachments/file-20261211161009427.png",
     "Attachments/file-20261211114402117.png",
