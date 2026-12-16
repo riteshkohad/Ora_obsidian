@@ -19,3 +19,8 @@ id: 46b2688a-99d5-4588-8ee7-bd6e528e16d9
 - Source follow-up, December14: December14 Hajar was to update executive Roma repair figures with Pratima-provided1,534resolved/1,588created and cross-check the bounce report. Confirm window, queue scope and freshness; Hajar also owns stale-queue follow-up with Nikhil and missing-data callouts. These source figures are not independently verified current values.
 - Source: [Meeting summary email](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAjaJtIAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
 - [[Daily Notes/2026/12-December/2026-12-14]]
+
+<!-- chatgpt-context-2026-12-16 -->
+- Source follow-up: December 15 Telos calls for repair-specific and shift reporting with backlog composition, replacing old delivery weekly reports, plus 15-minute KPI telemetry. The team owns deprecation and new-report backlog. Confirm current dashboard scope; preserve completed initial report and indicator tasks. Visible table percentages and deltas still require validated populations.
+- Source: [Meeting summary email](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAjaJtJAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
+- [[Daily Notes/2026/12-December/2026-12-15]]

@@ -27,3 +27,8 @@ contexts:
 - Source follow-up, December11: December11 Telos calls for cycle-start-window reporting, while the later Nikhil discussion identifies a cross-window intake/AI-work case that may disappear from both periods. Nikhil must confirm the exact example with Pratima/Oleksii. Separate cycle-start cohort, lifetime ticket coverage and actual in-window AI work; do not silently pick one formula. Include uncovered-reason and retry/manual-handoff breakdowns with explicit populations.
 - Source: [Meeting summary email](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAgpGDvAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
 - [[Daily Notes/2026/12-December/2026-12-11]]
+
+<!-- chatgpt-context-2026-12-16 -->
+- Source follow-up: December 15 Telos: 77 of 85 investigated uncovered cycles reportedly carried older pending-human-action labels. Keep this sample separate from total coverage. Saif owns replacing the older label and monitoring the Tango label; Ahmed owns labeled manual rehydration after automation works. Track affected tickets/cycles, retry caps and before/after evidence. The routing bot was updated but pickup was not yet observed in the source. The user-completed clarification task stays done.
+- Source: [Meeting summary email](https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAjaJtJAAA%3D&exvsurl=1&viewmodel=ReadMessageItem)
+- [[Daily Notes/2026/12-December/2026-12-15]]
