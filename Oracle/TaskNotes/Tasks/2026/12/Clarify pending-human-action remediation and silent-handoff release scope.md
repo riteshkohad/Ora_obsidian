@@ -1,18 +1,19 @@
 ---
-title: "Clarify pending-human-action remediation and silent-handoff release scope"
-status: "open"
-priority: "by-chatgpt"
-scheduled: "2026-12-15"
-dateCreated: "2026-12-15T15:07:42.451965+00:00"
-dateModified: "2026-12-15T15:07:42.451965+00:00"
-id: "0e8454f0-013c-4db2-96e6-4d2e4efbfa50"
-createdBy: "ChatGPT"
-sourceMeetingDate: "2026-12-14"
+title: Clarify pending-human-action remediation and silent-handoff release scope
+status: done
+priority: normal
+scheduled: 2026-12-15
+dateCreated: 2026-12-15T15:07:42.451965+00:00
+dateModified: 2026-12-16T08:33:57.596-06:00
+id: 0e8454f0-013c-4db2-96e6-4d2e4efbfa50
+createdBy: ChatGPT
+sourceMeetingDate: 2026-12-14
 sourceDailyNote: "[[Daily Notes/2026/12-December/2026-12-14]]"
-sourceLink: "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAjaJtIAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAjaJtIAAA%3D&exvsurl=1&viewmodel=ReadMessageItem
 tags:
   - task
   - chatgpt
+completedDate: 2026-12-16
 ---
 
 - Owner: Ritesh Kohad
