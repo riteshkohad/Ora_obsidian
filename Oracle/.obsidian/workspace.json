@@ -23,7 +23,7 @@
             }
           },
           {
-            "id": "53bd6047b84107e5",
+            "id": "f983dbce293312da",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -242,12 +242,15 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "53bd6047b84107e5",
+  "active": "f983dbce293312da",
   "lastOpenFiles": [
     "Daily Notes/2026/12-December/2026-12-17.md.fetch",
-    "TaskNotes/Tasks/2026/12/Historical AI coverage & bounce rate, needs to go to Tango.md",
-    "TaskNotes/Tasks/2026/12/Get tango team member available everyday.md",
+    "TaskNotes/Tasks/2026/12/Set expectations with Jialine to sunset CPVTier 1 component in Tango for GoBig.md",
+    "TaskNotes/Tasks/2026/12/Shift Report needs to be moved forward.md",
     "TaskNotes/Views/calendar-default.base",
+    "TaskNotes/Tasks/2026/12/Historical AI coverage & bounce rate, needs to go to Tango.md",
+    "Daily Notes/2026/12-December/2026-12-17.md",
+    "TaskNotes/Tasks/2026/12/Get tango team member available everyday.md",
     "TaskNotes/Tasks/2026/12/Review approved ZTNA migration guidance and onboarding.md.fetch",
     "TaskNotes/Tasks/2026/12/Coordinate Marcelino team shadowing for GoBig US shift.md.fetch",
     "TaskNotes/Tasks/2026/12/Add Team Wins to deck.md.fetch",
@@ -256,7 +259,6 @@
     "TaskNotes/Tasks/2026/12/Pull CP Data and add it in the Executive Dashboard Report, ask Nikhil to get it.md.fetch",
     "TaskNotes/Tasks/2026/12/Get metrics for Oleksii.md.fetch",
     "TaskNotes/Tasks/2026/12/Look at FY27 Goals listed.md.fetch",
-    "Daily Notes/2026/12-December/2026-12-17.md",
     "TaskNotes/Tasks/2026/12/Complete Compliance training.md",
     "Keep it Handy.md",
     "Daily Notes/2026/12-December/2026-12-16.md",
@@ -278,8 +280,6 @@
     "TaskNotes/Tasks/2026/12/GoBig why coverage is, Need write up on this.md",
     "TaskNotes/Tasks/2026/12/Temetetri data, talk to Mohamad.md",
     "TaskNotes/Tasks/2026/12/How many tickets were impacted by PNX Tango platform downage, increase RAM.md",
-    "TaskNotes/Tasks/2026/12/Double check ont his.md",
-    "Team/1 On 1s/Nikhil/Nikhil Mollay.md",
     "Daily Notes/2026/12-December/Attachments/file-20261214095818171.png",
     "Attachments/file-20261211170728663.png",
     "Attachments/file-20261211161009427.png",
