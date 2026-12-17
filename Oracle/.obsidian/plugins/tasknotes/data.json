@@ -332,6 +332,7 @@
     "icsNoteFilenameFormat": "title",
     "customICSNoteFilenameTemplate": "{title}",
     "enableAutoExport": false,
+    "disableAutoExportOnMobile": false,
     "autoExportPath": "tasknotes-calendar.ics",
     "autoExportInterval": 60,
     "useDurationForExport": false,
@@ -562,7 +563,7 @@
     "isRunning": false,
     "timeRemaining": 1500
   },
-  "lastPomodoroDate": "2026-12-03",
+  "lastPomodoroDate": "2026-12-17",
   "dateDisplayFormat": "default",
   "hideMdbaseFolders": true,
   "vaultTimeZone": "",

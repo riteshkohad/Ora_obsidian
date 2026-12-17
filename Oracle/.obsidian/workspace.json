@@ -49,9 +49,19 @@
               "icon": "lucide-file",
               "title": "2026-12-16"
             }
+          },
+          {
+            "id": "1ffa887cb0acbcd9",
+            "type": "leaf",
+            "state": {
+              "type": "tasknotes-release-notes",
+              "state": {},
+              "icon": "book-open",
+              "title": "What's new in TaskNotes 5.2.0"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -256,7 +266,7 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "c3feeebf615d5ebd",
+  "active": "1ffa887cb0acbcd9",
   "lastOpenFiles": [
     "TaskNotes/Tasks/2026/12/Add Team Wins to deck.md",
     "Daily Notes/2026/12-December/2026-12-16.md.fetch",
