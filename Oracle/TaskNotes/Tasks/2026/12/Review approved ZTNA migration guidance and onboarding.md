@@ -1,18 +1,19 @@
 ---
-title: "Review approved ZTNA migration guidance and onboarding"
-status: "open"
-priority: "by-chatgpt"
-scheduled: "2026-12-12"
-dateCreated: "2026-12-12T15:00:49.168316+00:00"
-dateModified: "2026-12-12T15:00:49.168316+00:00"
-id: "c62a9a29-08dc-406c-98f1-06eb7be690dc"
-createdBy: "ChatGPT"
-sourceMeetingDate: "2026-12-11"
+title: Review approved ZTNA migration guidance and onboarding
+status: done
+priority: normal
+scheduled: 2026-12-12
+dateCreated: 2026-12-12T15:00:49.168316+00:00
+dateModified: 2026-12-17T09:24:19.944-06:00
+id: c62a9a29-08dc-406c-98f1-06eb7be690dc
+createdBy: ChatGPT
+sourceMeetingDate: 2026-12-11
 sourceDailyNote: "[[Daily Notes/2026/12-December/2026-12-11]]"
-sourceLink: "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAgpGDtAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAgpGDtAAA%3D&exvsurl=1&viewmodel=ReadMessageItem
 tags:
   - task
   - chatgpt
+completedDate: 2026-12-17
 ---
 
 - Owner: Ritesh Kohad

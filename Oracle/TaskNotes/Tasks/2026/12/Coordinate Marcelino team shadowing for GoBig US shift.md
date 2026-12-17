@@ -1,19 +1,20 @@
 ---
-title: "Coordinate Marcelino team shadowing for GoBig US shift"
-status: "open"
-priority: "by-chatgpt"
-scheduled: "2026-12-17"
-due: "2026-12-16"
-dateCreated: "2026-12-17T14:56:28.220978+00:00"
-dateModified: "2026-12-17T14:56:28.220978+00:00"
-id: "00d6325f-2dfb-43c0-92ca-93be8649f458"
-createdBy: "ChatGPT"
-sourceMeetingDate: "2026-12-16"
+title: Coordinate Marcelino team shadowing for GoBig US shift
+status: done
+priority: normal
+scheduled: 2026-12-17
+due: 2026-12-16
+dateCreated: 2026-12-17T14:56:28.220978+00:00
+dateModified: 2026-12-17T09:25:19.526-06:00
+id: 00d6325f-2dfb-43c0-92ca-93be8649f458
+createdBy: ChatGPT
+sourceMeetingDate: 2026-12-16
 sourceDailyNote: "[[Daily Notes/2026/12-December/2026-12-16]]"
-sourceLink: "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAlfzaNAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAlfzaNAAA%3D&exvsurl=1&viewmodel=ReadMessageItem
 tags:
   - task
   - chatgpt
+completedDate: 2026-12-17
 ---
 
 - Owner: Ritesh Kohad

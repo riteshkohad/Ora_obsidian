@@ -1,18 +1,19 @@
 ---
-title: "Verify holiday compensation and time-off guidance for Iris"
-status: "open"
-priority: "by-chatgpt"
-scheduled: "2026-12-12"
-dateCreated: "2026-12-12T15:00:49.168316+00:00"
-dateModified: "2026-12-12T15:00:49.168316+00:00"
-id: "0a4e19ee-6ace-4249-9f0f-d79d03ab691d"
-createdBy: "ChatGPT"
-sourceMeetingDate: "2026-12-11"
+title: Verify holiday compensation and time-off guidance for Iris
+status: done
+priority: normal
+scheduled: 2026-12-12
+dateCreated: 2026-12-12T15:00:49.168316+00:00
+dateModified: 2026-12-17T09:24:25.926-06:00
+id: 0a4e19ee-6ace-4249-9f0f-d79d03ab691d
+createdBy: ChatGPT
+sourceMeetingDate: 2026-12-11
 sourceDailyNote: "[[Daily Notes/2026/12-December/2026-12-11]]"
-sourceLink: "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAgpGDyAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAAgpGDyAAA%3D&exvsurl=1&viewmodel=ReadMessageItem
 tags:
   - task
   - chatgpt
+completedDate: 2026-12-17
 ---
 
 - Owner: Ritesh Kohad

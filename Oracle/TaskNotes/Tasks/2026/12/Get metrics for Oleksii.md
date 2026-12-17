@@ -1,10 +1,10 @@
 ---
-status: open
+status: in-progress
 priority: high
-due: 2026-12-11
-scheduled: 2026-12-11
+due: 2026-12-18
+scheduled: 2026-12-18
 dateCreated: 2026-12-11T12:34:08.408-06:00
-dateModified: 2026-12-11T12:36:04.052-06:00
+dateModified: 2026-12-17T09:23:08.854-06:00
 tags:
   - task
 id: a6fd630c-7c7d-4545-800a-4c640e184709
@@ -15,6 +15,9 @@ reminders:
     relatedTo: due
     offset: -P1D
     description: 1 day before
+complete_instances:
+  - 2026-12-11
+skipped_instances: []
 ---
 
 Starting next week, I want to you start reporting on the following metrics regarding GoBig US and MADC operations.
