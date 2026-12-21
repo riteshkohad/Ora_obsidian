@@ -36,8 +36,7 @@
               "title": "2026-12-21"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -242,19 +241,19 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "3d1ddd8582a26e00",
+  "active": "36fc4bb07d990a68",
   "lastOpenFiles": [
+    "TaskNotes/Tasks/2026/12/Set expectations with Jialine to sunset CPVTier 1 component in Tango for GoBig.md.fetch",
+    "Daily Notes/2026/12-December/2026-12-21.md",
     "Daily Notes/2026/12-December/2026-12-21.md.fetch",
     "TaskNotes/Tasks/2026/12/Read Sai's H1B process from ask and A Questionnaire has been assigned to you.md",
     "Daily Notes/2026/12-December/2026-12-17.md",
-    "Daily Notes/2026/12-December/2026-12-21.md",
     "TaskNotes/Views/calendar-default.base",
     "Daily Notes/2026/12-December/2026-12-18.md.fetch",
     "TaskNotes/Tasks/2026/12/Move December 21 CP sync 30 minutes earlier.md",
     "TaskNotes/Tasks/2026/12/Confirm Mohamed inclusion in GoBig and Sync meeting.md",
     "TaskNotes/Tasks/2026/12/Review Nikhil's Job summary.md.fetch",
     "TaskNotes/Tasks/2026/12/Shift Report needs to be moved forward.md.fetch",
-    "TaskNotes/Tasks/2026/12/Set expectations with Jialine to sunset CPVTier 1 component in Tango for GoBig.md.fetch",
     "TaskNotes/Tasks/2026/12/Historical AI coverage & bounce rate, needs to go to Tango.md.fetch",
     "TaskNotes/Tasks/2026/12/Get tango team member available everyday.md.fetch",
     "TaskNotes/Tasks/2026/12/add Telemetry data stry in httpsjira.oci.oraclecorp.combrowseAI2CO-2275.md.fetch",
