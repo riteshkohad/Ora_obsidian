@@ -1,10 +1,10 @@
 ---
-status: in-progress
+status: open
 priority: high
-due: 2026-12-21
-scheduled: 2026-12-18
+due: 2026-12-28
+scheduled: 2026-12-25
 dateCreated: 2026-12-11T12:34:08.408-06:00
-dateModified: 2026-12-21T08:24:31.291-06:00
+dateModified: 2026-12-22T09:26:28.605-06:00
 tags:
   - task
 id: a6fd630c-7c7d-4545-800a-4c640e184709
@@ -17,6 +17,7 @@ reminders:
     description: 1 day before
 complete_instances:
   - 2026-12-11
+  - 2026-12-18
 skipped_instances: []
 ---
 

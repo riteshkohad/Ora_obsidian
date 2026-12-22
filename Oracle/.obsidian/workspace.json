@@ -36,8 +36,7 @@
               "title": "2026-12-22"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -242,10 +241,13 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "3d1ddd8582a26e00",
+  "active": "36fc4bb07d990a68",
   "lastOpenFiles": [
-    "Daily Notes/2026/12-December/2026-12-21.md",
     "Daily Notes/2026/12-December/2026-12-22.md",
+    "Daily Notes/2026/12-December/2026-12-22.md.fetch",
+    "TaskNotes/Tasks/2026/12/Roma Repair API and GoBig API reports are completed, waiting for Kiran to integrate it.md",
+    "TaskNotes/Views/calendar-default.base",
+    "Daily Notes/2026/12-December/2026-12-21.md",
     "Daily Notes/2026/12-December/2026-12-21.md.fetch",
     "TaskNotes/Tasks/2026/12/Confirm Vitaliy inclusion in the correct repair stand-up.md",
     "TaskNotes/Tasks/2026/12/Confirm Confluence documentation for the Tango autonomous tool.md",
@@ -266,7 +268,6 @@
     "TaskNotes/Tasks/2026/12/When and which Data Halls supposed to go out, Need to get delivery schedule.md",
     "TaskNotes/Tasks/2026/12/Start working with Eric Jialine on ORCA issue, make wording more tightmore info.md",
     "TaskNotes/Tasks/2026/12/Add Tango routing issue, need jira ticekt.md",
-    "TaskNotes/Views/calendar-default.base",
     "TaskNotes/Tasks/2026/12/Set expectations with Jialine to sunset CPVTier 1 component in Tango for GoBig.md.fetch",
     "TaskNotes/Tasks/2026/12/Read Sai's H1B process from ask and A Questionnaire has been assigned to you.md",
     "Daily Notes/2026/12-December/2026-12-17.md",
@@ -277,13 +278,10 @@
     "TaskNotes/Tasks/2026/12/Shift Report needs to be moved forward.md.fetch",
     "TaskNotes/Tasks/2026/12/Historical AI coverage & bounce rate, needs to go to Tango.md.fetch",
     "TaskNotes/Tasks/2026/12/Get tango team member available everyday.md.fetch",
-    "TaskNotes/Tasks/2026/12/add Telemetry data stry in httpsjira.oci.oraclecorp.combrowseAI2CO-2275.md.fetch",
     "TaskNotes/Tasks/2026/12/Add Q3, Q4 what are we doing after Roadmap.md 2.md",
     "Daily Notes/2026/12-December/2026-12-18.md",
     "TaskNotes/Tasks/2026/12/Set expectations with Jialine to sunset CPVTier 1 component in Tango for GoBig.md",
     "TaskNotes/Tasks/2026/12/Shift Report needs to be moved forward.md",
-    "TaskNotes/Tasks/2026/12/Historical AI coverage & bounce rate, needs to go to Tango.md",
-    "TaskNotes/Tasks/2026/12/Get tango team member available everyday.md",
     "Daily Notes/2026/12-December/Attachments/file-20261210131417920.png",
     "Daily Notes/2026/12-December/Attachments/file-20261214095818171.png",
     "Attachments/file-20261211170728663.png",
