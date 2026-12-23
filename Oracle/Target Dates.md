@@ -1,0 +1,3 @@
+- GDY 1/15 HO
+- HZZ \(56 racks\) -Trending HO 1/17
+- JCN \(56 racks\) - Trending HO 1/23

@@ -23,7 +23,24 @@
             }
           },
           {
-            "id": "ec81d4ec51bb9651",
+            "id": "0e62aff87aa66908",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Target Dates.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Target Dates"
+            }
+          },
+          {
+            "id": "7e7f604d9a8281e4",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -39,8 +56,7 @@
               "title": "2026-12-23"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -245,15 +261,18 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "ec81d4ec51bb9651",
+  "active": "36fc4bb07d990a68",
   "lastOpenFiles": [
+    "Daily Notes/2026/12-December/2026-12-23.md",
+    "TaskNotes/Views/calendar-default.base",
+    "Target Dates.md",
+    "Keep it Handy.md",
+    "TaskNotes/Tasks/2026/12/JCN (56 racks) - Trending Hand Over.md",
     "TaskNotes/Tasks/2026/12/HZZ (56 racks) -Trending Hand Over.md",
     "TaskNotes/Tasks/2026/12/GDY Hand Over.md",
     "TaskNotes/Tasks/2026/12/Create USPS mail hold request.md",
-    "TaskNotes/Views/calendar-default.base",
     "TaskNotes/Tasks/2026/12/Verify ORCA handover acceptance and remaining on-hold tickets with Eric.md",
     "TaskNotes/Tasks/2026/12/Clarify Vijay ticket correction requested in Roma stand-up.md",
-    "Daily Notes/2026/12-December/2026-12-23.md",
     "Daily Notes/2026/12-December/2026-12-22.md",
     "TaskNotes/Tasks/2026/12/Create a Ticket Wizard report by team by country to how usage.md",
     "TaskNotes/Tasks/2026/12/Share Ticket Wizard details with Oleksii.md",
@@ -280,13 +299,9 @@
     "TaskNotes/Tasks/2026/12/Remove Roma Delivery for future but keep for older dates.md",
     "TaskNotes/Tasks/2026/12/Start working with Eric Jialine on ORCA issue, make wording more tightmore info.md.fetch",
     "Daily Notes/2026/12-December/Attachments/file-20261221112009636.png",
-    "TaskNotes/Tasks/2026/12/Missing data. create ticket.md",
     "Daily Notes/2026/12-December/Attachments/file-20261221111842432.png",
-    "TaskNotes/Tasks/2026/12/Missing data, create ticket.md",
     "Daily Notes/2026/12-December/Attachments/file-20261221111426835.png",
     "Daily Notes/2026/12-December/Attachments/file-20261221105355152.png",
-    "TaskNotes/Tasks/2026/12/When and which Data Halls supposed to go out, Need to get delivery schedule.md",
-    "TaskNotes/Tasks/2026/12/Start working with Eric Jialine on ORCA issue, make wording more tightmore info.md",
     "TaskNotes/Tasks/2026/12/Set expectations with Jialine to sunset CPVTier 1 component in Tango for GoBig.md.fetch",
     "Daily Notes/2026/12-December/2026-12-18.md.fetch",
     "Daily Notes/2026/12-December/Attachments/file-20261210131417920.png",
