@@ -39,7 +39,8 @@
               "title": "2026-12-23"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -244,12 +245,13 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "36fc4bb07d990a68",
+  "active": "ec81d4ec51bb9651",
   "lastOpenFiles": [
+    "TaskNotes/Tasks/2026/12/Create USPS mail hold request.md",
+    "TaskNotes/Views/calendar-default.base",
     "TaskNotes/Tasks/2026/12/Verify ORCA handover acceptance and remaining on-hold tickets with Eric.md",
     "TaskNotes/Tasks/2026/12/Clarify Vijay ticket correction requested in Roma stand-up.md",
     "Daily Notes/2026/12-December/2026-12-23.md",
-    "TaskNotes/Views/calendar-default.base",
     "Daily Notes/2026/12-December/2026-12-22.md",
     "TaskNotes/Tasks/2026/12/Create a Ticket Wizard report by team by country to how usage.md",
     "TaskNotes/Tasks/2026/12/Share Ticket Wizard details with Oleksii.md",
@@ -286,7 +288,6 @@
     "TaskNotes/Tasks/2026/12/Add Tango routing issue, need jira ticekt.md",
     "TaskNotes/Tasks/2026/12/Set expectations with Jialine to sunset CPVTier 1 component in Tango for GoBig.md.fetch",
     "TaskNotes/Tasks/2026/12/Read Sai's H1B process from ask and A Questionnaire has been assigned to you.md",
-    "Daily Notes/2026/12-December/2026-12-17.md",
     "Daily Notes/2026/12-December/2026-12-18.md.fetch",
     "Daily Notes/2026/12-December/Attachments/file-20261210131417920.png",
     "Daily Notes/2026/12-December/Attachments/file-20261214095818171.png",
