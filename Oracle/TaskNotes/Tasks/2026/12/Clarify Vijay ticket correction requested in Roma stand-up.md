@@ -1,18 +1,19 @@
 ---
-title: "Clarify Vijay ticket correction requested in Roma stand-up"
-status: "open"
-priority: "by-chatgpt"
-scheduled: "2026-12-23"
-id: "e0a3d4aa-f963-49cf-bd9b-332721d0855f"
-createdBy: "ChatGPT"
-dateCreated: "2026-12-23T14:29:50.955999+00:00"
-dateModified: "2026-12-23T14:29:50.955999+00:00"
-sourceMeetingDate: "2026-12-22"
+title: Clarify Vijay ticket correction requested in Roma stand-up
+status: done
+priority: normal
+scheduled: 2026-12-23
+id: e0a3d4aa-f963-49cf-bd9b-332721d0855f
+createdBy: ChatGPT
+dateCreated: 2026-12-23T14:29:50.955999+00:00
+dateModified: 2026-12-23T13:51:11.722-06:00
+sourceMeetingDate: 2026-12-22
 sourceDailyNote: "[[Daily Notes/2026/12-December/2026-12-22]]"
-sourceLink: "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAApPm10AAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAApPm10AAA%3D&exvsurl=1&viewmodel=ReadMessageItem
 tags:
   - task
   - chatgpt
+completedDate: 2026-12-23
 ---
 
 - Owner: Ritesh Kohad

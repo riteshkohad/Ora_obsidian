@@ -1,13 +1,14 @@
 ---
-status: open
+status: done
 priority: normal
 due: 2026-12-23
 scheduled: 2026-12-22
 dateCreated: 2026-12-22T17:06:25.558-06:00
-dateModified: 2026-12-22T17:06:32.755-06:00
+dateModified: 2026-12-23T13:51:18.502-06:00
 tags:
   - task
 id: e159e765-500b-425b-90ac-369f1ee5b040
+completedDate: 2026-12-23
 ---
 
 Starting next week, I want to you start reporting on the following metrics regarding GoBig US and MADC operations.
