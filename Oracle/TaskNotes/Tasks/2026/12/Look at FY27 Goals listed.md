@@ -1,10 +1,10 @@
 ---
 status: open
 priority: normal
-due: 2026-12-26
+due: 2027-01-04
 scheduled: 2026-12-18
 dateCreated: 2026-12-09T10:48:42.346-06:00
-dateModified: 2026-12-21T08:24:37.471-06:00
+dateModified: 2026-12-23T08:29:27.235-06:00
 tags:
   - task
 id: b7ef8d36-cba0-4960-928b-a74f3a2bbd94
