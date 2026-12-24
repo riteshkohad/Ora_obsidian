@@ -55,6 +55,23 @@
               "icon": "lucide-file",
               "title": "2026-12-23"
             }
+          },
+          {
+            "id": "caf1d2218ac5415f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Daily Notes/2026/12-December/2026-12-24.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "2026-12-24"
+            }
           }
         ]
       }
@@ -263,11 +280,13 @@
   },
   "active": "36fc4bb07d990a68",
   "lastOpenFiles": [
-    "TaskNotes/Tasks/2026/12/Verify personal Ocean paging registration and notification test.md",
+    "Daily Notes/2026/12-December/2026-12-24.md",
     "Daily Notes/2026/12-December/2026-12-23.md",
+    "TaskNotes/Views/calendar-default.base",
+    "TaskNotes/Tasks/2026/12/Get end to end schedule from @ramascha , Banu P gave his contact to get details.md",
+    "TaskNotes/Tasks/2026/12/Verify personal Ocean paging registration and notification test.md",
     "TaskNotes/Tasks/2026/12/Send Spot Awards.md",
     "TaskNotes/Tasks/2026/12/Oleksii wanted me to find out, Who is End-to-end TPM for GoBig.md",
-    "TaskNotes/Views/calendar-default.base",
     "Target Dates.md",
     "Keep it Handy.md",
     "TaskNotes/Tasks/2026/12/JCN (56 racks) - Trending Hand Over.md",
@@ -295,9 +314,6 @@
     "TaskNotes/Tasks/2026/12/Confirm Confluence documentation for the Tango autonomous tool.md",
     "TaskNotes/Tasks/2026/12/Spoty award.md",
     "TaskNotes/Tasks/2026/12/Shift progress report should be up in 1st week of Jan as well.md",
-    "TaskNotes/Tasks/2026/12/Ask Mohamad to update CP report with what is contributing to those %.md",
-    "TaskNotes/Tasks/2026/12/1st week of jan make sure Roma Repair KPI is integrated with Kiran, create and give API to Kiran so that he can show it in the KPI report.md",
-    "TaskNotes/Tasks/2026/12/Update CP Report to add date when to start using Ticket wiz in Roma Repair, Need to get availability from Roman, he is building a AI wizard platform.md",
     "TaskNotes/Tasks/2026/12/Start working with Eric Jialine on ORCA issue, make wording more tightmore info.md.fetch",
     "Daily Notes/2026/12-December/Attachments/file-20261221112009636.png",
     "Daily Notes/2026/12-December/Attachments/file-20261221111842432.png",

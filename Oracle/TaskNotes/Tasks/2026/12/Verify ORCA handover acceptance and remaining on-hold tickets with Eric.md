@@ -1,19 +1,20 @@
 ---
-title: "Verify ORCA handover acceptance and remaining on-hold tickets with Eric"
-status: "open"
-priority: "by-chatgpt"
-scheduled: "2026-12-23"
-id: "ce9daea6-013c-4dac-a88f-097b50afb971"
-createdBy: "ChatGPT"
-dateCreated: "2026-12-23T14:29:50.955999+00:00"
-dateModified: "2026-12-23T14:29:50.955999+00:00"
-sourceMeetingDate: "2026-12-22"
+title: Verify ORCA handover acceptance and remaining on-hold tickets with Eric
+status: done
+priority: normal
+scheduled: 2026-12-23
+id: ce9daea6-013c-4dac-a88f-097b50afb971
+createdBy: ChatGPT
+dateCreated: 2026-12-23T14:29:50.955999+00:00
+dateModified: 2026-12-24T11:10:18.242-06:00
+sourceMeetingDate: 2026-12-22
 sourceDailyNote: "[[Daily Notes/2026/12-December/2026-12-22]]"
-sourceLink: "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAApPm11AAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
-due: "2026-12-22"
+sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAApPm11AAA%3D&exvsurl=1&viewmodel=ReadMessageItem
+due: 2026-12-22
 tags:
   - task
   - chatgpt
+completedDate: 2026-12-24
 ---
 
 - Owner: Ritesh Kohad

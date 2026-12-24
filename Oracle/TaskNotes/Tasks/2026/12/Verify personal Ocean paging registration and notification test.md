@@ -1,15 +1,15 @@
 ---
-title: "Verify personal Ocean paging registration and notification test"
-status: "open"
-priority: "by-chatgpt"
-scheduled: "2026-12-24"
-id: "5836d2b5-2d5c-4245-801e-ec9517dee6eb"
-createdBy: "ChatGPT"
-dateCreated: "2026-12-24T16:34:33.863736+00:00"
-dateModified: "2026-12-24T16:34:33.863736+00:00"
-sourceMeetingDate: "2026-12-23"
+title: Verify personal Ocean paging registration and notification test
+status: open
+priority: normal
+scheduled: 2026-12-24
+id: 5836d2b5-2d5c-4245-801e-ec9517dee6eb
+createdBy: ChatGPT
+dateCreated: 2026-12-24T16:34:33.863736+00:00
+dateModified: 2026-12-24T11:10:56.726-06:00
+sourceMeetingDate: 2026-12-23
 sourceDailyNote: "[[Daily Notes/2026/12-December/2026-12-23]]"
-sourceLink: "https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAApPm16AAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+sourceLink: https://outlook.office365.com/owa/?ItemID=AAMkADRjYjY0YzU2LTUyNjItNDJkMS04NTVjLWQ0M2U5MWNkNmFiMABGAAAAAABzkJc7HpYjQbcUXTNelTWWBwCZCp%2B%2F6PoRSrFAokgvnKi1AAAIyVupAACZCp%2B%2F6PoRSrFAokgvnKi1AAApPm16AAA%3D&exvsurl=1&viewmodel=ReadMessageItem
 tags:
   - task
   - chatgpt
